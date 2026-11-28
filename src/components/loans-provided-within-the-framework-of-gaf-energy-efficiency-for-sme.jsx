@@ -127,7 +127,7 @@ export default function ArcaUnionPayCard() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => handleNavigation('/hy/news')}
+                  onClick={() => handleNavigation('/all-news')}
                   className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap"
                 >
                   {t("Նորություններ")}
