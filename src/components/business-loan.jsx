@@ -113,7 +113,7 @@ export default function ArcaUnionPayCard() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => handleNavigation('/hy/instant-payments')}
+                  onClick={() => handleNavigation('/hy/akntartayinvcharumner')}
                   className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap"
                 >
                   {t("Ակնթարթային վճարումներ")}
@@ -127,7 +127,7 @@ export default function ArcaUnionPayCard() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => handleNavigation('/hy/news')}
+                  onClick={() => handleNavigation('/all-news')}
                   className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap"
                 >
                   {t("Նորություններ")}
