@@ -77,7 +77,7 @@ export default function ArcaUnionPayCard() {
                 {t('Բիզնես')}
               </button>
               <button
-                onClick={() => handleNavigation('/hy/instant-payments')}
+                onClick={() => handleNavigation('/hy/akntartayinvcharumner')}
                 className="text-gray-700 hover:text-gray-900 font-medium transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0"
               >
                 {t('Ակնթարթային վճարումներ')}
@@ -89,7 +89,7 @@ export default function ArcaUnionPayCard() {
                 {t('Մեր մասին')}
               </button>
               <button
-                onClick={() => handleNavigation('/hy/news')}
+                onClick={() => handleNavigation('/all-news')}
                 className="text-gray-700 hover:text-gray-900 font-medium transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0"
               >
                 {t('Նորություններ')}
@@ -122,13 +122,13 @@ export default function ArcaUnionPayCard() {
                     <button onClick={() => { handleNavigation('/online-apps/sme-lending'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
                       {t('ՓՄՁ վարկավորում')}
                     </button>
-                    <button onClick={() => { handleNavigation('/online-apps/visa-infinite'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
+                    <button onClick={() => { handleNavigation('/cards/visa-infinite'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
                       {t('Visa Infinite')}
                     </button>
-                    <button onClick={() => { handleNavigation('/online-apps/mastercard-gold'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
+                    <button onClick={() => { handleNavigation('/mastercard-gold'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
                       {t('MasterCard Gold')}
                     </button>
-                    <button onClick={() => { handleNavigation('/online-apps/visa-gold'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
+                    <button onClick={() => { handleNavigation('/cards/visa-gold'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
                       {t('Visa Gold')}
                     </button>
                   </div>
