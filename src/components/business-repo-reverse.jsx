@@ -154,7 +154,7 @@ export default function InvestmentServicesPage() {
                         <button onClick={() => handleNavigation('/cards/mastercard-gold')} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
                           MasterCard Gold
                         </button>
-                        <button onClick={() => handleNavigation('/cards/visa-gold')} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
+                        <button onClick={() => handleNavigation('/cards/visa-gold ')} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
                           Visa Gold
                         </button>
                       </div>
