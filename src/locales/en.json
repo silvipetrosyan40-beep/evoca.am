@@ -4553,5 +4553,9 @@
   "Պարտատոմսեր": "Bonds",
   "ՀԿԴ ծառայություններ": "CDA Services",
   "Ռեպո/Հակադարձ ռեպո գործարքներ": "Repo/Reverse Repo Transactions",
-  "Կիսվել": "Share"
+  "Կիսվել": "Share",
+  "Ռեպո/Հակադարձ ռեպո գործարքներ": "Repo/Reverse Repo Transactions",
+  "Բանկը Ռեպո/Հակադարձ Ռեպո գործարքներ է կնքում բացառապես Հայաստանի Հանրապետության կենտրոնական բանկի կողմից գրանցված և լիցենզավորված, մասնագիտացված ընկերությունների հետ (Բանկեր, Ներդրումային ընկերություններ, Ներդրումային ֆոնդեր, Վարկային կազմակերպություններ, Ապահովագրական ընկերություններ):": "The Bank enters into Repo/Reverse Repo transactions exclusively with specialized institutions registered and licensed by the Central Bank of the Republic of Armenia (Banks, Investment Companies, Investment Funds, Credit Organizations, Insurance Companies).",
+  "Գործարքները կնքվում են ՀՀ պետական գանձապետական և ԿԲ-ի կողմից թողարկված պարտատոմսերով, ինչպես նաև ՀՀ առևտրային բանկերի, վարկային կազմակերպությունների կողմից թողարկված և Հայաստանի Ֆոնդային Բորսայում ցուցակված այլ կորպորատիվ պարտատոմսերով:": "Transactions are concluded with government treasury and Central Bank bonds, as well as other corporate bonds issued by RA commercial banks and credit organizations and listed on the Armenia Securities Exchange.",
+  "Գործարքի հիմնական պայմանները որոշվում են երկկողմ բանակցությունների արդյունքում:": "The main terms of the transaction are determined as a result of bilateral negotiations."
 }
