@@ -4542,5 +4542,16 @@
   "Այո, կարող եք:": "Yes, you can.",
   "Փաստաթղթեր": "Documents",
   "Դոլարային պարտատոմսերի գները 30.09.2024-29.11.2024 ժամանակահատվածի համար": "USD bond prices for the period 30.09.2024-29.11.2024",
-  "Դրամային պարտատոմսերի գները 30.09.2024-29.11.2024 ժամանակահատվածի համար": "AMD bond prices for the period 30.09.2024-29.11.2024"
+  "Դրամային պարտատոմսերի գները 30.09.2024-29.11.2024 ժամանակահատվածի համար": "AMD bond prices for the period 30.09.2024-29.11.2024",
+  "Հայաստանի Կենտրոնական Դեպոզիտարիայի (ՀԿԴ) ծառայություններ": "Central Depository of Armenia (CDA) Services",
+  "ՀՀ Կենտրոնական Դեպոզիտարիան հաճախորդների սպասարկումն իրականացնում է բացառապես Հաշվի Օպերատորների միջնորդությամբ:": "The Central Depository of Armenia serves customers exclusively through Account Operators.",
+  "Հաշվի Օպերատորը ՀՀ Կենտրոնական Դեպոզիտարիայի հետ կնքած պայմանագրի հիման վրա միջնորդավորում է ՀՀ Կենտրոնական Դեպոզիտարիայի կողմից մատուցվող ծառայությունները:": "Based on the agreement signed with the Central Depository of Armenia, the Account Operator mediates the services provided by the Central Depository of Armenia.",
+  "Evocabank-ը, որպես ՀՀ Կենտրոնական Դեպոզիտարիայի Հաշվի Օպերատոր և կարգավորվող շուկայի հաշվարկային համակարգի անդամ (ԿՇՀՀԱ), մատուցում է ռեեստրավարման և պահառության ծառայություններ՝ ապահովելով դրանց մատուցումը ինչպես Բանկի Գլխամասային գրասենյակում, այնպես էլ՝ մասնաճյուղերում:": "Evocabank, as an Account Operator of the Central Depository of Armenia and a member of the Regulated Market Settlement System (RMSS), provides registry keeping and custody services both at the Bank's Head Office and branches.",
+  "Հայաստանի Կենտրոնական դեպոզիտարիայի կողմից մատուցվող ծառայությունների միջնորդավորման գործունեության սակագներ (Սակագների ուժի մեջ մտնելու ամսաթիվ – 01.04.2026թ.)": "Tariffs for intermediation of services provided by the Central Depository of Armenia (Effective date of tariffs – 01.04.2026)",
+  "Հայաստանի Կենտրոնական դեպոզիտարիայի կողմից մատուցվող ծառայությունների միջնորդավորման գործունեության կանոններ": "Rules for intermediation of services provided by the Central Depository of Armenia",
+  "Ներդրումային ծառայություններ": "Investment Services",
+  "Պարտատոմսեր": "Bonds",
+  "ՀԿԴ ծառայություններ": "CDA Services",
+  "Ռեպո/Հակադարձ ռեպո գործարքներ": "Repo/Reverse Repo Transactions",
+  "Կիսվել": "Share"
 }
