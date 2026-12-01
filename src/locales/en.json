@@ -5139,6 +5139,14 @@
   "Ձեր փոխանցումները կատարում ենք վճարման հանձնարարագրերի հիման վրա (կախված գումարի չափից, փոխանցման բնույթից և նպատակից՝ կարող ենք պահանջել նաև այլ փաստաթղթեր):": "We execute your transfers on the basis of payment orders (depending on the amount, nature, and purpose of the transfer, we may also require other documents).",
   "Յուրաքանչյուր աշխատանքային օրվա ընթացքում՝ մինչև ժամը 15:30 ներկայացված վճարման հանձնարարագրերը կատարվում են նույն բանկային օրը, իսկ ժամը 15:30-ից հետո ներկայացված վճարման հանձնարարագրերը՝ հաջորդ բանկային օրը: Մինչև ժամը 16:30 ներկայացված դրամով փոխանցումները (պետական և տեղական բյուջեի վճարներ, կոմունալ կամ սոցիալական այլ վճարներ) կատարման ենք ընդունում նույն բանկային օրը:": "Payment orders submitted on any working day before 15:30 are executed on the same banking day, while payment orders submitted after 15:30 are executed on the next banking day. Transfers in AMD submitted before 16:30 (state and local budget payments, utility or other social payments) are accepted for execution on the same banking day.",
   "Դրամով և արտարժույթով բանկային փոխանցումներ իրականացնելիս Ձեզանից գանձում ենք միջնորդավճարներ՝ ըստ մեր դրույքաչափերի և սակագների: Կոմունալ վճարների սպասարկման դիմաց միջնորդավճար չենք գանձում: Միջնորդավճարները գանձում ենք ՀՀ դրամով: Արտարժույթի տոկոսային հարաբերակցությամբ սահմանված միջնորդավճարները գանձում ենք ՀՀ դրամով, հիմք ընդունելով գանձման օրը տվյալ արտարժույթի համար մեր կողմից սահմանված անկանխիկ վաճառքի փոխարժեքը:": "When executing bank transfers in AMD and foreign currency, we charge fees according to our rates and tariffs. We do not charge a fee for servicing utility payments. Fees are charged in AMD. Fees set as a percentage of foreign currency are charged in AMD based on the non-cash selling exchange rate set by us for that currency on the day of charge.",
-  "Մենք պարտավոր ենք տրամադրել յուրաքանչյուր փոխանցման կատարումը հավաստող փաստաթուղթ, որտեղ նշված կլինեն փոխանցման գումարը, արժույթը, միջնորդավճարի չափը և այլ մանրամասներ:": "We are obliged to provide a document confirming the execution of each transfer, indicating the transfer amount, currency, fee amount, and other details."
+  "Մենք պարտավոր ենք տրամադրել յուրաքանչյուր փոխանցման կատարումը հավաստող փաստաթուղթ, որտեղ նշված կլինեն փոխանցման գումարը, արժույթը, միջնորդավճարի չափը և այլ մանրամասներ:": "We are obliged to provide a document confirming the execution of each transfer, indicating the transfer amount, currency, fee amount, and other details.",
+  "Մուտք համակարգ": "System Login",
+  "Մուտքանուն": "Username",
+  "Գաղտնաբառ": "Password",
+  "Ցույց տալ կամ թաքցնել գաղտնաբառը": "Show or hide password",
+  "Մուտք": "Log In",
+  "Մոռաց՞ել եք մուտքանունը կամ գաղտնաբառը": "Forgot your username or password?",
+  "Մուտք QR կոդով": "Log in with QR code",
+  "Կայքի հին տարբերակ": "Old version of the website"
 
 }
