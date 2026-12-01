@@ -862,7 +862,7 @@ export default function InvestmentServicesPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-[1440px] mx-auto">
                 {/* Նորություն 1 */}
                 <a
-                  href="/life-style/evocabank_as_the_partner_of_fincomm_2026"
+                  href="/life-style/evocabank_as_the_partner_of_fincomm_2026g"
                   className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-xs hover:shadow-md hover:border-purple-300 transition-all flex flex-col group cursor-pointer min-w-0"
                 >
                   <div className="aspect-[439/320] w-full bg-gray-100 overflow-hidden">
