@@ -5069,6 +5069,19 @@
   "Որքան ամսական իրացում եք կանխատեսում վճարային քարտերով վճարումներով": "What monthly volume do you forecast for payment card transactions",
   "Նշումների համար": "For Notes",
   "Սույն հայտը լրացնելով՝ հավաստում եմ, որ դրանում ներկայացված տվյալները ստույգ են, լրիվ և արժանահավատ: Տալիս եմ իմ համաձայնությունը, որպեսզի Բանկը ստուգի դրանց իսկությունը:": "By completing this application, I confirm that the information provided herein is accurate, complete, and reliable. I give my consent for the Bank to verify its authenticity.",
-  "Ուղարկել": "Submit"
+  "Ուղարկել": "Submit",
+  "Evoca Mobile POS՝ mPOS": "Evoca Mobile POS: mPOS",
+  "Evocabank Mobile POS` mPOS": "Evocabank Mobile POS: mPOS",
+  "Evocabank-ի նոր mobile POS` mPOS գործիքի շնորհիվ Ձեր բիզնեսը կարող է ստանալ անկանխիկ վճարումներ` ավելի հեշտ ու արագ:": "Thanks to Evocabank's new mobile POS (mPOS) tool, your business can accept cashless payments more easily and quickly.",
+  "Evocabank Mobile POS mPOS": "Evocabank Mobile POS mPOS",
+  "mPOS": "mPOS",
+  "-ը ստանդարտ POS տերմինալի մոբայլ տարբերակն է, որը ցանկացված Android սմարթֆոն վերածում է վճարային տերմինալի:": " is a mobile version of a standard POS terminal that turns any Android smartphone into a payment terminal.",
+  "mPOS-ը հատկապես հարմար է շարժական բիզնեսով զբաղվողների համար՝ բացօթյա խանութներ, սրճարաններ, միջոցառումների ընթացքում սննդի վաճառքի կետեր, օնլայն խանութներ, առաքման ծառայություններ, կամ ցանկացված այլ բիզնես, որը հաճախորդից վճարումն ընդունում է բիզնեսի տարածքից դուրս:": "mPOS is especially suitable for mobile businesses: outdoor shops, cafes, food stalls at events, online stores, delivery services, or any other business that accepts customer payments outside the business premises.",
+  "mPOS-ն ակտիվացնելու համար բիզնեսին պարզապես անհրաժեշտ է ": "To activate mPOS, a business simply needs an ",
+  "NFC ընթերցող Android սմարթֆոն": "NFC-enabled Android smartphone",
+  "՝ որը միացված է ինտերնետին, և ": " connected to the internet, and the ",
+  "Evoca-ի mPOS հավելվածը": "Evoca mPOS app",
+  ": Այն կարող եք ներբեռնել Google Play-ից` Android 8.1 կամ ավելի թարմ ծրագրային ապահովման դեպքում:": ". You can download it from Google Play on Android 8.1 or newer software.",
+  "Հավելվածը ներբեռնելուց հետո պետք է մուտք գործել հավելված` Բանկի տրամադրած մուտքանունով և գաղտնաբառով: Եվ վերջ: Դուք արդեն կարող եք Ձեր հաճախորդներից ստանալ անհպում վճարումներ: Վճարում կատարելու համար հաճախորդը պարզապես մոտեցնում է Ձեր սմարթֆոնին իր քարտը կամ Apple Pay ունեցող հեռախոսը, որին կցված է Evoca վճարային քարտ:": "After downloading the app, you need to log in using the username and password provided by the Bank. And that's it! You can already accept contactless payments from your customers. To make a payment, the customer simply taps their card or an Apple Pay phone linked to an Evoca payment card against your smartphone."
 
 }
