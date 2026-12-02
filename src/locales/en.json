@@ -7439,6 +7439,23 @@
   "10,000 ՀՀ դրամ": "10,000 AMD",
   "Հայտի ուսումնասիրման վճար": "Application Review Fee",
   "Ապահովվածություն": "Security",
-  "Հաճախորդի/պարտապանների անձնական երաշխավորություններ՝ ըստ պահանջի\nԱռանձին դեպքերում, բարձր ռիսկայնությամբ գործարքների դեպքում կարող է պահանջվել նաև լրացուցիչ գրավ": "Personal guarantees of the client/debtors upon request\nIn certain cases, for high-risk transactions, additional collateral may also be required"
+  "Հաճախորդի/պարտապանների անձնական երաշխավորություններ՝ ըստ պահանջի\nԱռանձին դեպքերում, բարձր ռիսկայնությամբ գործարքների դեպքում կարող է պահանջվել նաև լրացուցիչ գրավ": "Personal guarantees of the client/debtors upon request\nIn certain cases, for high-risk transactions, additional collateral may also be required",
+  "Քարտի տեսակ և սպասարկման վճար": "Card Type and Servicing Fee",
+  "• Ղեկավարներ՝ Visa Gold / MasterCard Gold - Անվճար\n• Այլ աշխատակիցներ՝ ARCA - Անվճար\n• Այլ աշխատակիցներ՝ Visa Classic / MasterCard Standard - 150 ՀՀ դրամ (ամսական)": "• Executives: Visa Gold / MasterCard Gold - Free\n• Other employees: ARCA - Free\n• Other employees: Visa Classic / MasterCard Standard - 150 AMD (monthly)",
+  "Քարտի տրամադրման վճար": "Card Issuance Fee",
+  "անվճար": "free",
+  "Կանխիկացման վճար բանկի կանխիկացման կետերից կանխիկացման դեպքում": "Cash Withdrawal Fee at the Bank's Cash Withdrawal Points",
+  "0%": "0%",
+  "Կանխիկացման վճար ARCA համակարգի անդամ այլ բանկերի կանխիկացման կետերից կանխիկացման դեպքում": "Cash Withdrawal Fee at Cash Withdrawal Points of Other ARCA Member Banks",
+  "0.8%": "0.8%",
+  "Անկանխիկ գործարքներ": "Non-Cash Transactions",
+  "Վարկային սահմանաչափի տրամադրում": "Provision of Credit Limit",
+  "• Ղեկավարներ՝ Մինչև աշխատավարձի տասնապատիկ, առավելագույնը 5 մլն. ՀՀ դրամ\n• Այլ աշխատակիցներ՝ Մինչև աշխատավարձի ութապատիկ, առավելագույնը 3 մլն. ՀՀ դրամ": "• Executives: Up to 10x salary, maximum 5 million AMD\n• Other employees: Up to 8x salary, maximum 3 million AMD",
+  "Վարկային սահմանաչափի անվանական տոկոսադրույք": "Nominal Interest Rate of Credit Limit",
+  "16 % տարեկան": "16% per annum",
+  "Վարկային սահմանաչափի տրամադրման գծով այլ վճարներ": "Other Fees for Provision of Credit Limit",
+  "Հեռակառավարման՝ «EvocaTouch» և «EvocaOnline» համակարգերի տրամադրում": "Provision of Remote Banking Systems \"EvocaTouch\" and \"EvocaOnline\"",
+  "Աշխատավարձային նախագծի պայմաններ": "Terms of the payroll project"
+
 
 }
