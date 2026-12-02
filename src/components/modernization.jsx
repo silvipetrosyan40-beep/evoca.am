@@ -346,7 +346,7 @@ export default function GeneralInformationPage() {
                         className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
                       >
                         {t('MasterCard Gold')}
-                      </button>
+                      </button> 
                       <button
                         type="button"
                         onClick={() => {
