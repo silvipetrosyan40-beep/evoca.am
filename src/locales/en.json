@@ -7910,7 +7910,18 @@
   "0.5 %": "0.5 %",
   "• Նույն արժույթով քարտին՝ 0%.\n• Տարբեր արժույթով քարտին՝ 0.3%.": "• To card in same currency: 0%.\n• To card in different currency: 0.3%.",
   "Այն հաճախորդները, ովքեր կդիմեն Բանկ սոցիալական ապահովության վճարները միջազգային քարտերով ստանալու նպատակով, կարող է տրամադրվել ArCa քարտին կից միջազգային քարտ համաձայն սույն սակագներով և դրույքներով Վճարային քարտեր -ի համար սահմանված սակագների:": "Customers who apply to the Bank to receive social security payments via international cards may be provided with an international card linked to the ArCa card in accordance with the tariffs set for Payment Cards under these tariffs and rates.",
-  "Ծառայությունը առաջին դեպքի համար մատուցվում է անվճար, իսկ հետագայում՝ համաձայն աղյուսակում նշված միջնորդավճարի:": "The service is provided free of charge for the first case, and subsequently in accordance with the fee specified in the table."
+  "Ծառայությունը առաջին դեպքի համար մատուցվում է անվճար, իսկ հետագայում՝ համաձայն աղյուսակում նշված միջնորդավճարի:": "The service is provided free of charge for the first case, and subsequently in accordance with the fee specified in the table.",
+  "Mastercard World Digital քարտեր": "Mastercard World Digital Cards",
+  "Mastercard World Digital": "Mastercard World Digital",
+  "Mastercard World Digital քարտի սպասարկման վճար": "Mastercard World Digital Card Servicing Fee",
+  "• Տարեկան 1000 (գործող ակցիայի շրջանակներում մինչև 01.02.2027թ. Mastercard World Digital քարտերը տրամադրվում են առանց սպասարկման վճարի՝ գործողության ամբողջ ժամանակահատվածի համար).\n• 24.02.2022թ. -ից հետո Բանկի հաճախորդ դարձած օտարերկրյա ոչ ռեզիդենտ քաղաքացիների համար՝ միանվագ 50,000 ՀՀ դրամ": "• Annual 1000 (within the current promotion until 01.02.2027, Mastercard World Digital cards are provided without servicing fee for the entire validity period).\n• For foreign non-resident citizens who became Bank customers after 24.02.2022: one-time 50,000 AMD",
+  "PIN ծածկագրի թողարկում, վերաթողարկում": "PIN Code Issuance, Reissue",
+  "• Բանկի սպասարկման կետերում՝ անմիջապես քարտային հաշվից (առանց POS տերմինալի կիրառման)՝ Համաձայն ընթացիկ հաշվի կանխիկացման սակագни.\n• Բանկի բանկոմատներից, Բանկի POS տերմինալների միջոցով՝ ՀՀ դրամ՝ 2 %, ԱՄՆ դոլար՝ 2 %, Եվրո՝ 2 %.\n• Արթա համակարգի անդամ հանդիսացող ՀՀ բանկերի բանկոմատներից և POS տերմինալների միջոցով՝ 2.5 %.\n• Այլ բանկերի բանկոմատներից և POS-տերմինալների միջոցով՝ 2.5 %, min 1,500 ՀՀ դրամ": "• At Bank service points: directly from card account (without POS terminal): According to current account cash withdrawal tariff.\n• From Bank ATMs, via Bank POS terminals: AMD: 2 %, USD: 2 %, EUR: 2 %.\n• From ATMs and POS terminals of RA banks members of ArCa system: 2.5 %.\n• From ATMs and POS terminals of other banks: 2.5 %, min 1,500 AMD",
+  "Քարտից քարտ փոխանցումներ EvocaTouch/EvocaOnline համակարգերի միջոցով Արթա անդամ և H2H կապող բանկերի վճարային քարտերին": "Card-to-Card Transfers via EvocaTouch/EvocaOnline Systems to Payment Cards of ArCa Members and H2H Connected Banks",
+  "Քարտի վերաթողարկում այլ պատճառներով": "Card Reissue for Other Reasons",
+  "Տոկոսագումարները տրամադրվում են եռամսյակային:": "Interest is paid quarterly.",
+  "Digital քարտից կանխիկացումը կամ կանխիկի մուտքագրումը Բանկի և ԱրՔա անդամ այլ բանկերի բանկոմատներով (ATM CASH-IN) հնարավոր է միայն PIN ծածկագրի առկայության դեպքում:": "Cash withdrawal from or cash deposit to a Digital card via ATMs (ATM CASH-IN) of the Bank and other ArCa member banks is possible only if a PIN code is available.",
+  "Նվազագույն մնացորդ, որի վրա իրականացվում է %-ների հաշվեգրում:": "Minimum balance on which interest is accrued."
 
 
 
