@@ -8531,7 +8531,30 @@
   "Գործարքի նվազագույն ծավալը չի կարող պակաս լինել 10.000 ՌԴ ռուբլուց:": "The minimum transaction volume cannot be less than RUB 10,000.",
   "Սակագները սահմանված են մեկ պայմանագրի համար մեկ ուղղությամբ, այսինքն՝ առք կամ վաճառք:": "Tariffs are set per contract in one direction, i.e., buy or sell.",
   "Սակագները չեն ներառում բորսաների միջնորդավճարները:": "Tariffs do not include exchange commissions.",
-  "Դիրքի հարկադիր փակման դեպքում կիրառվող տուգանք - Գործարքի ընդհանուր գումարի 3%:": "Penalty applied in case of forced position liquidation - 3% of the total transaction amount."
+  "Դիրքի հարկադիր փակման դեպքում կիրառվող տուգանք - Գործարքի ընդհանուր գումարի 3%:": "Penalty applied in case of forced position liquidation - 3% of the total transaction amount.",
+  "Պահառութային ծառայություններ": "Custodial Services",
+  "Պահառուական ծառայություններ": "Custodial Services",
+  "Արժեթղթերի հաշվի բացում ֆիզիկական անձի համար": "Opening a Securities Account for an Individual",
+  "2,000 ՀՀ դրամ": "AMD 2,000",
+  "Արժեթղթերի հաշվի բացում իրավաբանական անձի համար": "Opening a Securities Account for a Legal Entity",
+  "5,000 ՀՀ դրամ": "AMD 5,000",
+  "Դեպո հաշվի սպասարկում": "Depository Account Maintenance",
+  "0": "0",
+  "Արժեթղթերի մուտքագրում հաճախորդի դեպո հաշվին": "Crediting Securities to Client's Depository Account",
+  "Արժեթղթերի փոխանցումներ հաճախորդի պատվերով": "Transfers of Securities per Client's Order",
+  "Արժեթղթերի փոխանցում Բանկի հետ կնքված բրոքերային (դիլինգային) գործարքի արդյունքում": "Transfer of Securities Resulting from a Brokerage (Dealing) Transaction Concluded with the Bank",
+  "Արժեթղթերի ներպահառութային արգելադրում և/կամ գրավադրում": "Intra-depository Blocking and/or Pledging of Securities",
+  "Առևտրային արգելադրում": "Trading Blocking",
+  "1,000 ՀՀ դրամ": "AMD 1,000",
+  "Առևտրային արգելադրում Բանկի հետ կնքված բրոքերային (դիլինգային) գործարքի արդյունքում": "Trading Blocking Resulting from a Brokerage (Dealing) Transaction Concluded with the Bank",
+  "Արժեթղթերի ներպահառութային արգելադրման և գրավադրման դադարեցում": "Termination of Intra-depository Blocking and Pledging of Securities",
+  "Առևտրային արգելադրման դադարեցում": "Termination of Trading Blocking",
+  "Առևտրային արգելադրման դադարեցում Բանկի հետ կնքված բրոքերային (դիլինգային) գործարքի արդյունքում": "Termination of Trading Blocking Resulting from a Brokerage (Dealing) Transaction Concluded with the Bank",
+  "Արժեթղթերի հաշվի բացում, սպասարկում": "Opening and Maintenance of Securities Account",
+  "Պարտատոմսերի փոխանցում Բանկի հետ կնքված գործարքի արդյունքում": "Transfer of Bonds Resulting from a Transaction Concluded with the Bank",
+  "Պարտատոմսերի փոխանցում հաճախորդի հանձնարարականի հիման վրա": "Transfer of Bonds Based on Client's Instruction",
+  "500 ՀՀ դրամ": "AMD 500",
+  "Սակագները չեն ներառում Բանկի գործընկեր կազմակերպությունների կողմից գանձվող միջնորդավճարները:": "Tariffs do not include commissions charged by the Bank's partner organizations."
 
 
 
