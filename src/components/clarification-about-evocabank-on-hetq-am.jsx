@@ -1,178 +1,201 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import Header from './header';
 import Footer from './footer';
 
 export default function Evocapreparun() {
+  const { t } = useTranslation();
+
+  const relatedNews = [
+    {
+      id: 1,
+      title: 'Evocabank-ը ներգրավել է $10 մլն ստորադաս փոխառություն FIM-ից',
+      date: '05.10.2026',
+      image: 'https://www.evoca.am/images-cache/news/1/17908437653512/428x321.png',
+      alt: 'Armenia-UK Business Forum',
+      path: '/banking/usd-10-million-subordinated-deft-financing-from-finance-in-motion-to-evocabank',
+    },
+    {
+      id: 2,
+      title: 'Գործարքների արգելափակում 1 կոճակով',
+      date: '01.06.2026',
+      image: 'https://www.evoca.am/images-cache/news/1/17852444643548/428x321.png',
+      alt: 'TRF 2026',
+      path: '/news/block-transactions',
+    },
+    {
+      id: 3,
+      title: 'Ba3 վարկանիշ Moody’s-ից Evocabank-ին',
+      date: '18.08.2026',
+      image: 'https://www.evoca.am/images-cache/news/1/17870544210976/428x321.png',
+      alt: 'AUA 35',
+      path: '/news/moodys-rating',
+    },
+  ];
+
   return (
-    <div className="min-h-screen bg-white flex flex-col justify-between font-sans">
-      
+    <div className="w-full max-w-full overflow-x-clip min-h-screen bg-white flex flex-col justify-between font-sans text-gray-900">
       {/* Հեդրը (Header) */}
-      <Header />
+      <div className="w-full max-w-full overflow-x-clip">
+        <Header />
+      </div>
 
       {/* Հիմնական բովանդակություն */}
-      <main className="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12 w-full">
-        
+      <main className="flex-grow max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-8 sm:space-y-12 w-full min-w-0">
         {/* Վերադառնալ կոճակ և Հացի փշրանքներ (Breadcrumbs) */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          
-          <Link 
-            to="/all-news" 
-            className="inline-flex items-center space-x-2 bg-gray-100 hover:bg-gray-200 text-gray-900 font-medium px-5 py-2.5 rounded-full w-max transition-colors shadow-sm text-sm"
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 min-w-0">
+          <Link
+            to="/all-news"
+            className="inline-flex items-center space-x-2 bg-gray-100 hover:bg-gray-200 text-gray-900 font-medium px-4 sm:px-5 py-2 sm:py-2.5 rounded-full w-fit transition-colors shadow-sm text-xs sm:text-sm shrink-0"
           >
-            <svg className="w-4 h-4 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
+            <svg
+              className="w-4 h-4 rotate-180 shrink-0"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M9 5l7 7-7 7"
+              />
             </svg>
-            <span>Վերադառնալ</span>
+            <span>{t('Վերադառնալ')}</span>
           </Link>
 
-          <nav className="flex items-center space-x-2 text-sm text-gray-500 font-medium overflow-x-auto pb-2 sm:pb-0">
-            <Link to="/" className="hover:text-purple-700 transition-colors flex items-center">
+          <nav
+            aria-label="Breadcrumb"
+            className="flex items-center flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm text-gray-500 font-medium min-w-0"
+          >
+            <Link
+              to="/"
+              aria-label={t('Գլխավոր')}
+              className="hover:text-purple-700 transition-colors flex items-center shrink-0"
+            >
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="2"
+                  d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                />
               </svg>
             </Link>
-            <span className="text-gray-300">›</span>
-            <Link to="/all-news" className="hover:text-purple-700 transition-colors">
-              Նորություններ
+            <span className="text-gray-300 shrink-0">›</span>
+            <Link to="/all-news" className="hover:text-purple-700 transition-colors shrink-0">
+              {t('Նորություններ')}
             </Link>
-            <span className="text-gray-300">›</span>
-            <span className="hover:text-purple-700 transition-colors">
-              Բանկային
-            </span>
-            <span className="text-gray-300">›</span>
-            <span className="text-gray-900 font-semibold truncate max-w-[250px] sm:max-w-none">
-              ՊԱՐԶԱԲԱՆՈՒՄ
-
+            <span className="text-gray-300 shrink-0">›</span>
+            <Link to="/news/banking" className="hover:text-purple-700 transition-colors shrink-0">
+              {t('Բանկային')}
+            </Link>
+            <span className="text-gray-300 shrink-0">›</span>
+            <span className="text-gray-900 font-semibold break-words min-w-0">
+              {t('ՊԱՐԶԱԲԱՆՈՒՄ')}
             </span>
           </nav>
-
         </div>
 
         {/* Նորության գլխավոր վերնագիր և նկար */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-2">
-          
-          <div className="lg:col-span-6 space-y-6">
-            <Link 
-  to="/news/banking" 
-  className="flex items-center space-x-3 group cursor-pointer w-fit"
->
-  <span className="w-5 h-4 bg-purple-700 inline-block rounded-xs transition-transform group-hover:scale-110"></span>
-  <span className="text-purple-900 font-bold text-sm sm:text-base tracking-wide uppercase group-hover:text-purple-700 transition-colors">
-    Բանկային
-  </span>
-</Link>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center pt-1 sm:pt-2 min-w-0">
+          <div className="lg:col-span-6 space-y-4 sm:space-y-6 min-w-0">
+            <Link
+              to="/news/banking"
+              className="inline-flex items-center space-x-2.5 sm:space-x-3 group cursor-pointer w-fit"
+            >
+              <span className="w-4 h-3.5 sm:w-5 sm:h-4 bg-purple-700 inline-block rounded-xs transition-transform group-hover:scale-110 shrink-0"></span>
+              <span className="text-purple-900 font-bold text-xs sm:text-base tracking-wide uppercase group-hover:text-purple-700 transition-colors break-words">
+                {t('Բանկային')}
+              </span>
+            </Link>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-950 tracking-tight leading-tight">
-              ՊԱՐԶԱԲԱՆՈՒՄ
+            <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-gray-950 tracking-tight leading-tight break-words">
+              {t('ՊԱՐԶԱԲԱՆՈՒՄ')}
             </h1>
 
-            <p className="text-gray-700 text-base sm:text-lg leading-relaxed">
-                Hetq.am-ում հրապարակված նյութը պարունակում է իրականությանը չհամապատասխանող տեղեկատվություն։
+            <p className="text-gray-700 text-sm sm:text-base lg:text-lg leading-relaxed break-words">
+              {t(
+                'Hetq.am-ում հրապարակված նյութը պարունակում է իրականությանը չհամապատասխանող տեղեկատվություն։'
+              )}
             </p>
 
-            <div className="text-gray-400 font-medium text-sm pt-2">
-             05.06.2026
+            <div className="text-gray-400 font-medium text-xs sm:text-sm pt-1 sm:pt-2">
+              05.06.2026
             </div>
           </div>
 
-          <div className="lg:col-span-6">
-            <div className="w-full rounded-3xl overflow-hidden shadow-xl bg-purple-900">
-              <img 
-                src="https://www.evoca.am/images-cache/news/1/17806626445767/780x585.jpg" 
-                alt="Evocabank-ը PREPA Run 2026-ի գլխավոր հովանավոր" 
-                className="w-full h-auto object-cover"
+          <div className="lg:col-span-6 min-w-0 w-full">
+            <div className="w-full max-w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl bg-purple-900 aspect-[4/3]">
+              <img
+                src="https://www.evoca.am/images-cache/news/1/17806626445767/780x585.jpg"
+                alt={t('Evocabank-ը PREPA Run 2026-ի գլխավոր հովանավոր')}
+                className="w-full h-full object-cover block"
               />
             </div>
           </div>
-
         </div>
-{/* Ստորին մանրամասն բովանդակություն (Կենտրոնացված) */}
-        <div className="max-w-4xl mx-auto pt-8 pb-8 space-y-6 border-t border-gray-100 text-gray-700 text-base sm:text-lg leading-relaxed">
-          
+
+        {/* Ստորին մանրամասն բովանդակություն (Կենտրոնացված) */}
+        <div className="max-w-4xl mx-auto pt-6 sm:pt-8 pb-4 sm:pb-8 space-y-4 sm:space-y-6 border-t border-gray-100 text-gray-700 text-sm sm:text-base lg:text-lg leading-relaxed min-w-0 break-words">
           <p>
-            <a 
-              href="https://hetq.am/hy" 
-              target="_blank" 
-              rel="noopener noreferrer" 
+            <a
+              href="https://hetq.am/hy"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-purple-700 underline font-bold hover:text-purple-900"
             >
-             Hetq.am
-            </a>{' '}
--ում հրապարակված նյութը պարունակում է իրականությանը չհամապատասխանող տեղեկատվություն          </p>
-
-          <p >
-Նշված անձը Evocabank-ի հաճախորդ չէ և երբևէ չի հանդիսացել։
-
+              Hetq.am
+            </a>
+            {t('-ում հրապարակված նյութը պարունակում է իրականությանը չհամապատասխանող տեղեկատվություն։')}
           </p>
+
+          <p>{t('Նշված անձը Evocabank-ի հաճախորդ չէ և երբևէ չի հանդիսացել։')}</p>
 
           <p>
-Հետևաբար, տվյալ անձի՝ Evocabank-ի հաճախորդ լինելու վերաբերյալ ցանկացած պնդում կամ ենթադրություն փաստացի չէ և չի համապատասխանում իրականությանը։
-
+            {t(
+              'Հետևաբար, տվյալ անձի՝ Evocabank-ի հաճախորդ լինելու վերաբերյալ ցանկացած պնդում կամ ենթադրություն փաստացի չէ և չի համապատասխանում իրականությանը։'
+            )}
           </p>
+        </div>
 
-         
+        {/* 4. Այլ նորություններ (Other News Grid) */}
+        <div className="pt-8 sm:pt-16 border-t border-gray-100 space-y-6 sm:space-y-8 min-w-0">
+          <h2 className="text-xl sm:text-3xl font-black text-gray-950 tracking-tight break-words">
+            {t('Այլ նորություններ')}
+          </h2>
 
-         
-
-          {/* 4. Այլ նորություններ (Other News Grid) */}
-                 <div className="pt-16 border-t border-gray-100 space-y-8">
-                   <h2 className="text-2xl sm:text-3xl font-black text-gray-950 tracking-tight">
-                     Այլ նորություններ
-                   </h2>
-         
-                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                     
-                     {/* Քարտ 1 */}
-                     <Link to="/banking/usd-10-million-subordinated-deft-financing-from-finance-in-motion-to-evocabank" className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-xs hover:shadow-md hover:border-purple-300 transition-all flex flex-col group cursor-pointer">
-                       <div className="aspect-[439/320] w-full bg-gray-100 overflow-hidden">
-                         <img src="	https://www.evoca.am/images-cache/news/1/17908437653512/428x321.png" alt="Armenia-UK Business Forum" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                       </div>
-                       <div className="p-5 flex flex-col flex-grow space-y-3">
-                        
-                         <h3 className="font-bold text-gray-900 text-base sm:text-lg group-hover:text-purple-700 transition-colors line-clamp-2">
-                                 Evocabank-ը ներգրավել է $10 մլն ստորադաս փոխառություն FIM-ից                </h3>
-                         <span className="text-xs text-gray-400 mt-auto pt-2">05.10.2026</span>
-                       </div>
-                     </Link>
-         
-                     {/* Քարտ 2 */}
-                     <Link to="/news/block-transactions" className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-xs hover:shadow-md hover:border-purple-300 transition-all flex flex-col group cursor-pointer">
-                       <div className="aspect-[439/320] w-full bg-gray-100 overflow-hidden">
-                         <img src="https://www.evoca.am/images-cache/news/1/17852444643548/428x321.png" alt="TRF 2026" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                       </div>
-                       <div className="p-5 flex flex-col flex-grow space-y-3">
-                         
-                         <h3 className="font-bold text-gray-900 text-base sm:text-lg group-hover:text-purple-700 transition-colors line-clamp-2">
-                           Գործարքների արգելափակում 1 կոճակով
-                         </h3>
-                         <span className="text-xs text-gray-400 mt-auto pt-2">01.06.2026</span>
-                       </div>
-                     </Link>
-         
-                     {/* Քարտ 3 */}
-                     <Link to="/news/moodys-rating" className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-xs hover:shadow-md hover:border-purple-300 transition-all flex flex-col group cursor-pointer">
-                       <div className="aspect-[439/320] w-full bg-gray-100 overflow-hidden">
-                         <img src="	https://www.evoca.am/images-cache/news/1/17870544210976/428x321.png" alt="AUA 35" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                       </div>
-                       <div className="p-5 flex flex-col flex-grow space-y-3">
-                        
-                         <h3 className="font-bold text-gray-900 text-base sm:text-lg group-hover:text-purple-700 transition-colors line-clamp-2">
-                         Ba3 վարկանիշ Moody’s-ից Evocabank-ին
-                         </h3>
-                         <span className="text-xs text-gray-400 mt-auto pt-2">18.08.2026</span>
-                       </div>
-                     </Link>
-         
-                   </div>
-                 </div>
-
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 min-w-0">
+            {relatedNews.map((item) => (
+              <Link
+                key={item.id}
+                to={item.path}
+                className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-xs hover:shadow-md hover:border-purple-300 transition-all flex flex-col group cursor-pointer min-w-0"
+              >
+                <div className="aspect-[4/3] w-full bg-gray-100 overflow-hidden">
+                  <img
+                    src={item.image}
+                    alt={t(item.alt)}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 block"
+                  />
+                </div>
+                <div className="p-4 sm:p-5 flex flex-col flex-grow space-y-2 sm:space-y-3 min-w-0">
+                  <h3 className="font-bold text-gray-900 text-sm sm:text-lg group-hover:text-purple-700 transition-colors line-clamp-2 break-words">
+                    {t(item.title)}
+                  </h3>
+                  <span className="text-xs text-gray-400 mt-auto pt-2">{item.date}</span>
+                </div>
+              </Link>
+            ))}
+          </div>
         </div>
       </main>
 
       {/* Ֆութերը (Footer) */}
-      <Footer />
-
+      <div className="w-full max-w-full overflow-x-clip">
+        <Footer />
+      </div>
     </div>
   );
 }
