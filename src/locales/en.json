@@ -8493,7 +8493,14 @@
   "Պայմանագրի ժամկետի ավարտին բանալին չհանձնում": "Failure to Return Key Upon Expiration of Agreement",
   "Յուրաքանչյուր ուշացրած օրվա համար 1000 ՀՀ դրամ": "AMD 1,000 for each overdue day",
   "Իրերը Բանկի այլ տարածքում պահպանելու վճար": "Fee for Keeping Items in Another Area of the Bank",
-  "Ի պահ ընդունված յուրաքանչյուր օրվա համար 1000 ՀՀ դրամ": "AMD 1,000 for each day accepted for safekeeping"
+  "Ի պահ ընդունված յուրաքանչյուր օրվա համար 1000 ՀՀ դրամ": "AMD 1,000 for each day accepted for safekeeping",
+  "Այլ բանկերի թողարկած քարտերի սակագներ, բաց. MIR քարտերի": "Tariffs for Cards Issued by Other Banks, Excl. MIR Cards",
+  "Մատուցվող ծառայություններ": "Provided Services",
+  "ԱրՔա համակարգի անդամ չհանդիսացող, H2H կապուղով ԱրՔա համակարգի հետ չաշխատող բանկերի կողմից թողարկված քարտերով (բացառությամբ MIR համակարգի քարտերի) կանխիկացում": "Cash withdrawal using cards (excluding MIR system cards) issued by banks that are not members of the ArCa system and do not work with the ArCa system via H2H channel",
+  "Բանկի բանկոմատներից կանխիկացում": "Cash Withdrawal from Bank ATMs",
+  "1,5%  սպասարկման միջնորդավճար min 1,000 ՀՀ դրամ": "1.5% service commission, min AMD 1,000",
+  "Բանկի POS-տերմինալներից կանխիկացում": "Cash Withdrawal from Bank POS Terminals",
+  "3%  սպասարկման միջնորդավճար min 2,000 ՀՀ դրամ": "3% service commission, min AMD 2,000"
 
 
 
