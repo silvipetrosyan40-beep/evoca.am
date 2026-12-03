@@ -477,7 +477,7 @@ export default function GeneralInformationPage() {
               <nav className="flex flex-wrap gap-x-3 sm:gap-x-6 lg:gap-x-8 gap-y-1.5 py-2.5 sm:py-3 items-center text-xs sm:text-sm font-medium">
                 <button
                   type="button"
-                  onClick={() => handleNavigation('/hy/about/reports/audit')}
+                  onClick={() => handleNavigation('/hy/about/reports')}
                   className={`px-3 py-1 rounded-lg transition-colors cursor-pointer border-none whitespace-nowrap shrink-0 ${
                     isAuditActive
                       ? 'text-white font-bold bg-purple-900 shadow-inner'
