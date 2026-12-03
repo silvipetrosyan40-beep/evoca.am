@@ -925,6 +925,7 @@ import Contactt from './components/contactt'
 import Sitemap from './components/sitemap'
 import Branches from './components/branches'
 import TeghumAparik from './components/teghum-aparik'
+import List1 from './components/list-1'
 // Գլխավոր էջի բաղադրիչը
 
 function Home() {
@@ -1579,6 +1580,7 @@ export default function App() {
       <Route path="/cards/unionpay-gold" element={<UnionPayGold />} />
       <Route path="/cards/unionpay-platinum" element={<UnionPayPlatinum />} />
       <Route path="/cards/visa-business-card" element={<VisaBusinessCard />} />
+      <Route path="/hy/about/partners/list-1" element={<List1/>} />
       
       <Route path="/hy/loans" element={<Loans />} />
       <Route path="/loans/credit-history" element={<Credithistory />} />
