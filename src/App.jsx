@@ -924,6 +924,7 @@ import Bulletins from './components/bulletins'
 import Contactt from './components/contactt'
 import Sitemap from './components/sitemap'
 import Branches from './components/branches'
+import TeghumAparik from './components/teghum-aparik'
 // Գլխավոր էջի բաղադրիչը
 
 function Home() {
@@ -1908,22 +1909,289 @@ export default function App() {
   );
 }
 
+ //     import React, { useRef, useState } from 'react';
+// import { Link, useNavigate } from 'react-router-dom';
+// import { useTranslation } from 'react-i18next';
+// import { Swiper, SwiperSlide } from 'swiper/react';
+// import { Navigation } from 'swiper/modules';
+// import { Home, Globe, Search, Menu, ChevronDown, MapPin, HelpCircle, ArrowLeft } from 'lucide-react';
+// import Footer from './footer';
 
+// import 'swiper/css';
+// import 'swiper/css/navigation';
 
+// export default function ArcaUnionPayCard() {
+//   const { t, i18n } = useTranslation();
+//   const navigate = useNavigate();
 
-// <button onClick={() => handleNavigation('/online-apps/sme-lending')} className="w-full py-4 bg-purple-700 hover:bg-purple-800 text-white font-bold rounded-2xl shadow-md transition-all cursor-pointer border-none text-center block">
-//                 Դիմել առցանց
-//               </button>
+//   const prevRef = useRef(null);
+//   const nextRef = useRef(null);
+//   const [activeTab, setActiveTab] = useState('about');
+//   const [isOnlineAppsOpen, setIsOnlineAppsOpen] = useState(false);
+//   const [isContactOpen, setIsContactOpen] = useState(false);
+//   const [isLangOpen, setIsLangOpen] = useState(false);
 
+//   const languages = [
+//     { code: 'hy', label: 'Հայերեն' },
+//     { code: 'en', label: 'English' },
+//     { code: 'ru', label: 'Русский' },
+//   ];
 
+//   const handleNavigation = (path) => {
+//     navigate(path);
+//   };
 
+//   const handleLanguageChange = (lng) => {
+//     i18n.changeLanguage(lng);
+//     localStorage.setItem('i18nextLng', lng);
+//     setIsLangOpen(false);
+//   };
 
+//   // 14 հատ բիզնես վարկերի քարտեր սլայդերի համար
+//   const cards = [
+//     { id: 1, title: t('Արագ բիզնես վարկ/վարկային գիծ'), path: '/business-loans/fast-business-loan', image: 'https://www.evoca.am/images-cache/loans/1/17721008940374/415x261.png' },
+//     { id: 2, title: t('Տեքստիլ ոլորտում հումքի ներմուծմանն ուղղված վարկ'), path: '/business-loans/loans-for-importing-textile-raw-materials', image: 'https://www.evoca.am/images-cache/loans/1/17749381045652/415x261.png' },
+//     { id: 3, title: t('Բիզնես վարկերի վերաֆինանսավորում'), path: '/business-loans/Business-loan-refinancing', image: 'https://www.evoca.am/images-cache/loans/1/17822121684763/415x261.png' },
+//     { id: 4, title: t('Պարտատոմսերով ապահովված վարկ'), path: '/business-loans/Loan-secured-by-bonds', image: 'https://www.evoca.am/images-cache/loans/1/17848707149538/415x261.png' },
+//     { id: 5, title: t('Խոշոր և ՓՄՁ բիզնես վարկ'), path: '/business-loans/business-loan', image: 'https://www.evoca.am/images-cache/loans/1/16148637167789/415x261.jpg' },
+//     { id: 6, title: t('Evoca GO'), path: '/business-loans/evoca-go-loan', image: 'https://www.evoca.am/images-cache/loans/1/1614870243661/415x261.jpg' },
+//     { id: 7, title: t('Վարկեր ԳՀՀ - Էներգաարդյունավետություն ՓՄՁ-ների համար ծրագիր'), path: '/business-loans/loans-provided-within-the-framework-of-gaf-energy-efficiency-for-sme', image: 'https://www.evoca.am/images-cache/loans/1/16148681592638/415x261.jpg' },
+//     { id: 8, title: t('Ավանդի գրավով ապահովված վարկ / վարկային սահմանաչափ'), path: '/business-loans/deposit-secured-credit-line', image: 'https://www.evoca.am/images-cache/loans/1/16142658362638/415x261.jpg' },
+//     { id: 9, title: t('KFW ծրագիր՝ Բիզնեսի կանաչ ֆինանսավորում'), path: '/business-loans/loans-provided-within-the-framewok-of-renewable-energy-and-energy-saving-program', image: 'https://www.evoca.am/images-cache/loans/1/16148706367372/415x261.jpg' },
+//     { id: 10, title: t('Պարզ բիզնես վարկ'), path: '/business-loans/simple-business-loan', image: 'https://www.evoca.am/images-cache/loans/1/1614869229831/415x261.jpg' },
+//     { id: 11, title: t('Հաշվի վարկավորում'), path: '/business-loans/account-lending', image: 'https://www.evoca.am/images-cache/loans/1/16148678149192/415x261.jpg' },
+//     { id: 12, title: t('Վարկային գիծ'), path: '/business-loans/renewable-credit-line', image: 'https://www.evoca.am/images-cache/loans/1/16148665659945/415x261.jpg' },
+//     { id: 13, title: t('Արտադրողականության խթանման ծրագրի ներքո վարկ (գործում է մինչև 31.12.2026թ.)'), path: '/business-loans/loan-under-the-productivity-promotion-program', image: 'https://www.evoca.am/images-cache/loans/1/16148696068365/415x261.jpg' },
+//     { id: 14, title: t('KFW բանկի կողմից ՄՓՄՁ-ների ֆինանսավորում'), path: '/business-loans/kfw-bank-program-loan', image: 'https://www.evoca.am/images-cache/loans/1/16394873850552/415x261.png' },
+//   ];
 
+//   return (
+    // <div className="min-h-screen bg-white flex flex-col justify-between font-sans overflow-x-hidden">
+    //   {/* ՀԵԴԵՐ (HEADER) */}
+    //   <header className="w-full bg-white shadow-sm font-sans relative z-50">
+    //     {/* Վերին բար (Top Bar) */}
+    //     <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
+    //       <div className="flex flex-wrap xl:flex-nowrap justify-between items-center min-h-12 py-2.5 gap-y-2 gap-x-3 xl:gap-x-5 text-xs lg:text-sm xl:text-[15px] border-b border-gray-100">
 
-// <Link to="/news/products" className="flex items-center space-x-2 group w-fit no-underline">
-//   <span className="w-3 h-3 bg-pink-500 rounded-sm inline-block"></span>
-//   <span className="text-purple-700 font-bold text-sm sm:text-base group-hover:underline">Պրոդուկտներ</span>
-// </Link>
+    //         {/* Ձախ կողմի հղումներ */}
+    //         <nav className="flex flex-wrap items-center gap-x-3 sm:gap-x-4 xl:gap-x-6 gap-y-1.5 min-w-0">
+    //           <button
+    //             onClick={() => handleNavigation('/hy/loans')}
+    //             className="font-semibold text-purple-700 hover:text-purple-900 pb-0.5 border-b-2 border-purple-700 cursor-pointer bg-transparent border-t-0 border-x-0 whitespace-nowrap shrink-0"
+    //           >
+    //             {t('Անհատ')}
+    //           </button>
+    //           <button
+    //             onClick={() => handleNavigation('/hy/business')}
+    //             className="text-gray-700 hover:text-gray-900 font-medium transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0"
+    //           >
+    //             {t('Բիզնես')}
+    //           </button>
+    //           <button
+    //             onClick={() => handleNavigation('/hy/instant-payments')}
+    //             className="text-gray-700 hover:text-gray-900 font-medium transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0"
+    //           >
+    //             {t('Ակնթարթային վճարումներ')}
+    //           </button>
+    //           <button
+    //             onClick={() => handleNavigation('/hy/about')}
+    //             className="text-gray-700 hover:text-gray-900 font-medium transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0"
+    //           >
+    //             {t('Մեր մասին')}
+    //           </button>
+    //           <button
+    //             onClick={() => handleNavigation('/hy/news')}
+    //             className="text-gray-700 hover:text-gray-900 font-medium transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0"
+    //           >
+    //             {t('Նորություններ')}
+    //           </button>
+    //           <button
+    //             onClick={() => handleNavigation('/hy/blog')}
+    //             className="text-gray-700 hover:text-gray-900 font-medium transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0"
+    //           >
+    //             {t('Բլոգ')}
+    //           </button>
+    //           <button
+    //             onClick={() => handleNavigation('/hy/career')}
+    //             className="text-gray-700 hover:text-gray-900 font-medium transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0"
+    //           >
+    //             {t('Կարիերա')}
+    //           </button>
 
+    //           {/* Առցանց հայտեր Dropdown */}
+    //           <div className="relative shrink-0">
+    //             <button
+    //               onClick={() => { setIsOnlineAppsOpen(!isOnlineAppsOpen); setIsContactOpen(false); setIsLangOpen(false); }}
+    //               className="flex items-center space-x-1 font-semibold text-purple-700 hover:text-purple-900 transition-colors cursor-pointer bg-transparent border-none whitespace-nowrap"
+    //             >
+    //               <span>{t('Առցանց հայտեր')}</span>
+    //               <ChevronDown className={`w-4 h-4 transition-transform ${isOnlineAppsOpen ? 'rotate-180' : ''}`} />
+    //             </button>
 
+    //             {isOnlineAppsOpen && (
+    //               <div className="absolute left-0 mt-2 w-56 bg-white rounded-2xl shadow-xl border border-gray-100 py-3 z-50">
+    //                 <button onClick={() => { handleNavigation('/online-apps/sme-lending'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
+    //                   {t('ՓՄՁ վարկավորում')}
+    //                 </button>
+    //                 <button onClick={() => { handleNavigation('/online-apps/visa-infinite'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
+    //                   {t('Visa Infinite')}
+    //                 </button>
+    //                 <button onClick={() => { handleNavigation('/online-apps/mastercard-gold'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
+    //                   {t('MasterCard Gold')}
+    //                 </button>
+    //                 <button onClick={() => { handleNavigation('/online-apps/visa-gold'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
+    //                   {t('Visa Gold')}
+    //                 </button>
+    //               </div>
+    //             )}
+    //           </div>
 
+    //           {/* Հետադարձ կապ Dropdown */}
+    //           <div className="relative shrink-0">
+    //             <button
+    //               onClick={() => { setIsContactOpen(!isContactOpen); setIsOnlineAppsOpen(false); setIsLangOpen(false); }}
+    //               className="flex items-center space-x-1 font-semibold text-purple-700 hover:text-purple-900 transition-colors cursor-pointer bg-transparent border-none whitespace-nowrap"
+    //             >
+    //               <span>{t('Հետադարձ կապ')}</span>
+    //               <ChevronDown className={`w-4 h-4 transition-transform ${isContactOpen ? 'rotate-180' : ''}`} />
+    //             </button>
+
+    //             {isContactOpen && (
+    //               <div className="absolute left-0 mt-2 w-64 bg-white rounded-2xl shadow-xl border border-gray-100 py-4 px-2 z-50 space-y-2 text-sm">
+    //                 <a href="tel:+37410605555" className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors">+374 10 605555</a>
+    //                 <a href="tel:+37498205555" className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors">+374 98 205555</a>
+    //                 <a href="tel:+37499605555" className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors">+374 99 605555</a>
+    //                 <a href="tel:8444" className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors">8444</a>
+    //                 <button onClick={() => { handleNavigation('/callback-order'); setIsContactOpen(false); }} className="w-full text-left px-4 py-2.5 font-bold text-purple-700 hover:bg-purple-50 rounded-xl transition-colors bg-transparent border-none cursor-pointer">
+    //                   {t('Պատվիրել զանգ')}
+    //                 </button>
+    //               </div>
+    //             )}
+    //           </div>
+    //         </nav>
+
+    //         {/* Աջ կողմի գործիքներ և իկոնկաներ */}
+    //         <div className="flex items-center space-x-2.5 sm:space-x-3.5 text-gray-700 shrink-0 ml-auto">
+    //           <button onClick={() => handleNavigation('/branches')} aria-label={t('Մասնաճյուղեր')} className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer p-1">
+    //             <MapPin className="w-4 h-4 sm:w-5 sm:h-5" />
+    //           </button>
+    //           <button onClick={() => handleNavigation('/help')} aria-label={t('Օգնություն')} className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer p-1">
+    //             <HelpCircle className="w-4 h-4 sm:w-5 sm:h-5" />
+    //           </button>
+
+    //           {/* Գլոբուսի կոճակ՝ լեզուների ցուցակով */}
+    //           <div className="relative">
+    //             <button
+    //               onClick={() => { setIsLangOpen(!isLangOpen); setIsOnlineAppsOpen(false); setIsContactOpen(false); }}
+    //               aria-label={t('Լեզու')}
+    //               className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer flex items-center p-1"
+    //             >
+    //               <Globe className="w-4 h-4 sm:w-5 sm:h-5" />
+    //             </button>
+
+    //             {isLangOpen && (
+    //               <div className="absolute right-0 mt-2 w-36 bg-white rounded-2xl shadow-xl border border-gray-100 py-2 z-50">
+    //                 {languages.map((lang) => (
+    //                   <button
+    //                     key={lang.code}
+    //                     onClick={() => handleLanguageChange(lang.code)}
+    //                     className={`w-full text-left px-4 py-2 text-sm transition-colors bg-transparent border-none cursor-pointer ${
+    //                       (i18n.language || 'hy').startsWith(lang.code)
+    //                         ? 'font-bold text-purple-700 bg-purple-50'
+    //                         : 'text-gray-700 hover:bg-purple-50 hover:text-purple-700'
+    //                     }`}
+    //                   >
+    //                     {lang.label}
+    //                   </button>
+    //                 ))}
+    //               </div>
+    //             )}
+    //           </div>
+
+    //           <button onClick={() => handleNavigation('/search')} aria-label={t('Որոնել')} className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer p-1">
+    //             <Search className="w-4 h-4 sm:w-5 sm:h-5" />
+    //           </button>
+    //           <button onClick={() => handleNavigation('/menu')} aria-label={t('Գլխավոր մենյու')} className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer p-1">
+    //             <Menu className="w-5 h-5 sm:w-6 sm:h-6" />
+    //           </button>
+    //         </div>
+    //       </div>
+    //     </div>
+
+    //    {/* Հիմնական նավիգացիա (Main Navigation) */}
+    //     <div className="max-w-[1600px] mx-auto px-3 sm:px-6 lg:px-8">
+    //       <div className="flex justify-between items-center min-h-16 sm:min-h-20 py-2 gap-2 sm:gap-4 lg:gap-6">
+    //         <div className="flex items-center gap-3 sm:gap-5 lg:gap-7 xl:gap-10 min-w-0">
+    //           <div
+    //             onClick={() => handleNavigation('/')}
+    //             className="flex items-center cursor-pointer shrink-0 select-none"
+    //           >
+    //             <span className="text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-tight text-gray-700 leading-none">
+    //               evoca
+    //             </span>
+    //             <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 bg-purple-600 rounded-full ml-0.5 mb-2.5 sm:mb-3"></span>
+    //           </div>
+
+    //           <nav className="hidden md:flex flex-wrap lg:flex-nowrap items-center gap-x-2.5 lg:gap-x-4 xl:gap-x-6 2xl:gap-x-7 gap-y-1 text-xs lg:text-[13px] xl:text-[15px] min-w-0">
+    //             <button
+    //               onClick={() => handleNavigation('/hy/business')}
+    //               className="text-gray-900 font-medium hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0 py-1"
+    //             >
+    //               {t('Վարկեր')}
+    //             </button>
+    //             <button
+    //               onClick={() => handleNavigation('/hy/leasing-evoca')}
+    //               className="text-gray-900 font-medium hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0 py-1"
+    //             >
+    //               {t('լիզինգ')}
+    //             </button>
+    //             <button
+    //               onClick={() => handleNavigation('/hy/business-account-opening-and-services')}
+    //               className="text-gray-900 font-medium hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0 py-1"
+    //             >
+    //               {t('Հաշիվներ')}
+    //             </button>
+    //             <button
+    //               onClick={() => handleNavigation('/hy/business-classical-deposit')}
+    //               className="text-gray-900 font-medium hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0 py-1"
+    //             >
+    //               {t('Ավանդներ')}
+    //             </button>
+    //             <button
+    //               onClick={() => handleNavigation('/hy/business-investment-services')}
+    //               className="text-gray-900 font-medium hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0 py-1"
+    //             >
+    //               {t('Արժեթղթերի շուկա')}
+    //             </button>
+    //             <button
+    //               onClick={() => handleNavigation('/hy/guarantee')}
+    //               className="text-gray-900 font-medium hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0 py-1"
+    //             >
+    //               {t('Առևտրի ֆինանսավորում')}
+    //             </button>
+    //             <button
+    //               onClick={() => handleNavigation('/hy/v-pos-terminal')}
+    //               className="text-gray-900 font-medium hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0 py-1"
+    //             >
+    //               {t('Դիջիթալ')}
+    //             </button>
+    //             <button
+    //               onClick={() => handleNavigation('/hy/individual-safe-deposit-boxes')}
+    //               className="text-gray-900 font-medium hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer whitespace-nowrap shrink-0 py-1"
+    //             >
+    //               {t('Այլ')}
+    //             </button>
+    //           </nav>
+    //         </div>
+
+    //         <div className="shrink-0">
+    //           <button
+    //             onClick={() => handleNavigation('/evoca-online')}
+    //             className="bg-purple-700 hover:bg-purple-800 text-white font-semibold px-3.5 py-2 sm:px-5 sm:py-2.5 lg:px-6 lg:py-3 text-xs sm:text-sm xl:text-[15px] rounded-2xl shadow-md transition-all duration-200 ease-in-out flex items-center justify-center cursor-pointer border-none whitespace-nowrap"
+    //           >
+    //             {t('EvocaONLINE')}
+    //           </button>
+    //         </div>
+    //       </div>
+    //     </div>
+    //   </header>

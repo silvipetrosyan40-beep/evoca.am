@@ -8024,7 +8024,14 @@
   "Կանխիկացման սահմանաչափի փոփոխություն մինչև 5 մլն ՀՀ դրամի դեպքում": "Cash Withdrawal Limit Change for Amounts up to 5 Million AMD",
   "Ամսական 2000 ՀՀ դրամ, իսկ միջոցների անբավարարության դեպքում՝ հաշվի մնացորդի չափով": "2,000 AMD per month, and in case of insufficient funds: up to the account balance",
   "4U.am Gift card": "4U.am Gift card",
-  "EVOCA Gift քարտով կատարվող գործարքներ": "Transactions Performed with EVOCA Gift Card"
+  "EVOCA Gift քարտով կատարվող գործարքներ": "Transactions Performed with EVOCA Gift Card",
+  "Homplex Gift card": "Homplex Gift card",
+  "• Նվազագույնը՝ 10 000 ՀՀ դրամ\n• Առավելագույնը՝ 2 000 000 ՀՀ դրամ": "• Minimum: 10,000 AMD\n• Maximum: 2,000,000 AMD",
+  "Քարտի գործողության ժամկետ": "Card Validity Period",
+  "Քարտի թողարկման պահից 8 ամիս": "8 months from the date of card issuance",
+  "Homplex gift քարտով կատարվող գործարքներ": "Transactions Performed with Homplex Gift Card",
+  "«Հոմպլեքս Հիվեր Սփըլ» ՍՊԸ կազմակերպության տարածքում տեղադրված POS-տերմինալներով միայն անկանխիկ վճարումներ կատարելու նպատակով։ Քարտը համարվում է վավերական Քարտի դիմերեսին նշված ժամկետի սահմաններում": "Solely for making non-cash payments via POS terminals installed on the premises of \"Homplex Hiver Supply\" LLC. The card is considered valid within the period indicated on the front of the Card",
+  "Մնացորդի տեղափոխում այլ Նվեր քարտի կատարվում է բացառապես արդեն իսկ Հաճախորդին Կցագրված և ժամկետանց/կորցրած/վնասված Նվեր քարտերի կամ չկցագրված, սակայն գործողության ժամկետի մեջ գտնվող քարտերի դեպքում, երբ հնարավոր է նույնականացնել Նվեր քարտը գնող հաճախորդին, ով նշված դեպքում իրավասու է ներկայացնել մնացորդի տեղափոխման դիմումը": "Balance transfer to another Gift Card is carried out exclusively for Gift Cards already linked to the Customer that are expired/lost/damaged, or unlinked cards within their validity period when it is possible to identify the customer who purchased the Gift Card, who in such case is authorized to submit a balance transfer application"
 
 
 
