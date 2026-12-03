@@ -8407,7 +8407,19 @@
   "Մեկ հաճախորդի՝ տվյալ վճարային համակարգով գործարքների քանակի առավելագույն օրական սահմանաչափ": "Maximum Daily Limit on Number of Transactions per Customer in the Given Payment System",
   "5": "5",
   "Մեկ հաճախորդի՝ տվյալ վճարային համակարգով գործարքների ծավալի օրական առավելագույն սահմանաչափ": "Maximum Daily Limit on Volume of Transactions per Customer in the Given Payment System",
-  "• 1,000,000 ՀՀ դրամ\n• 2000 ԱՄՆ դոլար\n• 1,600 եվրո\n• 26,000 ռուբլի": "• AMD 1,000,000\n• USD 2,000\n• EUR 1,600\n• RUB 26,000"
+  "• 1,000,000 ՀՀ դրամ\n• 2000 ԱՄՆ դոլար\n• 1,600 եվրո\n• 26,000 ռուբլի": "• AMD 1,000,000\n• USD 2,000\n• EUR 1,600\n• RUB 26,000",
+  "Անկանխիկ ոսկով փոխանցումներ": "Book-Entry Gold Transfers",
+  "Ներբանկային փոխանցումներ": "Intra-bank Transfers",
+  "Միջբանկային փոխանցումներ": "Interbank Transfers",
+  "20,000 ՀՀ դրամ": "AMD 20,000",
+  "Վճարային վավերապայմանների փոփոխման հարցումներ": "Payment Details Amendment Requests",
+  "25,000 ՀՀ դրամ": "AMD 25,000",
+  "Վճարման հանձնարարականի չեղյալ համարելու վերաբերյալ հարցումներ": "Requests to Cancel Payment Orders",
+  "Կատարված փոխանցումներով գումարների որոնման հարցումներ": "Tracing Requests for Funds in Executed Transfers",
+  "Վճարման հանձնարարագրերի S.W.I.F.T. կրկնօրինակների տրամադրում": "Issuance of S.W.I.F.T. Duplicates of Payment Orders",
+  "Մինչև ժ. 15:30 ներկայացված վճարման հանձնարարագրերը Բանկի կողմից կատարվում են նույն բանկային օրը, իսկ ժ. 15:30-ից հետո ներկայացված վճարման հանձնարարագրերը Բանկի կողմից կատարվում են մեկ բանկային օրվա ընթացքում: Անկանխիկ ոսկով փոխանցում կատարելու, ինչպես նաև անկանխիկ ոսկու առ ու վաճառքի յուրաքանչյուր գործառնության նվազագույն սահմանաչափը սահմանված է՝ 31.0 գրամ:": "Payment orders submitted before 15:30 are executed by the Bank on the same banking day, while payment orders submitted after 15:30 are executed by the Bank within one banking day. The minimum limit for making a book-entry gold transfer, as well as for each book-entry gold purchase and sale transaction, is set at 31.0 grams.",
+  "Նշված միջնորդավճարից բացի, լրացուցիչ գանձվում են Բանկի կատարված ծախսերը այլ (ոչ Բանկի թղթակից) բանկերի կողմից գանձված համապատասխան միջնորդավճարների չափով:": "In addition to the specified commission, expenses incurred by the Bank are charged in the amount of the corresponding commissions charged by other (non-correspondent) banks.",
+  "Միջնորդավճարները ներկայացված են ներառյալ ԱԱՀ:": "Commissions are inclusive of VAT."
 
 
 
