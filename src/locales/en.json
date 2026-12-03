@@ -7921,7 +7921,28 @@
   "Քարտի վերաթողարկում այլ պատճառներով": "Card Reissue for Other Reasons",
   "Տոկոսագումարները տրամադրվում են եռամսյակային:": "Interest is paid quarterly.",
   "Digital քարտից կանխիկացումը կամ կանխիկի մուտքագրումը Բանկի և ԱրՔա անդամ այլ բանկերի բանկոմատներով (ATM CASH-IN) հնարավոր է միայն PIN ծածկագրի առկայության դեպքում:": "Cash withdrawal from or cash deposit to a Digital card via ATMs (ATM CASH-IN) of the Bank and other ArCa member banks is possible only if a PIN code is available.",
-  "Նվազագույն մնացորդ, որի վրա իրականացվում է %-ների հաշվեգրում:": "Minimum balance on which interest is accrued."
+  "Նվազագույն մնացորդ, որի վրա իրականացվում է %-ների հաշվեգրում:": "Minimum balance on which interest is accrued.",
+  "Evoca Gift Card": "Evoca Gift Card",
+  "Arca Gift card": "Arca Gift card",
+  "Նվեր քարտի համալրման գումար": "Gift Card Top-Up Amount",
+  "• Նվազագույնը՝ 10 000 ՀՀ դրամ\n• Առավելագույնը՝ 1 000 000 ՀՀ դրամ": "• Minimum: 10,000 AMD\n• Maximum: 1,000,000 AMD",
+  "Քարտի գործողության ժամկետ": "Card Validity Period",
+  "Քարտի թողարկման պահից 6 ամիս": "6 months from the moment of card issuance",
+  "Evoca Gift քարտով կատարվող գործարքներ": "Transactions Performed with Evoca Gift Card",
+  "ՀՀ տարածքում գտնվող առևտրային սպասարկման կետեր": "Merchant service points located in the territory of RA",
+  "Կանխիկացում": "Cash Withdrawal",
+  "Չի թույլատրվում": "Not permitted",
+  "Չի սահմանվում": "Not set",
+  "Անվճար": "Free",
+  "Քարտի վերաթողարկում": "Card Reissue",
+  "Չի վերաթողարկվում": "Not reissued",
+  "Մնացորդի տեղափոխության միջնորդավճար": "Balance Transfer Fee",
+  "4 900 ՀՀ դրամ": "4,900 AMD",
+  "1 000 ՀՀ դրամ": "1,000 AMD",
+  "Ակտիվացված քարտի գործողության ժամկետի ավարտից հետո ամսական սպասարկման վճար": "Monthly Servicing Fee After Expiration of Activated Card Validity Period",
+  "10% ժամկետի ավարտի օրվա դրությամբ քարտային հաշվի մնացորդի նկատմամբ": "10% on the card account balance as of the expiration date",
+  "Սահմանափակված են հետևյալ գործարքները՝ կանխիկացում, կանխիկի մուտքագրում վճարային տերմինալներով և անկանխիկ փոխանցմամբ, հաշվից հաշիվ փոխանցումներ, կոմունալ վճարումներ, էլեկտրոնային դրամապանակների համալրում, բեթինգ/գեմբլինգ գործարքները, ինչպես նաև ֆինանսական ծառայությունների վճարման գործարքները (այդ թվում՝ վարկի մարում, ավանդի համալրում և այլն):": "The following transactions are restricted: cash withdrawal, cash deposit via payment terminals and non-cash transfer, account-to-account transfers, utility payments, topping up e-wallets, betting/gambling transactions, as well as payment transactions for financial services (including loan repayment, deposit top-up, etc.).",
+  "Մնացորդի տեղափոխում այլ Նվեր քարտի կատարվում է բացառապես արդեն իսկ Հաճախորդին կցագրված և ժամկետանց/կորցրած/վնասված Նվեր քարտերի կամ չկցագրված, սակայն գործողության ժամկետի մեջ գտնվող քարտերի դեպքում, երբ հնարավոր է նույնականացնել Նվեր քարտը գնող հաճախորդին, ով նշված դեպքում իրավասու է ներկայացնել մնացորդի տեղափոխման դիմումը:": "Balance transfer to another Gift Card is carried out exclusively for Gift Cards already linked to the Customer that are expired/lost/damaged, or unlinked cards within their validity period when it is possible to identify the customer who purchased the Gift Card, who in such case is entitled to submit a balance transfer application."
 
 
 
