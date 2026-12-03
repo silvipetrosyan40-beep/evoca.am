@@ -8457,6 +8457,20 @@
   "Նշված ժամկետում հայտ չներկայացնելու և Բանկում առկա կանխիկ միջոցների անբավարարության դեպքում, ներկայացվում է ՀՀ ԿԲ-ից կանխիկ գումարի ձեռք բերման «շտապ» հայտ, որի համար հաճախորդից գանձվում է պահանջվող գումարի 0.5 %-ը:": "If a request is not submitted within the specified period and there is a shortage of cash funds available at the Bank, an «urgent» request is submitted to the CBA to obtain cash, for which 0.5% of the required amount is charged to the customer.",
   "Բանկի գործառնական դրամարկղերում կանխիկ մուտքագրված գումարների սահմաններում, նույն արժույթով կանխիկացումը իրականացվում է առանց միջնորդավճար գանձելու:": "Within the limits of cash amounts deposited at the Bank's operational cash desks, cash withdrawal in the same currency is carried out without charging a commission.",
   "Հիփոթեքային վարկերի տրամադրման դեպքում կանխիկացման վճարը սահմանվում է 0 %:": "For mortgage loans, the cash withdrawal fee is set at 0%.",
+  "Միջնորդավճարները ներկայացված են ներառյալ ԱԱՀ:": "Commissions are inclusive of VAT.",
+  "Հաշիվների հեռակառավարում EvocaTOUCH, EvocaONLINE": "Remote Account Management EvocaTOUCH, EvocaONLINE",
+  "Ֆիզիկական անձանց համար - Գործարքի դիտում": "For Individuals - Transaction Viewing",
+  "Ֆիզիկական անձանց համար - Գործառնությունների կատարում": "For Individuals - Performing Operations",
+  "Ֆիզիկական անձանց համար - Գործառնությունների կատարում Vasco Digipass Mobile բջջային հավելվածի միջոցով կամ Vasco Token Digipass GO-6 սարքի կիրառմամբ": "For Individuals - Performing Operations via Vasco Digipass Mobile Application or Using Vasco Token Digipass GO-6 Device",
+  "միացումը՝ 0, սպասարկումը՝ տարեկան 3,000 ՀՀ դրամ": "connection: 0, maintenance: AMD 3,000 per year",
+  "Ֆիզիկական անձանց համար - Token Digipass GO-6 սարքի կորստի դեպքում": "For Individuals - In Case of Loss of Token Digipass GO-6 Device",
+  "5,000 ՀՀ դրամ": "AMD 5,000",
+  "Իրավաբանական անձանց համար - Գործարքի դիտում": "For Legal Entities - Transaction Viewing",
+  "Իրավաբանական անձանց համար - Գործառնությունների կատարում Vasco Digipass Mobile բջջային հավելվածի միջոցով կամ Vasco Token Digipass GO-6 սարքի կիրառմամբ": "For Legal Entities - Performing Operations via Vasco Digipass Mobile Application or Using Vasco Token Digipass GO-6 Device",
+  "ամսական՝ 3,000 ՀՀ դրամ + N x 500 ՀՀ դրամ (N - օգտագործողների քանակ)": "monthly: AMD 3,000 + N x AMD 500 (N - number of users)",
+  "Իրավաբանական անձանց համար - Token Digipass GO-6 սարքի կորստի դեպքում": "For Legal Entities - In Case of Loss of Token Digipass GO-6 Device",
+  "Ծառայությունից օգտվող հաճախորդին անվտանգության սարքեր չեն տրամադրվում: Հաճախորդը համակարգ է մուտք գործում իր գրանցված Մուտքանունի և գաղտնաբառի միջոցով:": "Security devices are not provided to customers using the service. The customer logs into the system using their registered Username and password.",
+  "Vasco Digipass Mobile անվտանգության բջջային հավելվածը ներբեռնվում է հաճախորդի՝ iOS կամ Android օպերացիոն համակարգով գործող սմարթֆոնի կամ պլանշետի մեջ և կիրառվում է համակարգ մուտք գործելու անվտանգության համապատասխան գաղտնանիշերի գեներացման համար: Vasco Token Digipass GO-6 անվտանգության սարքը հանդիսանում է Բանկի սեփականությունը, այն տրվում է հաճախորդին՝ համակարգ մուտք գործելու անվտանգության համապատասխան գաղտնանիշերի գեներացման համար:": "The Vasco Digipass Mobile security mobile application is downloaded onto the customer's smartphone or tablet running iOS or Android operating system and is used to generate the relevant security passcodes to log into the system. The Vasco Token Digipass GO-6 security device is the property of the Bank and is provided to the customer to generate the relevant security passcodes to log into the system.",
   "Միջնորդավճարները ներկայացված են ներառյալ ԱԱՀ:": "Commissions are inclusive of VAT."
 
 
