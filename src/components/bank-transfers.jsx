@@ -845,7 +845,7 @@ export default function GeneralInformationPage() {
                   {t('Գումարը ստացողին հասնում է ամբողջական')}
                 </span>
               </li>
-              <li className="flex items-start gap-2.5 sm:gap-3 min-w-0">
+              <li className="flex items-startx gap-2.5 sm:gap-3 min-w-0">
                 <span className="text-purple-700 font-bold shrink-0">[4]</span>
                 <span className="min-w-0 break-words">
                   {t('Ծախսերը շահառուի հաշվին:')}

@@ -8373,7 +8373,26 @@
   "ՀՀ դրամով փոխանցումների կատարման տևողությունը ՀՀ տարածքում կազմում է 1 բանկային օր:": "The execution period for AMD transfers within the Republic of Armenia is 1 banking day.",
   "Ծախսերը փոխանցող հաճախորդի հաշվին:": "Charges at the remitter's account.",
   "Գումարը ստացողին հասնում է ամբողջական": "The amount reaches the beneficiary in full",
-  "Ծախսերը շահառուի հաշվին:": "Charges at the beneficiary's account."
+  "Ծախսերը շահառուի հաշվին:": "Charges at the beneficiary's account.",
+  "- ը արագ դրամական փոխանցումների համակարգ է նախատեսված ֆիզիկական անձանց միջև ոչ առևտրային դրամական փոխանցումների իրականացման համար: Համակարգի միջոցով կարող եք իրականացնել փոխանցումներ Հայաստանից դեպի ՌԴ և հակառակ ուղղությամբ:": " is an express money transfer system designed for non-commercial money transfers between individuals. Through the system, you can make transfers from Armenia to the Russian Federation and vice versa.",
+  "Դեպի ՌԴ կատարվող փոխանցումների համար գործում են հետևյալ պայմանները՝": "The following terms apply to transfers to the Russian Federation:",
+  "Փոխանցումների իրականացման արժույթ": "Transfer Currency",
+  "ՀՀ դրամով, ՌԴ ռուբլով, ԱՄՆ դոլարով և եվրոյով": "In AMD, RUB, USD, and EUR",
+  "1 փոխանցման առավելագույն գումար": "Maximum Amount per 1 Transfer",
+  "• Մեկ գործարքի գումարը չի կարող գերազանցել 5 000 000 դրամը, 10 000 ԱՄՆ դոլարը/եվրոն և 500 000 ռուսական ռուբլին\n• Մեկ գործարքի գումարը չի կարող պակաս լինել 1 000 դրամից, 2 ԱՄՆ դոլարից/եվրոյից և 100 ռուսական ռուբլուց\n• Ամսական կտրվածքով մեկ անձի կողմից փոխանցվող ընդհանուր գումարը չի կարող գերազանցել 20 000 000 դրամը, կամ 50 000 ԱՄՆ դոլարը/եվրոն կամ 5 000 000 ռուսական ռուբլին": "• A single transaction amount cannot exceed AMD 5,000,000, USD/EUR 10,000, and RUB 500,000\n• A single transaction amount cannot be less than AMD 1,000, USD/EUR 2, and RUB 100\n• The total amount transferred by one person per month cannot exceed AMD 20,000,000, or USD/EUR 50,000, or RUB 5,000,000",
+  "Վճարումների իրականացման արժույթ": "Payout Currency",
+  "ԱՄՆ դոլար, եվրո, ՀՀ դրամ և ՌԴ ռուբլի": "USD, EUR, AMD, and RUB",
+  "Փոխանցման կատարման արագություն": "Transfer Speed",
+  "5-10 րոպե": "5–10 minutes",
+  "Ստացող կողմի առավելագույն գումար": "Maximum Amount for Recipient",
+  "Մեկ անձի կողմից ամսվա ընթացքում ստացված փոխանցումների ընդհանուր գումարը չպետք է գերազանցի՝ 20 մլն ՀՀ դրամը, 5 մլն ռուսական ռուբլին": "The total amount of transfers received by one person during a month must not exceed AMD 20 million or RUB 5 million",
+  "Միջնորդավճար": "Commission",
+  "Փոխանցվող գումարի 1%": "1% of the transferred amount",
+  "1-100 ԱՄՆ դոլար": "USD 1–100",
+  "2 ԱՄՆ դոլար": "USD 2",
+  "Դրամական փոխանցման ստացման ժամկետ": "Money Transfer Claim Period",
+  "Դրամական փոխանցումը ենթակա է ստացման 6 ամսվա ընթացքում: Այս դեպքում միջնորդավճարը հետ չի վերադարձվում": "The money transfer is subject to claim within 6 months. In this case, the commission is not refunded",
+  "Փոխանցում իրականացնելու համար անհրաժեշտ է ներկայացնել անձը հաստատող փաստաթուղթ և տրամադրել հստակ տվյալներ ստացողի վերաբերյալ՝ երկիր, քաղաք, անուն ազգանուն, հեռախոսահամար:": "To make a transfer, you must present an identification document and provide clear details about the recipient: country, city, first and last name, and phone number."
 
 
 
