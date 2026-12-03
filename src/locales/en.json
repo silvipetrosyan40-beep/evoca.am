@@ -7886,7 +7886,31 @@
   "Գործարքների վերաբերյալ SMS հաղորդագրությունների ստացում (մինչև 5,000 ՀՀ դրամ գործարքներ)": "Receiving SMS Notifications on Transactions (Transactions up to 5,000 AMD)",
   "• ArCa AMD՝ 20 ՀՀ դրամ\n• ArCa USD՝ 20 ՀՀ դրամ\n• ArCa EUR՝ 20 ՀՀ դրամ\n• ArCa RUB՝ 20 ՀՀ դրամ": "• ArCa AMD: 20 AMD\n• ArCa USD: 20 AMD\n• ArCa EUR: 20 AMD\n• ArCa RUB: 20 AMD",
   "Գործարքների վերաբերյալ SMS հաղորդագրությունների ստացում (5,000 ՀՀ դրամը գերազանցող գործարքներ)": "Receiving SMS Notifications on Transactions (Transactions Exceeding 5,000 AMD)",
-  "• ArCa AMD՝ 20% տարեկան\n• ArCa USD՝ 20% տարեկան\n• ArCa EUR՝ 20% տարեկան\n• ArCa RUB՝ 20% տարեկան": "• ArCa AMD: 20% annually\n• ArCa USD: 20% annually\n• ArCa EUR: 20% annually\n• ArCa RUB: 20% annually"
+  "• ArCa AMD՝ 20% տարեկան\n• ArCa USD՝ 20% տարեկան\n• ArCa EUR՝ 20% տարեկան\n• ArCa RUB՝ 20% տարեկան": "• ArCa AMD: 20% annually\n• ArCa USD: 20% annually\n• ArCa EUR: 20% annually\n• ArCa RUB: 20% annually",
+  "Սոցիալական հաշվի (կենսաթոշակային) քարտեր": "Social Account (Pension) Cards",
+  "Քարտի տեսակը": "Card Type",
+  "ArCa": "ArCa",
+  "Արժույթը": "Currency",
+  "ՀՀ դրամ": "AMD",
+  "Քարտի թողարկում և տրամադրում": "Card Issuance and Provision",
+  "3%": "3%",
+  "Բանկային (քարտային) հաշվից միջոցների կանխիկացում (Բանկի սպասարկման կետերում)": "Cash Withdrawal from Bank (Card) Account (at Bank Service Points)",
+  "Քարտային հաշվից միջոցների կանխիկացում ՀՀ տարածքում գործող այլ բանկերի ATM-ով և POS-ով": "Cash Withdrawal from Card Account at ATMs and POS of Other Banks Operating in RA",
+  "0.5%": "0.5%",
+  "Անկանխիկ գործարքների իրականացում": "Execution of Non-Cash Transactions",
+  "Քարտի բլոկավորում (քարտապանի պահանջով)": "Card Blocking (at Cardholder's Request)",
+  "Բանկոմատի միջոցով քարտի առգրավման դեպքում (բանկի սպասարկման կետերում) քարտի վերադարձ": "Card Return in Case of Card Retention by ATM (at Bank Service Points)",
+  "Քարտի ապաբլոկավորում": "Card Unblocking",
+  "PIN կոդի վերաթողարկում": "PIN Code Reissue",
+  "PIN ծածկագրի գեներացման հայտ": "PIN Code Generation Request",
+  "• Մինչև 5,000 ՀՀ դրամ գործարքներ՝ 20 ՀՀ դրամ.\n• 5,000 ՀՀ դրամը գերազանցող գործարքներ՝ 0.": "• Transactions up to 5,000 AMD: 20 AMD.\n• Transactions exceeding 5,000 AMD: 0.",
+  "Քարտից քարտ փոխանցումներ Բանկոմատների միջոցով Բանկի վճարային քարտերին": "Card-to-Card Transfers via ATMs to Bank Payment Cards",
+  "0.3 %": "0.3 %",
+  "Քարտից քարտ փոխանցումներ Բանկոմատների միջոցով Արթա համակարգի անդամ հանդիսացող այլ բանկերի և Արթա համակարգի հետ H2H կապողով աշխատող բանկերի վճարային քարտերին": "Card-to-Card Transfers via ATMs to Payment Cards of Other Banks Members of ArCa System and Banks Operating via H2H Connection with ArCa System",
+  "0.5 %": "0.5 %",
+  "• Նույն արժույթով քարտին՝ 0%.\n• Տարբեր արժույթով քարտին՝ 0.3%.": "• To card in same currency: 0%.\n• To card in different currency: 0.3%.",
+  "Այն հաճախորդները, ովքեր կդիմեն Բանկ սոցիալական ապահովության վճարները միջազգային քարտերով ստանալու նպատակով, կարող է տրամադրվել ArCa քարտին կից միջազգային քարտ համաձայն սույն սակագներով և դրույքներով Վճարային քարտեր -ի համար սահմանված սակագների:": "Customers who apply to the Bank to receive social security payments via international cards may be provided with an international card linked to the ArCa card in accordance with the tariffs set for Payment Cards under these tariffs and rates.",
+  "Ծառայությունը առաջին դեպքի համար մատուցվում է անվճար, իսկ հետագայում՝ համաձայն աղյուսակում նշված միջնորդավճարի:": "The service is provided free of charge for the first case, and subsequently in accordance with the fee specified in the table."
 
 
 
