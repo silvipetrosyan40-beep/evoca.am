@@ -8392,7 +8392,22 @@
   "2 ԱՄՆ դոլար": "USD 2",
   "Դրամական փոխանցման ստացման ժամկետ": "Money Transfer Claim Period",
   "Դրամական փոխանցումը ենթակա է ստացման 6 ամսվա ընթացքում: Այս դեպքում միջնորդավճարը հետ չի վերադարձվում": "The money transfer is subject to claim within 6 months. In this case, the commission is not refunded",
-  "Փոխանցում իրականացնելու համար անհրաժեշտ է ներկայացնել անձը հաստատող փաստաթուղթ և տրամադրել հստակ տվյալներ ստացողի վերաբերյալ՝ երկիր, քաղաք, անուն ազգանուն, հեռախոսահամար:": "To make a transfer, you must present an identification document and provide clear details about the recipient: country, city, first and last name, and phone number."
+  "Փոխանցում իրականացնելու համար անհրաժեշտ է ներկայացնել անձը հաստատող փաստաթուղթ և տրամադրել հստակ տվյալներ ստացողի վերաբերյալ՝ երկիր, քաղաք, անուն ազգանուն, հեռախոսահամար:": "To make a transfer, you must present an identification document and provide clear details about the recipient: country, city, first and last name, and phone number.",
+  "Բանկի վիրտուալ տերմինալների միջոցով տեղական՝ լոկալ քարտից-քարտ (card-to card) փոխանցումների և Visa Direct, Money Send ծառայությունների սպասարկման միջնորդավճար": "Service Commission for Local Card-to-Card Transfers and Visa Direct, Money Send Services via Bank's Virtual Terminals",
+  "Բանկի կողմից թողարկված քարտերով իրականացվող գործարքներ": "Transactions Made with Cards Issued by the Bank",
+  "0 դրամ": "AMD 0",
+  "ArCa անդամ և H2H միացումով ArCa պրոցեսինգային կենտրոնի հետ աշխատող բանկերի կողմից թողարկված քարտերով": "With Cards Issued by ArCa Member Banks and Banks Working with the ArCa Processing Center via H2H Connection",
+  "0.5%": "0.5%",
+  "Բանկի ArCa, Visa և Mastercard քարտերից փոխանցման սակագին (Visa Direct)": "Transfer Tariff from the Bank's ArCa, Visa, and Mastercard Cards (Visa Direct)",
+  "1.0 % (acquiring fee) + Բանկի տվյալ քարտի համար գործող card-to card միջնորդավճար նվազագույնը 1.000 ՀՀ դրամ": "1.0% (acquiring fee) + card-to-card commission applicable to the Bank's given card, minimum AMD 1,000",
+  "Բանկի ArCa, Visa և Mastercard քարտերից փոխանցման սակագին (Mastercard Money Send)": "Transfer Tariff from the Bank's ArCa, Visa, and Mastercard Cards (Mastercard Money Send)",
+  "1.0% (սպասարկման միջնորդավճար) + Բանկի տվյալ քարտի համար գործող card-to card միջնորդավճար նվազագույնը 1.000 ՀՀ դրամ": "1.0% (service commission) + card-to-card commission applicable to the Bank's given card, minimum AMD 1,000",
+  "Մեկ գործարքի առավելագույն սահմանաչափ": "Maximum Limit per Transaction",
+  "• 250,000 ՀՀ դրամ\n• 500 ԱՄՆ դոլար\n• 400 եվրո\n• 6,000 ռուբլի": "• AMD 250,000\n• USD 500\n• EUR 400\n• RUB 6,000",
+  "Մեկ հաճախորդի՝ տվյալ վճարային համակարգով գործարքների քանակի առավելագույն օրական սահմանաչափ": "Maximum Daily Limit on Number of Transactions per Customer in the Given Payment System",
+  "5": "5",
+  "Մեկ հաճախորդի՝ տվյալ վճարային համակարգով գործարքների ծավալի օրական առավելագույն սահմանաչափ": "Maximum Daily Limit on Volume of Transactions per Customer in the Given Payment System",
+  "• 1,000,000 ՀՀ դրամ\n• 2000 ԱՄՆ դոլար\n• 1,600 եվրո\n• 26,000 ռուբլի": "• AMD 1,000,000\n• USD 2,000\n• EUR 1,600\n• RUB 26,000"
 
 
 
