@@ -1,141 +1,590 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import Footer from './footer';
 import 'swiper/css';
 import 'swiper/css/navigation';
-import { Home } from 'lucide-react';
+import { Home, Globe, ChevronDown, MapPin, HelpCircle, Search, Menu } from 'lucide-react';
+
+const LANGUAGE_OPTIONS = [
+  { code: 'hy', label: 'Հայերեն' },
+  { code: 'en', label: 'English' },
+  { code: 'ru', label: 'Русский' },
+];
+
+const SEMIANNUAL_REPORTS = [
+  'Կիսամյակային հաշվետվություն (2025 առաջին կիսամյակ)',
+  'Կիսամյակային հաշվետվություն (2024 առաջին կիսամյակ)',
+  'Կիսամյակային հաշվետվություն (2023 առաջին կիսամյակ)',
+  'Կիսամյակային հաշվետվություն (2022 առաջին կիսամյակ)',
+  'Կիսամյակային հաշվետվություն (2021 առաջին կիսամյակ)',
+];
+
+const DocumentIcon = () => (
+  <svg
+    className="w-6 h-6"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24"
+  >
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="2"
+      d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+    />
+  </svg>
+);
+
+const DownloadIcon = () => (
+  <svg
+    className="w-5 h-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24"
+  >
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="2"
+      d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+    />
+  </svg>
+);
 
 export default function GeneralInformationPage() {
   const navigate = useNavigate();
-  const [activeYear, setActiveYear] = useState(2026);
+  const location = useLocation();
+  const { t, i18n } = useTranslation();
+
+  const [isOnlineAppsOpen, setIsOnlineAppsOpen] = useState(false);
+  const [isContactOpen, setIsContactOpen] = useState(false);
+  const [isLangOpen, setIsLangOpen] = useState(false);
+
+  const currentLang = (i18n.resolvedLanguage || i18n.language || 'hy').slice(0, 2);
+  const currentPath = location.pathname;
+
+  // Ամենավերևի մենյուի ակտիվ բաժինների ստուգում
+  const isIndividualActive =
+    currentPath.includes('/loans') || currentPath.includes('/individual');
+  const isBusinessActive = currentPath.includes('/business');
+  const isInstantPaymentsActive =
+    currentPath.includes('/instant-payments') ||
+    currentPath.includes('/akntartayinvcharumner');
+  const isAboutActive = currentPath.includes('/about');
+  const isNewsActive =
+    currentPath.includes('/news') || currentPath.includes('/all-news');
+  const isBlogActive = currentPath.includes('/blog');
+  const isCareerActive = currentPath.includes('/career');
+
+  // Երկրորդ սպիտակ մենյուի ակտիվ բաժինների ստուգում
+  const isTariffsActive = currentPath.includes('/about/tariffs');
+  const isAnnouncementsActive = currentPath.includes('/about/announcements');
+  const isReportsActive =
+    currentPath.includes('/about/reports') ||
+    (!isTariffsActive &&
+      !isAnnouncementsActive &&
+      !currentPath.includes('/about/evoca') &&
+      currentPath !== '/hy/about');
+  const isAboutEvocaActive =
+    !isTariffsActive && !isReportsActive && !isAnnouncementsActive;
+
+  // Մանուշակագույն բարի ակտիվ բաժինների ստուգում
+  const isAuditActive = currentPath.includes('/reports/audit');
+  const isFinancialActive = currentPath.includes('/reports/financial');
+  const isInvestorsActive = currentPath.includes('/reports/investors');
+  const isAnnualActive = currentPath.includes('/reports/annual');
+  const isSemiannualActive =
+    currentPath.includes('/reports/semiannual') ||
+    (!isAuditActive &&
+      !isFinancialActive &&
+      !isInvestorsActive &&
+      !isAnnualActive);
 
   const handleNavigation = (path) => {
     navigate(path);
   };
 
- 
+  const handleSelectLanguage = (langCode) => {
+    i18n.changeLanguage(langCode);
+    localStorage.setItem('i18nextLng', langCode);
+    document.documentElement.lang = langCode;
+    setIsLangOpen(false);
+  };
+
+  const getTopNavClass = (isActive) =>
+    `pb-0.5 cursor-pointer bg-transparent border-t-0 border-x-0 whitespace-nowrap shrink-0 transition-colors ${
+      isActive
+        ? 'font-semibold text-purple-700 hover:text-purple-900 border-b-2 border-purple-700'
+        : 'text-gray-600 hover:text-gray-900 border-b-2 border-transparent'
+    }`;
 
   return (
-    <div className="w-full bg-gray-50 min-h-screen font-sans flex flex-col justify-between">
-      <div>
+    <div className="w-full max-w-full overflow-x-hidden bg-gray-50 min-h-screen font-sans flex flex-col justify-between">
+      <div className="w-full min-w-0">
         {/* ԱԲՈՒԹԻ ՀԵԴԵՐ (Լոգո, Մենյու, Երկրորդային մանուշակագույն բար) */}
-        <header className="w-full bg-white shadow-sm font-sans">
+        <header className="w-full bg-white shadow-sm font-sans relative z-50">
+          {/* ԱՄԵՆԱՎԵՐԻՆ ՄԵՆՅՈՒ */}
+          <div className="w-full px-3 sm:px-6 lg:px-8">
+            <div className="flex justify-between items-center min-h-10 py-1.5 text-xs border-b border-gray-100 gap-2 sm:gap-4">
+              <nav className="flex items-center flex-wrap gap-x-3 sm:gap-x-4 lg:gap-x-5 gap-y-1 min-w-0">
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/loans')}
+                  className={getTopNavClass(isIndividualActive)}
+                >
+                  {t('Անհատ')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/business')}
+                  className={getTopNavClass(isBusinessActive)}
+                >
+                  {t('Բիզնես')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/akntartayinvcharumner')}
+                  className={getTopNavClass(isInstantPaymentsActive)}
+                >
+                  {t('Ակնթարթային վճարումներ')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about')}
+                  className={getTopNavClass(isAboutActive)}
+                >
+                  {t('Մեր մասին')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/all-news')}
+                  className={getTopNavClass(isNewsActive)}
+                >
+                  {t('Նորություններ')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/blog')}
+                  className={getTopNavClass(isBlogActive)}
+                >
+                  {t('Բլոգ')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/career')}
+                  className={getTopNavClass(isCareerActive)}
+                >
+                  {t('Կարիերա')}
+                </button>
+
+                <div className="relative shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsOnlineAppsOpen(!isOnlineAppsOpen);
+                      setIsContactOpen(false);
+                      setIsLangOpen(false);
+                    }}
+                    className="flex items-center space-x-1 font-semibold text-purple-700 hover:text-purple-900 transition-colors cursor-pointer bg-transparent border-none whitespace-nowrap"
+                  >
+                    <span>{t('Առցանց հայտեր')}</span>
+                    <ChevronDown
+                      className={`w-3.5 h-3.5 transition-transform ${
+                        isOnlineAppsOpen ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+
+                  {isOnlineAppsOpen && (
+                    <div className="fixed sm:absolute left-2 right-2 sm:left-0 sm:right-auto mt-2 w-auto sm:w-56 bg-white rounded-2xl shadow-xl border border-gray-100 py-3 z-50">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          handleNavigation('/online-apps/sme-lending');
+                          setIsOnlineAppsOpen(false);
+                        }}
+                        className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('ՓՄՁ վարկավորում')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          handleNavigation('/cards/visa-infinite');
+                          setIsOnlineAppsOpen(false);
+                        }}
+                        className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('Visa Infinite')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          handleNavigation('/cards/mastercard-gold');
+                          setIsOnlineAppsOpen(false);
+                        }}
+                        className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('MasterCard Gold')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          handleNavigation('/cards/visa-gold');
+                          setIsOnlineAppsOpen(false);
+                        }}
+                        className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('Visa Gold')}
+                      </button>
+                    </div>
+                  )}
+                </div>
+
+                <div className="relative shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsContactOpen(!isContactOpen);
+                      setIsOnlineAppsOpen(false);
+                      setIsLangOpen(false);
+                    }}
+                    className="flex items-center space-x-1 font-semibold text-purple-700 hover:text-purple-900 transition-colors cursor-pointer bg-transparent border-none whitespace-nowrap"
+                  >
+                    <span>{t('Հետադարձ կապ')}</span>
+                    <ChevronDown
+                      className={`w-3.5 h-3.5 transition-transform ${
+                        isContactOpen ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+
+                  {isContactOpen && (
+                    <div className="fixed sm:absolute left-2 right-2 sm:left-0 sm:right-auto mt-2 w-auto sm:w-64 bg-white rounded-2xl shadow-xl border border-gray-100 py-4 px-2 z-50 space-y-2 text-sm">
+                      <a
+                        href="tel:+37410605555"
+                        className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors"
+                      >
+                        +374 10 605555
+                      </a>
+                      <a
+                        href="tel:+37498205555"
+                        className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors"
+                      >
+                        +374 98 205555
+                      </a>
+                      <a
+                        href="tel:+37499605555"
+                        className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors"
+                      >
+                        +374 99 605555
+                      </a>
+                      <a
+                        href="tel:8444"
+                        className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors"
+                      >
+                        8444
+                      </a>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          handleNavigation('/callback-order');
+                          setIsContactOpen(false);
+                        }}
+                        className="w-full text-left px-4 py-2.5 font-bold text-purple-700 hover:bg-purple-50 rounded-xl transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('Պատվիրել զանգ')}
+                      </button>
+                    </div>
+                  )}
+                </div>
+              </nav>
+
+              <div className="flex items-center gap-2.5 sm:gap-4 text-gray-700 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/branches')}
+                  aria-label={t('Մասնաճյուղեր')}
+                  className="hidden sm:inline-flex hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                >
+                  <MapPin className="w-4 h-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/help')}
+                  aria-label={t('Օգնություն')}
+                  className="hidden sm:inline-flex hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                >
+                  <HelpCircle className="w-4 h-4" />
+                </button>
+
+                {/* ԳԼՈԲՈՒՍ՝ ԼԵԶՈՒՆԵՐԻ ԲԱՑՎՈՂ ՑՈՒՑԱԿՈՎ */}
+                <div className="relative">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsLangOpen(!isLangOpen);
+                      setIsOnlineAppsOpen(false);
+                      setIsContactOpen(false);
+                    }}
+                    aria-label={t('Լեզու')}
+                    className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer flex items-center space-x-1"
+                  >
+                    <Globe className="w-4 h-4" />
+                    <span className="text-[11px] sm:text-xs font-semibold uppercase">
+                      {currentLang}
+                    </span>
+                  </button>
+
+                  {isLangOpen && (
+                    <div className="absolute right-0 mt-2 w-36 sm:w-40 bg-white rounded-2xl shadow-xl border border-gray-100 py-2 z-50 text-xs sm:text-sm">
+                      {LANGUAGE_OPTIONS.map((option) => (
+                        <button
+                          key={option.code}
+                          type="button"
+                          onClick={() => handleSelectLanguage(option.code)}
+                          className={`w-full text-left px-3.5 sm:px-4 py-2 font-medium transition-colors bg-transparent border-none cursor-pointer flex items-center justify-between ${
+                            currentLang === option.code
+                              ? 'text-purple-700 bg-purple-50 font-bold'
+                              : 'text-gray-800 hover:bg-purple-50 hover:text-purple-700'
+                          }`}
+                        >
+                          <span>{option.label}</span>
+                          <span className="text-[10px] sm:text-xs uppercase opacity-70">
+                            {option.code}
+                          </span>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/search')}
+                  aria-label={t('Որոնել')}
+                  className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                >
+                  <Search className="w-4 h-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/menu')}
+                  aria-label={t('Գլխավոր մենյու')}
+                  className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                >
+                  <Menu className="w-4 h-4 sm:w-5 sm:h-5" />
+                </button>
+              </div>
+            </div>
+          </div>
+
           {/* Վերին սպիտակ հեդերի հատված */}
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+          <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3 sm:gap-6">
             {/* ձախ կողմ՝ լոգո և հիմնական մենյու */}
-            <div className="flex items-center space-x-12">
+            <div className="flex items-center gap-6 sm:gap-10 lg:gap-12 min-w-0">
               {/* Evoca լոգո */}
-              <button 
-                onClick={() => handleNavigation('/')} 
-                className="bg-transparent border-none cursor-pointer flex items-center"
+              <button
+                type="button"
+                onClick={() => handleNavigation('/')}
+                className="bg-transparent border-none cursor-pointer flex items-center shrink-0"
               >
-                <span className="text-3xl font-black tracking-tight text-neutral-600">evoca</span>
+                <span className="text-2xl sm:text-3xl font-black tracking-tight text-neutral-600">
+                  evoca
+                </span>
+                <span className="w-2 h-2 sm:w-2.5 sm:h-2.5 bg-purple-600 rounded-full ml-0.5 mb-2.5 sm:mb-3"></span>
               </button>
 
               {/* Հիմնական նավարկություն */}
-              <nav className="hidden md:flex items-center space-x-8 text-sm font-semibold">
-                <button 
-                  onClick={() => handleNavigation('/hy/about')} 
-                  className="text-gray-700 bg-transparent border-none cursor-pointer hover:text-purple-700 transition-colors"
+              <nav className="hidden md:flex items-center gap-5 lg:gap-8 text-xs lg:text-sm font-semibold min-w-0">
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about')}
+                  className={`bg-transparent border-none cursor-pointer transition-colors whitespace-nowrap shrink-0 ${
+                    isAboutEvocaActive
+                      ? 'text-purple-700 font-bold hover:text-purple-900'
+                      : 'text-gray-700 hover:text-purple-700'
+                  }`}
                 >
-                  Evoca-ի մասին
+                  {t('Evoca-ի մասին')}
                 </button>
-                <button 
-                  onClick={() => handleNavigation('/hy/about/tariffs')} 
-                  className="text-gray-700 bg-transparent border-none cursor-pointer hover:text-purple-700 transition-colors"
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about/tariffs')}
+                  className={`bg-transparent border-none cursor-pointer transition-colors whitespace-nowrap shrink-0 ${
+                    isTariffsActive
+                      ? 'text-purple-700 font-bold hover:text-purple-900'
+                      : 'text-gray-700 hover:text-purple-700'
+                  }`}
                 >
-                  Սակագներ
+                  {t('Սակագներ')}
                 </button>
-                <button 
-                  onClick={() => handleNavigation('/hy/about/reports')} 
-                  className="text-purple-700 font-bold bg-transparent border-none cursor-pointer hover:text-purple-900 transition-colors"
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about/reports')}
+                  className={`bg-transparent border-none cursor-pointer transition-colors whitespace-nowrap shrink-0 ${
+                    isReportsActive
+                      ? 'text-purple-700 font-bold hover:text-purple-900'
+                      : 'text-gray-700 hover:text-purple-700'
+                  }`}
                 >
-                  Հաշվետվություններ
+                  {t('Հաշվետվություններ')}
                 </button>
-                <button 
-                  onClick={() => handleNavigation('/hy/about/announcements')} 
-                  className="text-gray-700 bg-transparent border-none cursor-pointer hover:text-purple-700 transition-colors"
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about/announcements')}
+                  className={`bg-transparent border-none cursor-pointer transition-colors whitespace-nowrap shrink-0 ${
+                    isAnnouncementsActive
+                      ? 'text-purple-700 font-bold hover:text-purple-900'
+                      : 'text-gray-700 hover:text-purple-700'
+                  }`}
                 >
-                  Հայտարարություններ
+                  {t('Հայտարարություններ')}
                 </button>
               </nav>
             </div>
 
             {/* Աջ կողմ՝ EvocaONLINE կոճակ */}
-            <div>
-              <button 
-                onClick={() => handleNavigation('/hy/evocaonline')} 
-                className="px-6 py-2.5 bg-purple-700 hover:bg-purple-800 text-white text-sm font-bold rounded-full transition-colors shadow-sm cursor-pointer border-none"
+            <div className="shrink-0">
+              <button
+                type="button"
+                onClick={() => handleNavigation('/hy/evocaonline')}
+                className="px-4 py-2 sm:px-6 sm:py-2.5 bg-purple-700 hover:bg-purple-800 text-white text-xs sm:text-sm font-bold rounded-full transition-colors shadow-sm cursor-pointer border-none whitespace-nowrap"
               >
-                EvocaONLINE
+                {t('EvocaONLINE')}
               </button>
             </div>
           </div>
 
           {/* Ներքին մանուշակագույն երկրորդային ենթաբաժինների բար */}
-         <div className="bg-purple-800 text-white shadow-sm overflow-x-auto">
-  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <nav className="flex space-x-8 h-12 items-center text-sm font-medium whitespace-nowrap overflow-x-auto">
-      <button onClick={() => handleNavigation('/hy/about/reports')} className="text-purple-200 hover:text-white transition-colors bg-transparent border-none cursor-pointer shrink-0 py-3">Աուդիտորական եզրակացություն</button>
-        <button onClick={() => handleNavigation('/hy/about/reports/financial')} className="text-purple-200 hover:text-white transition-colors bg-transparent border-none cursor-pointer shrink-0 py-3">Ֆինանսական հաշվետվություններ</button>
-    <button onClick={() => handleNavigation('/hy/about/reports/investors')} className="text-purple-200 hover:text-white transition-colors bg-transparent border-none cursor-pointer shrink-0 py-3">Ներդրողների համար</button>
-    <button onClick={() => handleNavigation('/hy/about/reports/semiannual')} className="text-white border-b-2 border-white pb-3 pt-3 bg-transparent cursor-pointer border-t-0 border-x-0 shrink-0">Կիսամյակային հաշվետվություն</button>  
-    <button onClick={() => handleNavigation('/hy/about/reports/annual')} className="text-purple-200 hover:text-white transition-colors bg-transparent border-none cursor-pointer shrink-0 py-3">Տարեկան հաշվետվություն</button>
-    </nav>
-  </div>
-</div>
+          <div className="bg-purple-800 text-white shadow-sm">
+            <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+              <nav className="flex flex-wrap gap-x-3 sm:gap-x-6 lg:gap-x-8 gap-y-1.5 py-2.5 sm:py-3 items-center text-xs sm:text-sm font-medium">
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about/reports')}
+                  className={`px-3 py-1 rounded-lg transition-colors cursor-pointer border-none whitespace-nowrap shrink-0 ${
+                    isAuditActive
+                      ? 'text-white font-bold bg-purple-900 shadow-inner'
+                      : 'text-purple-200 hover:text-white bg-transparent'
+                  }`}
+                >
+                  {t('Աուդիտորական եզրակացություն')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about/reports/financial')}
+                  className={`px-3 py-1 rounded-lg transition-colors cursor-pointer border-none whitespace-nowrap shrink-0 ${
+                    isFinancialActive
+                      ? 'text-white font-bold bg-purple-900 shadow-inner'
+                      : 'text-purple-200 hover:text-white bg-transparent'
+                  }`}
+                >
+                  {t('Ֆինանսական հաշվետվություններ')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about/reports/investors')}
+                  className={`px-3 py-1 rounded-lg transition-colors cursor-pointer border-none whitespace-nowrap shrink-0 ${
+                    isInvestorsActive
+                      ? 'text-white font-bold bg-purple-900 shadow-inner'
+                      : 'text-purple-200 hover:text-white bg-transparent'
+                  }`}
+                >
+                  {t('Ներդրողների համար')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about/reports/semiannual')}
+                  className={`px-3 py-1 rounded-lg transition-colors cursor-pointer border-none whitespace-nowrap shrink-0 ${
+                    isSemiannualActive
+                      ? 'text-white font-bold bg-purple-900 shadow-inner'
+                      : 'text-purple-200 hover:text-white bg-transparent'
+                  }`}
+                >
+                  {t('Կիսամյակային հաշվետվություն')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about/reports/annual')}
+                  className={`px-3 py-1 rounded-lg transition-colors cursor-pointer border-none whitespace-nowrap shrink-0 ${
+                    isAnnualActive
+                      ? 'text-white font-bold bg-purple-900 shadow-inner'
+                      : 'text-purple-200 hover:text-white bg-transparent'
+                  }`}
+                >
+                  {t('Տարեկան հաշվետվություն')}
+                </button>
+              </nav>
+            </div>
+          </div>
         </header>
+
         {/* ՀԱՑԻ ՓԽՈՒՐՆԵՐ (BREADCRUMBS) ԵՎ ԲՈՎԱՆԴԱԿՈՒԹՅՈՒՆ */}
-        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 mb-16">
+        <main className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 mb-10 sm:mb-16 min-w-0">
           {/* Breadcrumbs */}
-          <div className="flex items-center space-x-2 text-sm text-gray-500 mb-6">
-            <button onClick={() => handleNavigation('/')} className="hover:text-purple-700 bg-transparent border-none cursor-pointer flex items-center">
-              <Home className="w-4 h-4" />
+          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-gray-500 mb-4 sm:mb-6">
+            <button
+              type="button"
+              onClick={() => handleNavigation('/')}
+              className="hover:text-purple-700 bg-transparent border-none cursor-pointer flex items-center shrink-0"
+            >
+              <Home className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </button>
             <span>›</span>
-            <button onClick={() => handleNavigation('/hy/about')} className="hover:text-purple-700 bg-transparent border-none cursor-pointer">Մեր մասին</button>
+            <button
+              type="button"
+              onClick={() => handleNavigation('/hy/about')}
+              className="hover:text-purple-700 bg-transparent border-none cursor-pointer shrink-0"
+            >
+              {t('Մեր մասին')}
+            </button>
             <span>›</span>
-            <button onClick={() => handleNavigation('/hy/about/evoca')} className="hover:text-purple-700 bg-transparent border-none cursor-pointer">Հաշվետվություններ
-</button>
+            <button
+              type="button"
+              onClick={() => handleNavigation('/hy/about/reports')}
+              className="hover:text-purple-700 bg-transparent border-none cursor-pointer shrink-0"
+            >
+              {t('Հաշվետվություններ')}
+            </button>
             <span>›</span>
-            <span className="text-gray-800 font-medium">Կիսամյակային հաշվետվություն</span>
-          </div>    
-                   
-    <div className="w-full max-w-4xl mx-auto px-4 py-12 text-[#1d2b36] space-y-8 text-sm md:text-base">
-  <h1 className="text-2xl md:text-3xl font-bold text-purple-900">Կիսամյակային հաշվետվություն</h1>
-
-  <div className="space-y-4">
-    <h3 className="font-bold text-purple-900 text-lg">Փաստաթղթեր</h3>
-    <div className="space-y-3">
-      {[
-        "Կիսամյակային հաշվետվություն (2025 առաջին կիսամյակ)",
-        "Կիսամյակային հաշվետվություն (2024 առաջին կիսամյակ)",
-        "Կիսամյակային հաշվետվություն (2023 առաջին կիսամյակ)",
-        "Կիսամյակային հաշվետվություն (2022 առաջին կիսամյակ)",
-        "Կիսամյակային հաշվետվություն (2021 առաջին կիսամյակ)"
-      ].map((item, idx) => (
-        <div key={idx} className="flex items-center justify-between p-4 bg-purple-50/50 border border-purple-100 rounded-xl shadow-sm hover:border-purple-300 transition-colors cursor-pointer">
-          <div className="flex items-center gap-3">
-            <div className="p-2 bg-purple-100 text-purple-700 rounded-lg">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-              </svg>
-            </div>
-            <span className="text-gray-800 font-medium text-xs md:text-sm">
-              {item}
+            <span className="text-purple-700 font-semibold break-words">
+              {t('Կիսամյակային հաշվետվություն')}
             </span>
           </div>
-          <div className="p-2 text-purple-700 hover:text-purple-900 transition-colors">
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-            </svg>
-          </div>
-        </div>
-      ))}
-    </div>
-  </div>
-</div>
 
+          <div className="w-full max-w-4xl mx-auto px-2 sm:px-4 py-6 sm:py-12 text-[#1d2b36] space-y-6 sm:space-y-8 text-xs sm:text-sm md:text-base min-w-0">
+            <h1 className="text-2xl md:text-3xl font-bold text-purple-900 break-words">
+              {t('Կիսամյակային հաշվետվություն')}
+            </h1>
+
+            <div className="space-y-4 min-w-0">
+              <h3 className="font-bold text-purple-900 text-base sm:text-lg">
+                {t('Փաստաթղթեր')}
+              </h3>
+              <div className="space-y-3 min-w-0">
+                {SEMIANNUAL_REPORTS.map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center justify-between gap-3 p-3.5 sm:p-4 bg-purple-50/50 border border-purple-100 rounded-xl shadow-sm hover:border-purple-300 transition-colors cursor-pointer min-w-0"
+                  >
+                    <div className="flex items-center gap-3 min-w-0">
+                      <div className="p-2 bg-purple-100 text-purple-700 rounded-lg shrink-0">
+                        <DocumentIcon />
+                      </div>
+                      <span className="text-gray-800 font-medium text-xs md:text-sm break-words min-w-0">
+                        {t(item)}
+                      </span>
+                    </div>
+                    <div className="p-2 text-purple-700 hover:text-purple-900 transition-colors shrink-0">
+                      <DownloadIcon />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </main>
       </div>
 
@@ -143,4 +592,4 @@ export default function GeneralInformationPage() {
       <Footer />
     </div>
   );
-}   
+}
