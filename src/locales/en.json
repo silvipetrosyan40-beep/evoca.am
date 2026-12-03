@@ -8566,7 +8566,16 @@
   "Ակրեդիտիվի փաստաթղթերի ընդունում, ստուգում, առաքում": "Receipt, Examination, and Dispatch of Letter of Credit Documents",
   "Ակրեդիտիվի պայմանների փոփոխում": "Amendment of Letter of Credit Terms",
   "Ակրեդիտիվի չեղյալ համարում": "Cancellation of Letter of Credit",
-  "Սահմանված վճարներից բացի լրացուցիչ գանձվում է Բանկի կողմից կրած ծախսերը` փաստացի կատարած ծախսի չափով:": "In addition to the established fees, expenses incurred by the Bank are charged in the amount of actual expenses incurred."
+  "Սահմանված վճարներից բացի լրացուցիչ գանձվում է Բանկի կողմից կրած ծախսերը` փաստացի կատարած ծախսի չափով:": "In addition to the established fees, expenses incurred by the Bank are charged in the amount of actual expenses incurred.",
+  "Փաստաթղթային ինկասո": "Documentary Collection",
+  "Փաստաթղթերի տրամադրում վճարման կամ ակցեպտի դիմաց": "Release of Documents Against Payment or Acceptance",
+  "  0,15%, min 50,000 ՀՀ դրամ": "0.15%, min AMD 50,000",
+  "Փաստաթղթերի տրամադրում առանց վճարման կամ ակցեպտի": "Release of Documents Free of Payment or Acceptance",
+  "Ինկասոյի ներկայացված, սակայն չվճարված փաստաթղթերի վերադարձ կամ փոխադրում": "Return or Redirection of Unpaid Documents Presented for Collection",
+  "Ինկասոյի հանձնարարագրի (պարտավորագրի) ներակայացում, փաստաթղթերի ընդունում և առաքում": "Presentation of Collection Instruction (Draft), Receipt and Dispatch of Documents",
+  "Ինկասոյի հանձնարարագրի (պարտավորագրի) փոփոխություն (ա. թ. չեղյալ համարում)": "Amendment of Collection Instruction (Draft) (incl. Cancellation)",
+  "  50,000 ՀՀ դրամ": "AMD 50,000",
+  "Մուրհակների և այլ ֆինանասական (ոչ առևտրային) փաստաթղթերի ինկասո": "Collection of Promissory Notes and Other Financial (Non-commercial) Documents"
 
 
 
