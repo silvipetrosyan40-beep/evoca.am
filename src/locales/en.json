@@ -9101,8 +9101,565 @@
   "2022 Տարեկան հաշվետվություն": "2022 Annual Report",
   "2023 Տարեկան հաշվետվություն": "2023 Annual Report",
   "2024 Տարեկան հաշվետվություն": "2024 Annual Report",
-  "2025 տարեկան հաշվետվություն": "2025 Annual Report"
+  "2025 տարեկան հաշվետվություն": "2025 Annual Report",
+      "Անհատ": "Individual",
+      "Բիզնես": "Business",
+      "Ակնթարթային վճարումներ": "Instant Payments",
+      "Մեր մասին": "About Us",
+      "Նորություններ": "News",
+      "Բլոգ": "Blog",
+      "Կարիերա": "Careers",
+      "Առցանց հայտեր": "Online Applications",
+      "ՓՄՁ վարկավորում": "SME Lending",
+      "Հետադարձ կապ": "Contact Us",
+      "Պատվիրել զանգ": "Request a Call",
+      "Մասնաճյուղեր": "Branches",
+      "Օգնություն": "Help",
+      "Լեզու": "Language",
+      "Որոնել": "Search",
+      "Գլխավոր մենյու": "Main Menu",
+      "Evoca-ի մասին": "About Evoca",
+      "Սակագներ": "Tariffs",
+      "Հաշվետվություններ": "Reports",
+      "Հայտարարություններ": "Announcements",
+      "EvocaONLINE": "EvocaONLINE",
+      "Սկսած": "From",
+      "Մինչև": "To",
+      "Անհատ": "Individual",
+      "Բիզնես": "Business",
+      "Ակնթարթային վճարումներ": "Instant Payments",
+      "Մեր մասին": "About Us",
+      "Նորություններ": "News",
+      "Բլոգ": "Blog",
+      "Կարիերա": "Careers",
+      "Առցանց հայտեր": "Online Applications",
+      "ՓՄՁ վարկավորում": "SME Lending",
+      "Հետադարձ կապ": "Contact Us",
+      "Պատվիրել զանգ": "Request a Call",
+      "Մասնաճյուղեր": "Branches",
+      "Օգնություն": "Help",
+      "Լեզու": "Language",
+      "Որոնել": "Search",
+      "Գլխավոր մենյու": "Main Menu",
+      "Evoca-ի մասին": "About Evoca",
+      "Սակագներ": "Tariffs",
+      "Հաշվետվություններ": "Reports",
+      "Հայտարարություններ": "Announcements",
+      "EvocaONLINE": "EvocaONLINE",
+      "Սկսած": "From",
+      "Մինչև": "To",
+      "«ԷՎՈԿԱԲԱՆԿ» ԲԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողով":
+        "Extraordinary General Meeting of Shareholders of EVOCABANK OJSC",
+      "2026թ. նոյեմբերի 10-ին՝ ժամը 13:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ԲԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողով՝ տեսակապի միջոցով:":
+        "On November 10, 2026, at 13:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan, an Extraordinary General Meeting of Shareholders of EVOCABANK OJSC will be held via videoconference.",
+      "Արտահերթ ընդհանուր ժողովի օրակարգում ընդգրկված են հետևյալ հարցերը.":
+        "The agenda of the Extraordinary General Meeting includes the following items:",
+      "Բանկի Խորհրդի նոր անդամի ընտրություն, վարձատրության չափի և պաշտոնավարման ժամկետի հաստատում:":
+        "Election of a new member of the Bank's Board, approval of remuneration amount and term of office.",
+      "«Էվոկաբանկ» ԲԲԸ կանոնադրության փոփոխությունների հաստատում:":
+        "Approval of amendments to the Charter of Evocabank OJSC.",
 
+      "«ԷՎՈԿԱԲԱՆԿ» ԲԲԸ Բաժնետերերի տարեկան ընդհանուր ժողով":
+        "Annual General Meeting of Shareholders of EVOCABANK OJSC",
+      "2026թ. հունիսի 22-ին՝ ժամը 12:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ԲԲԸ-ի Բաժնետերերի տարեկան ընդհանուր ժողով՝ տեսակապի միջոցով:":
+        "On June 22, 2026, at 12:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan, the Annual General Meeting of Shareholders of EVOCABANK OJSC will be held via videoconference.",
+      "Տարեկան ընդհանուր ժողովի օրակարգում ընդգրկված են հետևյալ հարցերը.":
+        "The agenda of the Annual General Meeting includes the following items:",
+      "Վարչության նախագահի հաշվետվությունը Բանկի 2025թ. գործունեության վերաբերյալ, 2026թ.-ի ծրագրերը:":
+        "Report of the Chairman of the Management Board on the Bank's 2025 activities and plans for 2026.",
+      "Գլխավոր հաշվապահի հաշվետվությունը՝ Բանկի 2025թ. տարեկան հաշվապահական հաշվեկշիռը, ծախսերի և եկամուտների կատարողականը:":
+        "Report of the Chief Accountant: the Bank's 2025 annual balance sheet and execution of expenses and revenues.",
+      "Բանկի գործունեությամբ կուտակված զուտ շահույթի բաշխումը:":
+        "Distribution of net profit accumulated from the Bank's operations.",
+      "Բանկի 2026թ. արտաքին աուդիտն իրականացնող անձի հաստատումը:":
+        "Approval of the external auditor of the Bank for 2026.",
+      "Բանկի Խորհրդի անդամների ընտրություն/վերընտրություն, վարձատրության չափի և պաշտոնավարման ժամկետի հաստատում:":
+        "Election/re-election of members of the Bank's Board, approval of remuneration amount and term of office.",
+      "2025թ.-ի արդյունքներով Բանկի Խորհրդի անդամների պարգևատրման չափի հաստատում:":
+        "Approval of bonus amounts for members of the Bank's Board based on 2025 results.",
+      "Դուստր ընկերության հիմնադրում:":
+        "Establishment of a subsidiary.",
+
+      "Գործարքների արգելափակում Ֆունկցիոնալ":
+        "Transaction Blocking Feature",
+      "Հուլիսի 1-ից": "Starting July 1,",
+      "հավելվածում ու": "app and",
+      "համակարգում հասանելի կլինի նոր՝ Գործարքների արգելափակում ֆունկցիոնալը:":
+        "system will introduce a new feature: Transaction Blocking.",
+      "Այն հնարավորություն է տալիս ինքնուրույն՝ ընդամենը 1 կոճակով, ժամանակավորապես արգելափակել առանձին կամ բոլոր հեռավար բանկային ծառայությունները՝ ապահովելով հաշիվների անվտանգության բարձր մակարդակը: Գործարքների ապաարգելափակման համար անհրաժեշտ կլինի մոտենալ Բանկի ցանկացած մասնաճյուղ:":
+        "It allows you to independently, with just 1 click, temporarily block individual or all remote banking services, ensuring a high level of account security. To unblock transactions, you will need to visit any branch of the Bank.",
+      "Ուշադրություն. «Գործարքների արգելափակում» գործիքը նախատեսված է Ձեր միջոցների և տվյալների անվտանգությունն ապահովելու համար: Խնդրում ենք չկիրառել այն փորձարկման նպատակով, քանի որ արգելափակման դեպքում ընտրված ծառայությունները կդառնան անհասանելի, իսկ դրանց ապաարգելափակման համար անհրաժեշտ կլինի մոտենալ Բանկի մասնաճյուղ:":
+        "Attention: The «Transaction Blocking» tool is designed to protect your funds and data. Please do not use it for testing purposes, as once blocked, the selected services will become unavailable, and unblocking them will require visiting a Bank branch.",
+
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ-ի Բաժնետերերի տարեկան ընդհանուր ժողով":
+        "Annual General Meeting of Shareholders of EVOCABANK CJSC",
+      "2025թ. հունիսի 19-ին՝ ժամը 15:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ-ի Բաժնետերերի տարեկան ընդհանուր ժողով՝ տեսակապի միջոցով:":
+        "On June 19, 2025, at 15:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan, the Annual General Meeting of Shareholders of EVOCABANK CJSC will be held via videoconference.",
+      "Վարչության նախագահի հաշվետվությունը Բանկի 2024թ. գործունեության վերաբերյալ, 2025թ.-ի ծրագրերը:":
+        "Report of the Chairman of the Management Board on the Bank's 2024 activities and plans for 2025.",
+      "Գլխավոր հաշվապահի հաշվետվությունը՝ Բանկի 2024թ. տարեկան հաշվապահական հաշվեկշիռը, ծախսերի և եկամուտների կատարողականը:":
+        "Report of the Chief Accountant: the Bank's 2024 annual balance sheet and execution of expenses and revenues.",
+      "Բանկի գործունեությամբ կուտակված զուտ շահույթի բաշխումը:":
+        "Distribution of net profit accumulated from the Bank's operations.",
+      "Բանկի 2025թ. արտաքին աուդիտն իրականացնող անձի հաստատումը:":
+        "Approval of the external auditor of the Bank for 2025.",
+      "2024թ.-ի արդյունքներով Բանկի Խորհրդի անդամների պարգևատրման չափի հաստատում:":
+        "Approval of bonus amounts for members of the Bank's Board based on 2024 results.",
+
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողով":
+        "Extraordinary General Meeting of Shareholders of EVOCABANK CJSC",
+      "2025թ. ապրիլի 14-ին՝ ժամը 15:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողով՝ տեսակապի միջոցով:":
+        "On April 14, 2025, at 15:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan, an Extraordinary General Meeting of Shareholders of EVOCABANK CJSC will be held via videoconference.",
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ-ի Խորհրդի անդամների ընտրություն, վարձատրության չափի հաստատում:":
+        "Election of members of the Board of EVOCABANK CJSC, approval of remuneration amount.",
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ 2025թ. արտաքին աուդիտն իրականացնող անձի ընտրություն:":
+        "Election of the external auditor of EVOCABANK CJSC for 2025.",
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ-ի Կանոնադրության փոփոխությունների հաստատում:":
+        "Approval of amendments to the Charter of EVOCABANK CJSC.",
+
+      "Արտաքին աուդիտի մրցույթի հայտարարություն":
+        "External Audit Tender Announcement",
+      "«Էվոկաբանկ» ՓԲԸ-ն հայտարարում է Բանկի 2025թ. գործունեության արտաքին աուդիտ իրականացնող անձի ընտրության բաց հրապարակային մրցույթ՝ համաձայն Բանկի Խորհրդի 25.12.2019թ. թիվ 20 արձանագրությամբ հաստատված «Անկախ աուդիտորական կազմակերպության ընտրության» կարգի պահանջների:":
+        "Evocabank CJSC announces an open public tender for selecting an external auditor for the Bank's 2025 operations in accordance with the requirements of the «Procedure for Selecting an Independent Audit Organization» approved by Board Minutes No. 20 dated 25.12.2019.",
+      "Մրցույթի մասնակցության հայտերն ընդունվում են 03.01.2025թ.-ից մինչև 15.02.2025թ.-ը ընկած ժամանակահատվածում, յուրաքանչյուր աշխատանքային օր, ժամը 9:30-17:00-ն, ք. Երևան, Հանրապետության 44/2 հասցեում, Բանկի Խորհրդի աշխատակազմում: Մրցույթի մասնակիցները պետք է բավարարեն ՀՀ Կենտրոնական բանկի կողմից սահմանված «ՀՀ տարածքում գործող առևտրային բանկերի կողմից անկախ աուդիտորական կազմակերպության ընտրության» կարգով սահմանված պահանջներին:":
+        "Applications for participation in the tender are accepted from 03.01.2025 through 15.02.2025, every working day from 09:30 to 17:00, at 44/2 Hanrapetutyan St., Yerevan, at the Bank's Board Staff. Participants must meet the requirements set by the Central Bank of Armenia under the «Procedure for Selecting an Independent Audit Organization by Commercial Banks Operating in the Territory of the Republic of Armenia».",
+      "Հրապարակային մրցույթի մասնակիցների կողմից պետք է ներկայացվեն հետևյալ տեղեկությունները և փաստաթղթերը.":
+        "Public tender participants must submit the following information and documents:",
+      "Մրցույթի մասնակցի տվյալները՝ այդ թվում անվանումը, գտնվելու վայրը (հասցեն), հեռախոսահամարը:":
+        "Participant details, including name, location (address), and phone number.",
+      "Լիցենզիայի ռեկվիզիտները (լուսապատճեն):":
+        "License details (copy).",
+      "Հայաստանի Հանրապետությունում տվյալ կազմակերպության կողմից աուդիտի անցկացման փորձի մասին տեղեկություններ:":
+        "Information on the organization's experience conducting audits in the Republic of Armenia.",
+      "Աուդիտի աշխատանքներին մասնակցող աշխատակիցների որակավորման մակարդակի և աշխատանքային փորձի վերաբերյալ տեղեկություններ:":
+        "Information on the qualification level and work experience of staff involved in the audit.",
+      "Բանկի հայեցողությամբ այլ անհրաժեշտ տվյալներ և փաստաթղթեր:":
+        "Other necessary data and documents at the Bank's discretion.",
+      "Մրցույթի մասնակիցներին անհրաժեշտ տեղեկությունները պետք է ներկայացնեն երկու փակ ծրարներով. առաջին ծրարում՝ տեխնիկական առաջարկները, երկրորդ ծրարում՝ ֆինանսական առաջարկները։ Ընդ որում, աուդիտորների կողմից վերոնշյալ մրցութային առաջարկները պետք է ներկայացվեն հետևյալ ժամանակահատվածներից յուրաքանչյուրի համար առանձին.":
+        "Participants must submit the required information in two sealed envelopes: technical proposals in the first envelope and financial proposals in the second envelope. Moreover, the above tender proposals must be submitted by auditors separately for each of the following periods:",
+      "2025 թվականի համար,": "For the year 2025,",
+      "2025-2027 թվականների համար:": "For the years 2025-2027.",
+      "Յուրաքանչյուր տարվա աուդիտորական ստորագրված եզրակացությունը, աուդիտ անցած ստորագրված ֆինանսական հաշվետվությունների հետ միասին պետք է ներկայացվի Բանկի իրավասու մարմնի հաստատմանը ոչ ուշ քան հաշվետու տարվան հաջորդող տարվա ապրիլի 15-ը, իսկ վերջնական աուդիտորական ճշգրտումները պետք է ներկայացվեն Բանկի իրավասու մարմնի հաստատմանը ոչ ուշ քան հաշվետու տարվան հաջորդող տարվա մարտի 31-ը:":
+        "Each year's signed audit opinion, together with the signed audited financial statements, must be submitted for approval by the competent body of the Bank no later than April 15 of the year following the reporting year, and final audit adjustments must be submitted no later than March 31 of the year following the reporting year.",
+      "Բանկի ղեկավարությանն ուղղված ստորագրված նամակը պետք է ներկայացվի իրավասու մարմնի դիտարկմանը ոչ ուշ քան հաշվետու տարվան հաջորդող տարվա ապրիլի 30-ը:":
+        "The signed management letter addressed to the Bank's management must be submitted for consideration by the competent body no later than April 30 of the year following the reporting year.",
+      "Մրցութային հայտերը կամփոփվեն մինչև 2025թ. հուլիսի 30-ը։ «Անկախ աուդիտորական կազմակերպության ընտրության» կարգի և այլ անհրաժեշտ փաստաթղթերի պատճենները մրցույթի մասնակիցները անվճար կարող են ստանալ հայտարարության հրապարակման հաջորդող օրվանից, յուրաքանչյուր աշխատանքային օր, ժամը 9:30-17:00-ն:":
+        "Tender bids will be summarized by July 30, 2025. Copies of the «Procedure for Selecting an Independent Audit Organization» and other required documents may be obtained free of charge by tender participants starting the day after publication of the announcement, every working day from 09:30 to 17:00.",
+      "Կապը մեզ հետ": "Contact Us",
+      "Հասցե՝ ք. Երևան, 0010, Հանրապետության 44/2 (Գլխամասային գրասենյակ)":
+        "Address: 44/2 Hanrapetutyan St., 0010 Yerevan (Head Office)",
+      "Հեռախոս՝ +374 10 60 55 55": "Phone: +374 10 60 55 55",
+      "Ինտերնետային կայք՝ www.evoca.am": "Website: www.evoca.am",
+      "e-mail: hello@evoca.am": "e-mail: hello@evoca.am",
+      "Աշխատանքային ժամերը՝ 9:00-18:00": "Working hours: 09:00-18:00",
+"Բանկի ներսում նույն արժույթով քարտերի միջև փոխանցման սակագինը սահմանվել է 0%":
+        "The tariff for transfers between cards in the same currency within the Bank has been set at 0%",
+      "Տեղեկացնում ենք, որ": "Please be informed that in the",
+      "հավելվածում և": "app and",
+      "համակարգում Բանկի ներսում նույն արժույթով քարտերի միջև փոխանցման սակագինը սահմանվել է":
+        "system, the fee for transfers between cards in the same currency within the Bank has been set at",
+      "Խնդրում ենք հաշվի առնել, որ.": "Please note that:",
+      "Մյուս սակագները մնացել են անփոփոխ:": "Other tariffs remain unchanged.",
+      "Փոփոխությունը չի տարածվում Visa Infinite քարտերի վրա:":
+        "The change does not apply to Visa Infinite cards.",
+
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի տարեկան ընդհանուր ժողով":
+        "Annual General Meeting of Shareholders of EVOCABANK CJSC",
+      "2024թ. հունիսի 28-ին՝ ժամը 16:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի տարեկան ընդհանուր ժողով՝ տեսակապի միջոցով:":
+        "On June 28, 2024, at 16:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan, the Annual General Meeting of Shareholders of EVOCABANK CJSC will be held via videoconference.",
+      "Բաժնետերերի տարեկան ընդհանուր ժողովի օրակարգում ընդգրկված են հետևյալ հարցերը.":
+        "The agenda of the Annual General Meeting of Shareholders includes the following items:",
+      "Վարչության նախագահի հաշվետվությունը Բանկի 2023թ. գործունեության վերաբերյալ, 2024թ.-ի ծրագրերը:":
+        "Report of the Chairman of the Management Board on the Bank's 2023 activities and plans for 2024.",
+      "Գլխավոր հաշվապահի հաշվետվությունը՝ Բանկի 2023թ. տարեկան հաշվապահական հաշվեկշիռը, ծախսերի և եկամուտների կատարողականը:":
+        "Report of the Chief Accountant: the Bank's 2023 annual balance sheet and execution of expenses and revenues.",
+      "Բանկի 2024թ. արտաքին աուդիտն իրականացնող անձի հաստատումը:":
+        "Approval of the external auditor of the Bank for 2024.",
+      "2023թ.-ի արդյունքներով Բանկի Խորհրդի անդամների պարգևատրման չափի հաստատում:":
+        "Approval of bonus amounts for members of the Bank's Board based on 2023 results.",
+
+      "МИР քարտերի սպասարկման դադարեցում": "Suspension of MIR Card Servicing",
+      "Տեղեկացնում ենք, որ": "Please be informed that starting",
+      "մարտի 29": "March 29",
+      "-ից Բանկը դադարեցնում է ArCa ՄԻՐ քարտերի թողարկումը և ՄԻՐ քարտերի սպասարկումն իր ցանցում, ինչը պայմանավորված է «МИՐ» վճարային համակարգի նկատմամբ միջազգային պատժամիջոցների կիրառմամբ:":
+        ", the Bank stops issuing ArCa MIR cards and servicing MIR cards across its network due to international sanctions imposed on the «MIR» payment system.",
+      "Այսինքն՝ այսուհետ ՄԻՐ քարտերով": "That means going forward, with MIR cards at",
+      "-ի կողմից սպասարկվող POS, vPOS և mPOS տերմինալների միջոցով գնումներ, իսկ Բանկի բանկոմատներից՝ կանխիկացում հնարավոր չի լինի կատարել:":
+        ", purchases via POS, vPOS, and mPOS terminals and cash withdrawals at the Bank's ATMs will no longer be possible.",
+      "Նշենք նաև, որ ցանկության դեպքում Բանկի կողմից թողարկված ArCa ՄԻՐ քարտերը անվճար կվերաթողարկվեն":
+        "Please also note that, if desired, ArCa MIR cards issued by the Bank will be reissued free of charge as",
+      "կամ": "or",
+      "քարտերի:": "cards.",
+
+      "Արտարժույթային գործարքների սահմանափակում": "Foreign Currency Transaction Limit",
+      "20,000 ԱՄՆ դոլարից ավել կամ դրան համարժեք":
+        "For conversions of another foreign currency exceeding USD 20,000 or its equivalent,",
+      "այլ արտարժույթի փոխարկման դեպքում գործարքը հաստատվում է Բանկի հայեցողությամբ և Բանկի կողմից որոշված փոխարժեքով: 100,000 դրամ կամ դրան համարժեք արտարժույթից ավելի փոխանակման գործարքների իրականացման համար անհրաժեշտ է ներկայացնել անձը հաստատող փաստաթուղթ:":
+        "the transaction is approved at the Bank's discretion and at the exchange rate determined by the Bank. An ID document is required for currency exchange transactions exceeding AMD 100,000 or its equivalent in foreign currency.",
+      "10,000 ԱՄՆ դոլարից ավել կամ դրան համարժեք":
+        "For conversions of another foreign currency exceeding USD 10,000 or its equivalent,",
+      "այլ արտարժույթի փոխարկման դեպքում գործարքը հաստատվում է Բանկի հայեցողությամբ և Բանկի կողմից որոշված փոխարժեքով:":
+        "the transaction is approved at the Bank's discretion and at the exchange rate determined by the Bank.",
+
+      "Թղթադրամների մուտքագրման սակագնի փոփոխություն":
+        "Change in Banknote Deposit Tariff",
+      "Տեղեկացնում ենք, որ ԱՄՆ դոլարով կանխիկի մուտքագրման սակագներում տեղի է ունեցել փոփոխություն:":
+        "Please be informed that there has been a change in USD cash deposit tariffs.",
+      "1 օրվա": "Within 1 day,",
+      "ընթացքում": "for",
+      "1 անձի": "1 person,",
+      "կողմից": "depositing",
+      "մինչև 1,000 ԱՄՆ դոլար": "up to USD 1,000",
+      "թղթադրամի մուտքագրումն": "in banknotes is",
+      "ԱՆՎՃԱՐ": "FREE",
+      "է:": ".",
+      "Սակագինն ուժի մեջ է մտնում": "The tariff enters into force on",
+      "-ից:": ".",
+      "Արտարժութային հաշիվներից կանխիկացման միջնորդավճարի ժամանակավոր փոփոխություն":
+        "Temporary Change in Cash Withdrawal Fee from Foreign Currency Accounts",
+      "15.08.2023թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting August 15, 2023, cash withdrawals from current foreign currency accounts of Evocabank CJSC (",
+      "ԱՄՆ դոլարով և եվրոյով": "in USD and EUR",
+      "), ինչպես նաև Բանկի": "), as well as from the Bank's",
+      "ArCa, ArCa ՄԻՐ, ArCa Transfer MasterCard և VISA ԱՄՆ դոլարով և եվրոյով":
+        "ArCa, ArCa MIR, ArCa Transfer, MasterCard, and VISA cards and card accounts in USD and EUR",
+      "քարտերից և քարտային հաշիվներից կանխիկացման միջնորդավճարը կկազմի":
+        "will be",
+
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ բաժնետերերի տարեկան ընդհանուր ժողով":
+        "Annual General Meeting of Shareholders of EVOCABANK CJSC",
+      "2023թ. հունիսի 02-ին՝ ժամը 16:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ բաժնետերերի տարեկան ընդհանուր ժողով, որն անցկացվելու է տեսակապի միջոցով` Zoom ծրագրով:":
+        "On June 2, 2023, at 16:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan, the Annual General Meeting of Shareholders of EVOCABANK CJSC will be held via videoconference on Zoom.",
+      "Ժողովի օրակարգում ընդգրկվել են հետևյալ հարցերը.":
+        "The agenda of the meeting includes the following items:",
+      "Վարչության նախագահի հաշվետվությունը Բանկի 2022թ. գործունեության վերաբերյալ, 2023թ.-ի ծրագրերը:":
+        "Report of the Chairman of the Management Board on the Bank's 2022 activities and plans for 2023.",
+      "Գլխավոր հաշվապահի հաշվետվությունը՝ Բանկի 2022թ. տարեկան հաշվապահական հաշվեկշիռը, ծախսերի և եկամուտների կատարողականը:":
+        "Report of the Chief Accountant: the Bank's 2022 annual balance sheet and execution of expenses and revenues.",
+      "Բանկի 2023թ. արտաքին աուդիտն իրականացնող անձի հաստատումը:":
+        "Approval of the external auditor of the Bank for 2023.",
+      "2022թ.-ի արդյունքներով Բանկի Խորհրդի անդամների պարգևատրման չափի հաստատում:":
+        "Approval of bonus amounts for members of the Bank's Board based on 2022 results.",
+
+      "ԱՄՆ դոլարով և Եվրոյով ստացված արագ դրամական փոխանցումների վերաբերյալ":
+        "Regarding Fast Money Transfers Received in USD and EUR",
+      "27.03.2023թ.-ից արագ դրամական փոխանցումների բոլոր համակարգերով (այդ թվում Ria, Intelexpress, Unistream, Moneygram)":
+        "Starting March 27, 2023, across all fast money transfer systems (including Ria, Intelexpress, Unistream, Moneygram),",
+      "ԱՄՆ դոլարով և Եվրոյով": "in USD and EUR",
+      "ստացված բոլոր գումարների կանխիկ եղանակով ստանումը իրականացվում է առանց կանխիկացման միջնորդավճարի գանձման:":
+        "all received funds are paid out in cash without charging a cash withdrawal fee.",
+
+      "28.03.2023թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting March 28, 2023, cash withdrawals from current foreign currency accounts of Evocabank CJSC (",
+      "ArCa, ArCa ՄԻՐ, ArCa Transfer MasterCard և VISA ԱՄՆ դոլարով և Եվրոյով":
+        "ArCa, ArCa MIR, ArCa Transfer, MasterCard, and VISA cards and card accounts in USD and EUR",
+
+      "2023թ. փետրվարի 06-ին տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ բաժնետերերի արտահերթ ընդհանուր ժողով":
+        "Extraordinary General Meeting of Shareholders of EVOCABANK CJSC on February 6, 2023",
+      "«2023թ. փետրվարի 06-ին»՝ ժամը 17:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ բաժնետերերի արտահերթ ընդհանուր ժողով, որն անցկացվելու է տեսակապի միջոցով՝ Zoom ծրագրով:":
+        "On February 6, 2023, at 17:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan, an Extraordinary General Meeting of Shareholders of EVOCABANK CJSC will be held via videoconference on Zoom.",
+      "Ժողովի օրակարգում ընդգրկվել է հետևյալ հարցը.":
+        "The agenda of the meeting includes the following item:",
+      "2021թ. արդյունքները ներառյալ Բանկում կուտակված զուտ շահույթից հասարակ անվանական բաժնետոմսերի դիմաց 2 մլրդ ՀՀ դրամի չափով շահութաբաժնի վճարման մասին որոշման կայացում:":
+        "Decision on paying dividends in the amount of AMD 2 billion on ordinary registered shares from accumulated net profit, including 2021 results.",
+
+      "01.01.2023թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting January 1, 2023, cash withdrawals from current foreign currency accounts of Evocabank CJSC (",
+      "Փոփոխությունները կգործեն մինչև 31.03.2023թ.-ը:":
+        "The changes will remain in effect until March 31, 2023.",
+      "2023թ. հունվարի 13-ին տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողով":
+        "Extraordinary General Meeting of Shareholders of EVOCABANK CJSC on January 13, 2023",
+      "2023թ. հունվարի 13-ին՝ ժամը 18:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու":
+        "On January 13, 2023, at 18:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan,",
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ բաժնետերերի արտահերթ ընդհանուր ժողով":
+        "an Extraordinary General Meeting of Shareholders of EVOCABANK CJSC",
+      ", որն անցկացվելու է տեսակապի միջոցով՝ Zoom ծրագրով:":
+        "will be held via videoconference on Zoom.",
+      "Բանկի մյուս բաժնետերերին պատկանող հասարակ անվանական բաժնետոմսերի հետգնման և պահանջ ներկայացնող բաժնետիրոջը տրամադրելու վերաբերյալ որոշման կայացում,":
+        "Decision on repurchasing ordinary registered shares owned by other shareholders of the Bank and providing them to the requesting shareholder,",
+      "Բանկի Խորհրդի նոր անդամի ընտրություն, նրա պաշտոնավարման ժամկետի և վարձատրության չափի սահմանում:":
+        "Election of a new member of the Bank's Board, setting term of office and remuneration amount.",
+
+      "2022թ. նոյեմբերի 28-ին տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ բաժնետերերի արտահերթ ընդհանուր ժողով":
+        "Extraordinary General Meeting of Shareholders of EVOCABANK CJSC on November 28, 2022",
+      "2022թ. նոյեմբերի 28-ին՝ ժամը 11:00-ին (Երևանի ժամանակով), ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու":
+        "On November 28, 2022, at 11:00 (Yerevan time), at 44/2 Hanrapetutyan St., Yerevan,",
+      ", որն անցկացվելու է տեսակապի միջոցով՝ Microsoft Teams ծրագրով:":
+        "will be held via videoconference on Microsoft Teams.",
+      "Ժողովի օրակարգում ընդգրկվել է հետևյալ հարցը.":
+        "The agenda of the meeting includes the following item:",
+      "Խորհրդի անդամների ընտրություն, նրանց պաշտոնավարման ժամկետի և վարձատրության չափի սահմանում:":
+        "Election of Board members, setting their term of office and remuneration amount.",
+
+      "Արագ դրամական փոխանցումների բոլոր համակարգերով (այդ թվում Ria, Intelexpress, Unistream, Moneygram)":
+        "For all funds received via fast money transfer systems (including Ria, Intelexpress, Unistream, Moneygram)",
+      "ստացված բոլոր գումարները կանխիկ եղանակով ստանալու դեպքում գանձվում է տվյալ արտարժույթի համար Բանկի կողմից սահմանված կանխիկացման միջնորդավճար:":
+        "in cash, the cash withdrawal fee set by the Bank for that currency applies.",
+
+      "Հուլիսի 5-ին աշխատող մասնաճյուղերի և աշխատանքային ժամերի մասին":
+        "Branches Open on July 5 and Working Hours",
+      "Հարգելի գործընկերներ,": "Dear partners,",
+      "Հուլիսի 5-ին, ժամը՝ 11:00-15:00, հաճախորդների սպասարկում կիրականացնեն":
+        "On July 5, from 11:00 to 15:00, customer service will be provided by the following branches of",
+      "-ի հետևյալ մասնաճյուղերը.": ":",
+      "Գարեգին Նժդեհ,": "Garegin Nzhdeh,",
+      "Թումանյան,": "Tumanyan,",
+      "Ազատության 12,": "Azatutyan 12,",
+      "Դավթաշեն,": "Davtashen,",
+      "Մալաթիա,": "Malatia,",
+      "Գյումրի,": "Gyumri,",
+      "Վանաձոր:": "Vanadzor.",
+
+      "ստացված բոլոր գումարները կանխիկ եղանակով ստանալու դեպքում տրամադրվում են":
+        "in cash are disbursed",
+      "բացառապես ՀՀ դրամով": "exclusively in AMD",
+      "տվյալ արտարժույթի համար բանկի կողմից սահմանված տվյալ պահին գործող կանխիկ առքի փոխարժեքով:":
+        "at the Bank's current cash buying rate set for that currency.",
+      "Գումարն անկանխիկ եղանակով ստանալու դեպքում, հաշվից կանխիկացնելիս կգանձվի տվյալ արտարժույթի համար Բանկի կողմից սահմանված կանխիկացման միջնորդավճար:":
+        "When receiving funds non-cash, the cash withdrawal fee set by the Bank for that currency will apply upon withdrawal from the account.",
+
+      "26.05.2022թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting May 26, 2022, cash withdrawals from current foreign currency accounts of Evocabank CJSC (",
+      "Փոփոխությունները կգործեն մինչև ս.թ. դեկտեմբերի 31-ը:":
+        "The changes will remain in effect until December 31 of this year.",
+      "Միջազգային փոխանցումների վերաբերյալ տեղեկացում":
+        "Notice Regarding International Transfers",
+      "-ը միջազգային պատժամիջոցներով պայմանավորված սահմանափակումներ ունեցող բանկերի հաճախորդներին փոխանցումներ չի իրականացնում և այդ բանկերի հաճախորդներից փոխանցումներ չի ընդունում մինչև այդ բանկերի նկատմամբ միջազգային պատժամիջոցների ամբողջությամբ չեղարկումը կամ համապատասխան մեղմացումը:":
+        "does not execute transfers to or accept transfers from clients of banks subject to international sanctions restrictions until such sanctions are fully lifted or appropriately eased.",
+      "Անհարմարություններից խուսափելու համար խնդրում ենք կապ հաստատել Ձեր օտարերկրյա գործընկերների հետ և տեղեկացնել, որ միջազգային պատժամիջոցների ցանկում գտնվող բանկերից Ձեզ գումարներ չփոխանցեն, քանի որ նշված գումարները Evocabank-ի կողմից չեն ընդունվելու և հետ են վերադարձվելու:":
+        "To avoid inconvenience, please contact your foreign partners and inform them not to send funds from banks on international sanctions lists, as such funds will not be accepted by Evocabank and will be returned.",
+
+      "17.05.2022թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting May 17, 2022, cash withdrawals from current foreign currency accounts of Evocabank CJSC (",
+      "ArCa, ArCa ՄԻՐ, MasterCard և VISA ԱՄՆ դոլարով և Եվրոյով":
+        "ArCa, ArCa MIR, MasterCard, and VISA cards and card accounts in USD and EUR",
+      "Փոփոխությունները կգործեն մինչև ս.թ. հունիսի 17-ը:":
+        "The changes will remain in effect until June 17 of this year.",
+
+      "2022թ. հունիսի 18-ին տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ բաժնետերերի տարեկան ընդհանուր ժողով":
+        "Annual General Meeting of Shareholders of EVOCABANK CJSC on June 18, 2022",
+      "2022թ. հունիսի 18-ին՝ ժամը 12:00-ին": "On June 18, 2022, at 12:00",
+      ", ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու":
+        ", at 44/2 Hanrapetutyan St., Yerevan,",
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ բաժնետերերի տարեկան ընդհանուր ժողով":
+        "the Annual General Meeting of Shareholders of EVOCABANK CJSC",
+      "՝ տեսակապի միջոցով:": "will be held via videoconference.",
+      "Վարչության նախագահի հաշվետվությունը Բանկի 2021թ. գործունեության վերաբերյալ, 2022թ.-ի ծրագրերը:":
+        "Report of the Chairman of the Management Board on the Bank's 2021 activities and plans for 2022.",
+      "Գլխավոր հաշվապահի հաշվետվությունը՝ Բանկի 2021թ. տարեկան հաշվապահական հաշվեկշիռը, ծախսերի և եկամուտների կատարողականը:":
+        "Report of the Chief Accountant: the Bank's 2021 annual balance sheet and execution of expenses and revenues.",
+      "Բանկի 2022թ. արտաքին աուդիտն իրականացնող անձի հաստատումը:":
+        "Approval of the external auditor of the Bank for 2022.",
+      "Բանկի Խորհրդի անդամների ընտրություն և վարձատրության չափի հաստատում:":
+        "Election of Board members and approval of remuneration amount.",
+      "2021թ.-ի արդյունքներով Բանկի Խորհրդի անդամների պարգևատրման չափի հաստատում:":
+        "Approval of bonus amounts for members of the Bank's Board based on 2021 results.",
+      "Բանկի Խորհրդի կազմում Բանկի փոքր բաժնետերերի ներկայացուցչի վերընտրություն:":
+        "Re-election of the minority shareholders' representative on the Bank's Board.",
+
+      "Բանկի 2022թ. գործունեության արտաքին աուդիտ իրականացնող անձի ընտրության բաց հրապարակային մրցույթ":
+        "Open Public Tender for Selecting an External Auditor for the Bank's 2022 Operations",
+      "«Էվոկաբանկ» ՓԲԸ-ն": "Evocabank CJSC",
+      "հայտարարում է Բանկի 2022թ. գործունեության արտաքին աուդիտ իրականացնող անձի ընտրության բաց հրապարակային մրցույթ՝ համաձայն Բանկի Խորհրդի 25.12.2019թ. թիվ 20 արձանագրությամբ հաստատված «Անկախ աուդիտորական կազմակերպության ընտրության» կարգի պահանջների:":
+        "announces an open public tender for selecting an external auditor for the Bank's 2022 operations in accordance with the «Procedure for Selecting an Independent Audit Organization» approved by Board Minutes No. 20 dated 25.12.2019.",
+      "Մրցույթի մասնակցության հայտերն ընդունվում են 22.04.2022թ.-ից մինչև 23.05.2022թ.-ը ընկած ժամանակահատվածում, յուրաքանչյուր աշխատանքային օր, ժամը՝ 9:30-17:00-ն, ք. Երևան, Հանրապետության 44/2 հասցեում, Բանկի Խորհրդի աշխատակազմում:":
+        "Tender participation applications are accepted from 22.04.2022 through 23.05.2022, every working day from 09:30 to 17:00, at 44/2 Hanrapetutyan St., Yerevan, at the Bank's Board Staff.",
+      "Մրցույթի մասնակիցները պետք է բավարարեն հետևյալ պահանջներին.":
+        "Tender participants must meet the following requirements:",
+      "Բանկի աուդիտի անցկացման առնվազն 5 տարվա աշխատանքի փորձ, բացառությամբ միջազգային ճանաչում ունեցող աուդիտորական կազմակերպությունների: Միջազգային ճանաչում ունեցող կազմակերպություններ են հանդիսանում ՀՀ Կենտրոնական բանկի կողմից սահմանված «ՀՀ տարածքում գործող առևտրային բանկերի կողմից անկախ աուդիտորական կազմակերպության ընտրության» կարգով սահմանված կազմակերպությունները:":
+        "At least 5 years of bank audit experience, except for internationally recognized audit firms as defined by the Central Bank of Armenia under the «Procedure for Selecting an Independent Audit Organization by Commercial Banks Operating in the Territory of the Republic of Armenia».",
+      "Հայաստանի Հանրապետությունում տվյալ կազմակերպության կողմից աուդիտի անցկացման փորձ":
+        "Experience of the organization conducting audits in the Republic of Armenia",
+      "Պատասխանատու աուդիտորի և աուդիտի աշխատանքներին մասնակցող աշխատակիցների համապատասխան որակավորման մակարդակ և աշխատանքային փորձ":
+        "Appropriate qualification level and work experience of the responsible auditor and audit team members",
+      "Մրցույթի մասնակցի տվյալները՝ այդ թվում անվանումը, գտնվելու վայրը (հասցեն), հեռախոսահամարը":
+        "Participant details, including name, location (address), and phone number",
+      "Լիցենզիայի ռեկվիզիտները (լուսապատճեն)": "License details (copy)",
+      "Տեղեկանքներ Հայաստանի Հանրապետության Կառավարությանն առընթեր հարկային պետական ծառայությունից տվյալ պահին կազմակերպության՝ Հայաստանի Հանրապետության պետական բյուջեի նկատմամբ ունեցած պարտավորությունների վերաբերյալ (դրա անհրաժեշտության դեպքում)":
+        "Certificates from the State Revenue Committee / tax authorities regarding the organization's current obligations to the state budget of the Republic of Armenia (if necessary)",
+      "Մրցույթի մասնակիցներն անհրաժեշտ տեղեկությունները պետք է ներկայացնեն երկու փակ ծրարներով. Առաջին ծրարում՝ տեխնիկական առաջարկներ, երկրորդ ծրարում՝ ֆինանսական առաջարկներ: Հրապարակային ծանուցման փոփոխությունները կարող են կատարվել մինչև մրցույթի հաղթողին որոշելու օրը:":
+        "Participants must submit the required information in two sealed envelopes: technical proposals in the first envelope and financial proposals in the second envelope. Amendments to the public notice may be made until the winner is determined.",
+      "Մրցույթային հայտերը կամփոփվեն մինչև": "Tender bids will be summarized by",
+      "25.05.2022թ.-ը՝ ժամը 17:00-ին": "May 25, 2022, at 17:00",
+      "Կապ մեզ հետ": "Contact Us",
+      "Հեռախոս՝": "Phone:",
+      "Ինտերնետային կայք՝": "Website:",
+      "Աշխատանքային ժամերը՝": "Working hours:",
+
+      "01.04.2022թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting April 1, 2022, cash withdrawal fees from current foreign currency accounts of Evocabank CJSC (",
+      "՝ Եվրոյի համար,": " for EUR,",
+      "՝ ԱՄՆ դոլարի համար:": " for USD.",
+      "Փոփոխությունները կգործեն մինչև ս.թ. մայիսի 01-ը:":
+        "The changes will remain in effect until May 1 of this year.",
+
+      "09.03.2022թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting March 9, 2022, cash withdrawal fees from current foreign currency accounts of Evocabank CJSC (",
+      "Փոփոխությունները կգործեն մինչև ս.թ. ապրիլի 01-ը:":
+        "The changes will remain in effect until April 1 of this year.",
+      "Արտարժութային հաշիվներից կանխիկացման միջնորդավճարների ժամանակավոր փոփոխություն":
+        "Temporary Change in Cash Withdrawal Fees from Foreign Currency Accounts",
+      "04.03.2022թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting March 4, 2022, cash withdrawal fees from current foreign currency accounts of Evocabank CJSC (",
+      "՝ ԱՄՆ դոլարի համար՝ այս պահին գործող 0.7%-ի փոխարեն:":
+        " for USD, instead of the current 0.7%.",
+
+      "03.03.2022թ.-ից Էվոկաբանկ ՓԲԸ-ի ընթացիկ արտարժութային հաշիվներից (":
+        "Starting March 3, 2022, the cash withdrawal fee from current foreign currency accounts of Evocabank CJSC (",
+      "՝ նախկինում գործող 0.3%-ի փոխարեն:":
+        ", instead of the previously applied 0.3%.",
+
+      "2022թ. մարտի 12-ին տեղի է ունենալու «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողով":
+        "Extraordinary General Meeting of Shareholders of EVOCABANK CJSC on March 12, 2022",
+      "2022թ. մարտի 12-ին՝ ժամը 13:00-ին, ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու":
+        "On March 12, 2022, at 13:00, at 44/2 Hanrapetutyan St., Yerevan,",
+      "«ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողով":
+        "an Extraordinary General Meeting of Shareholders of EVOCABANK CJSC",
+      "տեսակապի միջոցով:": "will be held via videoconference.",
+      "Հասարակ և արտոնյալ բաժնետոմսերի թողարկման միջոցով Բանկի կանոնադրական կապիտալի համալրման առաջարկություն:":
+        "Proposal to replenish the Bank's charter capital by issuing ordinary and preferred shares.",
+      "Բաժնետոմսերի ձեռքբերման նախապատվության քննարկում:":
+        "Discussion of preemptive rights to acquire shares.",
+      "Արտոնյալ բաժնետոմսերի թողարկման և տեղաբաշխման պայմանների հաստատում:":
+        "Approval of terms for issuing and placing preferred shares.",
+      "Կանոնադրական կապիտալի համալրման արդյունքում փոփոխված կանոնադրության հաստատում:":
+        "Approval of the amended Charter resulting from charter capital replenishment.",
+
+      "24.09.2021թ-ին «Հիփոթեքային վարկի սպասարկման համար վճարված տոկոսների գումարների չափով ֆիզիկական անձանց կողմից վճարված եկամտային հարկի գումարների վերադարձման կարգը սահմանելու մասին» որոշման մեջ կատարված փոփոխություններ":
+        "Amendments to the Decision on Refunding Income Tax Paid by Individuals in the Amount of Mortgage Interest Paid",
+      "Տեղեկացնում ենք, որ ՀՀ Կառավարության կողմից 24.09.2021թ-ին «Հիփոթեքային վարկի սպասարկման համար վճարված տոկոսների գումարների չափով ֆիզիկական անձանց կողմից վճարված եկամտային հարկի գումարների վերադարձման կարգը սահմանելու մասին» որոշման մեջ կատարվել են փոփոխություններ, որոնց համաձայն հիփոթեքային վարկի վճարված տոկոսների չափով եկամտային հարկի գումարների վերադարձման նպատակով հարկային մարմին ներկայացվող սահմանված ձևի տեղեկանքն այսուհետ ներկայացվում է":
+        "Please be informed that amendments were made to the RA Government decision of 24.09.2021 on refunding income tax paid by individuals in the amount of mortgage loan interest, under which the prescribed certificate submitted to the tax authority for income tax refunds is henceforth submitted",
+      "բացառապես էլեկտրոնային եղանակով": "exclusively electronically",
+      "՝ «ԱՔՌԱ Քրեդիտ Ռեփորթինգ» փակ բաժնետիրական ընկերության (այսուհետ՝ ԱՔՌԱ վարկային բուրյո) միջոցով՝ հարկային մարմնի և ԱՔՌԱ վարկային բուրյոյի միջև փոխհամաձայնեցված տեխնոլոգիական մեթոդներով:":
+        " through «ACRA Credit Reporting» CJSC (hereinafter ACRA Credit Bureau) via mutually agreed technological methods between the tax authority and ACRA Credit Bureau.",
+      "Այսինքն՝ բոլոր հիփոթեքային վարկ(եր)ի գծով հաշվետու եռամսյակի ընթացքում վճարված տոկոսների վերաբերյալ տեղեկանքը ՀՀ ՊԵԿ համապատասխան ստորաբաժանումներին տրամադրվելու է բացառապես էլեկտրոնային եղանակով՝ ԱՔՌԱ վարկային բուրյոյի միջոցով:":
+        "That is, certificates regarding interest paid during the reporting quarter on all mortgage loan(s) will be provided to the relevant divisions of the RA State Revenue Committee exclusively electronically via ACRA Credit Bureau.",
+      "Հիմք ընդունելով վերոգրյալը՝ Բանկի կողմից բոլոր Շահառուների (եկամտային հարկի վերադարձից օգտվողներ) էլեկտրոնային փոստի հասցեներին ուղարկվել է համապատասխան համաձայնագիրը:":
+        "Based on the above, the Bank has sent the relevant agreement to the email addresses of all Beneficiaries (income tax refund recipients).",
+      "Միաժամանակ հայտնում ենք, որ այն Շահառուները, ովքեր չեն ստացել Բանկի կողմից ուղարկված Համաձայնագիրը, պետք է մինչև 10.01.2020թ. ներկայանան Բանկի Գլխամասային գրասենյակ (հասցե՝ ՀՀ, ք. Երևան, Հանրապետության 44/2) և ստորագրեն Համաձայնագիրը:":
+        "At the same time, we inform you that Beneficiaries who have not received the Agreement sent by the Bank must visit the Bank's Head Office (44/2 Hanrapetutyan St., Yerevan, RA) by 10.01.2020 and sign the Agreement.",
+
+      "Սպառողական վարկերի գծով վաղաժամկետ մարման արդյունքում վերահաշվարկված գումարների վերադարձի մասին":
+        "Regarding Refund of Recalculated Amounts Resulting from Early Repayment of Consumer Loans",
+      "Հարգելի գործընկեր, եթե Դուք 16.08.2019թ.-ից հետո իրականացրել եք":
+        "Dear partner, if after August 16, 2019, you made early repayments on",
+      "սպառողական վարկերի": "consumer loans",
+      "վաղաժամկետ մարումներ, ապա": ", then",
+      "-ն իրականացնում է այդ վարկերի գծով վաղաժամկետ մարման արդյունքում վերահաշվարկված գումարների վերադարձ:":
+        " carries out refunds of recalculated amounts resulting from early repayment of those loans.",
+      "Գործընթացն իրականացվում է երկու եղանակով.": "The process is carried out in two ways:",
+      "Evocabank-ում հաշվեհամար ունենալու դեպքում վերահաշվարկված գումարը կմուտքագրվի Ձեր բանկային հաշվին մինչև 31.12.2021թ.:":
+        "If you have an account with Evocabank, the recalculated amount will be credited to your bank account by December 31, 2021.",
+      "Evocabank-ում հաշվեհամար չունենալու դեպքում վերահաշվարկված գումարը հասանելի կլինի սկսած 08.01.2022թ.-ից: Խնդրում ենք նշված ժամկետից հետո անձը հաստատող փաստաթղթով դիմել Բանկի որևէ մասնաճյուղ:":
+        "If you do not have an account with Evocabank, the recalculated amount will be available starting January 8, 2022. Please visit any branch of the Bank with an ID document after that date.",
+      "Հարցերի դեպքում կարող եք զանգահարել": "For questions, you can call",
+      "հեռախոսահամարով կամ այցելել մեր ցանկացած մասնաճյուղ:": "or visit any of our branches.",
+      "2021թ. հունիսի 15-ին տեղի է ունենալու Բաժնետերերի տարեկան ընդհանուր ժողով":
+        "Annual General Meeting of Shareholders on June 15, 2021",
+      "2021թ. հունիսի 15-ին՝ ժամը 16:00-ին, ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու":
+        "On June 15, 2021, at 16:00, at 44/2 Hanrapetutyan St., Yerevan,",
+      "Բաժնետերերի տարեկան ընդհանուր ժողովը՝ տեսակապի միջոցով:":
+        "the Annual General Meeting of Shareholders will be held via videoconference.",
+      "Վարչության նախագահի հաշվետվությունը Բանկի 2020թ. գործունեության վերաբերյալ, 2021թ-ի ծրագրերը:":
+        "Report of the Chairman of the Management Board on the Bank's 2020 activities and plans for 2021.",
+      "Գլխավոր հաշվապահի հաշվետվությունը՝ Բանկի 2020թ. տարեկան հաշվապահական հաշվեկշիռը, ծախսերի և եկամուտների կատարողականը:":
+        "Report of the Chief Accountant: the Bank's 2020 annual balance sheet and execution of expenses and revenues.",
+      "Բանկի 2021թ. արտաքին աուդիտն իրականացնող անձի հաստատումը:":
+        "Approval of the external auditor of the Bank for 2021.",
+      "Բանկի Խորհրդի նոր անդամի ընտրություն և վարձատրության չափի հաստատումը:":
+        "Election of a new member of the Bank's Board and approval of remuneration amount.",
+      "2020թ.-ի արդյունքներով Բանկի Խորհրդի անդամների պարգևատրման չափի հաստատումը:":
+        "Approval of bonus amounts for members of the Bank's Board based on 2020 results.",
+      "ք. Երևան, 0010, Հանրապետության 44/2 (Գլխամասային գրասենյակ)":
+        "44/2 Hanrapetutyan St., 0010 Yerevan (Head Office)",
+
+      "2020թ. մայիսի 29-ին տեղի է ունենալու Բաժնետերերի տարեկան ընդհանուր ժողովը":
+        "Annual General Meeting of Shareholders on May 29, 2020",
+      "2020թ. մայիսի 29-ին, ժամը 12:00-ին, ք. Երևան, Հանրապետության 44/2 հասցեում տեղի է ունենալու":
+        "On May 29, 2020, at 12:00, at 44/2 Hanrapetutyan St., Yerevan,",
+      "բաժնետերերի տարեկան ընդհանուր ժողովը՝ տեսակապի միջոցով:":
+        "the Annual General Meeting of Shareholders will be held via videoconference.",
+      "Օրակարգում.": "Agenda:",
+      "Վարչության նախագահի հաշվետվությունը Բանկի 2019թ. գործունեության վերաբերյալ, 2020թ.-ի ծրագրերը:":
+        "Report of the Chairman of the Management Board on the Bank's 2019 activities and plans for 2020.",
+      "Գլխավոր հաշվապահի հաշվետվությունը՝ Բանկի 2019թ. տարեկան հաշվապահական հաշվեկշիռը, ծախսերի և եկամուտների կատարողականը:":
+        "Report of the Chief Accountant: the Bank's 2019 annual balance sheet and execution of expenses and revenues.",
+      "Բանկի 2019թ. գործունեությամբ կուտակված զուտ շահույթի բաշխումը:":
+        "Distribution of net profit accumulated from the Bank's 2019 operations.",
+      "Բանկի 2020թ. արտաքին աուդիտն իրականացնող անձի հաստատումը:":
+        "Approval of the external auditor of the Bank for 2020.",
+      "Բանկի Խորհրդի անդամների պարգևատրման չափի հաստատումը:":
+        "Approval of remuneration amount for members of the Bank's Board.",
+      "Բանկի Խորհրդի անդամների ընտրությունը:":
+        "Election of members of the Bank's Board.",
+      "Բանկի Խորհրդի կազմում Բանկի փոքր բաժնետերերի ներկայացուցչի ընտրությունը:":
+        "Election of the minority shareholders' representative on the Bank's Board.",
+      "Հասարակ և արտոնյալ բաժնետոմսերի թողարկման միջոցով Բանկի կանոնադրական կապիտալի համալրման առաջարկությունը:":
+        "Proposal to replenish the Bank's charter capital by issuing ordinary and preferred shares.",
+      "Բաժնետոմսերի ձեռքբերման նախապատվության քննարկումը:":
+        "Discussion of preemptive rights to acquire shares.",
+      "Արտոնյալ բաժնետոմսերի թողարկման և տեղաբաշխման պայմանների հաստատումը:":
+        "Approval of terms for issuing and placing preferred shares.",
+      "Կանոնադրական կապիտալի համալրման արդյունքում փոփոխված կանոնադրության հաստատումը:":
+        "Approval of the amended Charter resulting from charter capital replenishment.",
+
+      "2019թ-ի հուլիսի 25-ին «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ գլխամասային գրասենյակում կկայանա «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողովը":
+        "Extraordinary General Meeting of Shareholders of EVOCABANK CJSC at Head Office on July 25, 2019",
+      "2019թ-ի հուլիսի 25-ին՝ ժամը 16.00-ին,":
+        "On July 25, 2019, at 16:00,",
+      "գլխամասային գրասենյակում կկայանա «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի արտահերթ ընդհանուր ժողովը:":
+        "an Extraordinary General Meeting of Shareholders of EVOCABANK CJSC will take place at the head office.",
+      "Խորհրդի կազմի ընտրություններ:": "Election of Board composition.",
+      "Խորհրդի անդամների վարձատրության չափի հաստատում:":
+        "Approval of remuneration amount for Board members.",
+      "Հասցեն՝ ք. Երևան, Հանրապետության 44/2:":
+        "Address: 44/2 Hanrapetutyan St., Yerevan.",
+      "Տեղեկատու հեռախոս՝": "Info phone:",
+
+   
+      "2019թ-ի մայիսի 30-ին «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ գլխամասային գրասենյակում կկայանա «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի տարեկան ընդհանուր ժողովը":
+        "Annual General Meeting of Shareholders of EVOCABANK CJSC at Head Office on May 30, 2019",
+      "2019թ-ի մայիսի 30-ին՝ ժամը 16.00-ին,":
+        "On May 30, 2019, at 16:00,",
+      "գլխամասային գրասենյակում կկայանա «ԷՎՈԿԱԲԱՆԿ» ՓԲԸ Բաժնետերերի տարեկան ընդհանուր ժողովը:":
+        "the Annual General Meeting of Shareholders of EVOCABANK CJSC will take place at the head office.",
+      "Բանկի 2018թ. տարեկան գործունեությունն ու 2019թ. սպասելիքները:":
+        "The Bank's 2018 annual operations and expectations for 2019.",
+      "Բանկի 2018թ. հաշվապահական հաշվեկշիռը, «ծախսերի և եկամուտների» կատարողականը:":
+        "The Bank's 2018 balance sheet and execution of «expenses and revenues».",
+      "Բանկի 2018թ. գործունեությամբ կուտակված զուտ շահույթի բաշխումը:":
+        "Distribution of net profit accumulated from the Bank's 2018 operations.",
+      "Խորհրդի անդամների ընտրությունները:": "Election of Board members.",
+      "Բանկի 2019թ. արտաքին աուդիտն իրականացնող անձի հաստատումը:":
+        "Approval of the external auditor of the Bank for 2019.",
+      "Բանկի փոփոխված կանոնադրության հաստատումը:":
+        "Approval of the amended Charter of the Bank.",
+
+      "Բաց հրապարակային մրցույթ": "Open Public Tender",
+      "-ն հայտարարում է Բանկի 2019թ. գործունեության արտաքին աուդիտ իրականացնող անձի ընտրության բաց հրապարակային կրկնակի մրցույթ:":
+        " announces a repeat open public tender for selecting an external auditor for the Bank's 2019 operations.",
+      "Մրցույթին մասնակցության հայտերն ընդունվում են յուրաքանչյուր աշխատանքային օր, ժամը 9.30-17.00, ք. Երևան, Հանրապետության 44/2 հասցեում, Բանկի ՄՈԿ բաժնում: Հայտերի ներկայացման վերջնաժամկետն է 25.04.2019թ, ժամը 12.00:":
+        "Applications for participation in the tender are accepted every working day from 09:30 to 17:00, at 44/2 Hanrapetutyan St., Yerevan, at the Bank's HR/Admin department. The deadline for submitting applications is April 25, 2019, at 12:00.",
+      "Հայտատուները պետք է ներկայացնեն.": "Applicants must submit:",
+      "Հայտատուի լրիվ անվանումը, գտնվելու վայրը՝ հասցեն, հեռախոսահամարը և կապի համար այլ անհրաժեշտ տվյալներ":
+        "Applicant's full name, location (address), phone number, and other necessary contact details",
+      "Արտոնագրի պատճեն": "Copy of license",
+      "Հայաստանի Հանրապետությունում տվյալ կազմակերպության կողմից բանկային աուդիտի անցկացման մասին առնվազն վերջին երեք տարվա տեղեկատվություն":
+        "Information on the organization's bank audit activity in the Republic of Armenia for at least the last three years",
+      "Աուդիտի աշխատանքներին մասնակցող աշխատակիցների որակավորման մակարդակի և աշխատանքային փորձի վերաբերյալ տեղեկություններ":
+        "Information on the qualification level and work experience of staff involved in the audit",
+      "Հայտատուն անհրաժեշտ տեղեկությունները պետք է ներկայացնի երկու փակ ծրարներով. Առաջին ծրարում՝ տեխնիկական առաջարկներ, երկրորդ ծրարում՝ ֆինանսական առաջարկներ:":
+        "The applicant must submit the required information in two sealed envelopes: technical proposals in the first envelope and financial proposals in the second envelope.",
+      "Մրցույթն անցկացվում է համաձայն Բանկի ներքին կանոնակարգի պահանջների: Մրցույթային հանձնաժողովը մինչև մրցույթի հաղթողին որոշելու օրը, իրավունք ունի հրաժարվել մրցույթ անցկացնելուց՝ այդ կապակցությամբ կայացնելով պատճառաբանված որոշում: Բանկը մրցույթ անցկացնելուց հրաժարվելու դեպքում, չի կրում հայտատուների կրած իրական վնասների ռիսկը:":
+        "The tender is conducted in accordance with the Bank's internal regulations. Until the winner is determined, the tender committee has the right to cancel the tender by issuing a reasoned decision. If the Bank cancels the tender, it bears no risk of actual damages incurred by applicants.",
+      "Մրցույթային հայտերը կամփոփվեն ս/թ ապրիլի 26-ին, ժամը 16.00-ին:":
+        "Tender applications will be summarized on April 26 of this year at 16:00.",
+      "Մրցույթի անցկացման կարգի և այլ անհրաժեշտ փաստաթղթերի պատճենները հայտատուներն անվճար կարող են ստանալ հայտարարության հրապարակման հաջորդող օրվանից, յուրաքանչյուր աշխատանքային օր, ժամը 9.30-17.00, Բանկի գլխամասային գրասենյակում՝ ք. Երևան, Հանրապետության փ. 44/2 հասցեում:":
+        "Copies of the tender procedure and other required documents may be obtained free of charge by applicants starting the day after the announcement is published, every working day from 09:30 to 17:00, at the Bank's head office at 44/2 Hanrapetutyan St., Yerevan.",
+      "Ծանոթություն. Մրցույթային հանձնաժողովի նիստին կարող են մասնակցել նաև հայտատուները:":
+        "Note: Applicants may also attend the tender committee meeting.",
+      "Մրցույթին ներկայացված փաստաթղթերը հետ չեն վերադարձվում:":
+        "Documents submitted for the tender are not returned."
 
 
 
