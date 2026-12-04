@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
-import { Link, useLocation, useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import Header from './header';
 import Footer from './footer';
 
 export default function AllNewsPage() {
-  const location = useLocation();
-  const [searchParams, setSearchParams] = useSearchParams();
+  const { t } = useTranslation();
+  const [searchParams] = useSearchParams();
 
   // URL-ից ստանում ենք ընթացիկ էջը (եթե չկա, լռելյայն 1-ին էջն է)
   const currentPage = parseInt(searchParams.get('page') || '1', 10);
@@ -14,301 +15,314 @@ export default function AllNewsPage() {
   const [startDate, setStartDate] = useState('');
   const [endDate, setEndDate] = useState('');
 
-  // Էջերի ցանկը
+  // Նորությունների տվյալները
+  const newsList = [];
 
-  
+  const galleryImages = [
+    {
+      src: 'https://www.evoca.am/images-cache/news/1/17340175946354/428x321.jpg',
+      alt: 'Հանդիպման մասնակիցները',
+    },
+    {
+      src: 'https://www.evoca.am/images-cache/news/1/17340175946214/428x321.jpg',
+      alt: 'Ձեռքսեղմում պայմանագրի ստորագրումից հետո',
+    },
+    {
+      src: 'https://www.evoca.am/images-cache/news/1/1734017594624/428x321.jpg',
+      alt: 'Պայմանագրերի ներկայացում',
+    },
+    {
+      src: 'https://www.evoca.am/images-cache/news/1/17340175946335/428x321.jpg',
+      alt: 'Evocabank և Al Fardan Exchange բրենդինգ',
+    },
+  ];
 
-  // Նկարում պատկերված նորությունների տվյալները
-  const newsList = [
-    
+  const otherNews = [
+    {
+      id: 1,
+      title: 'Evocabank-ը ներգրավել է $10 մլն ստորադաս փոխառություն FIM-ից',
+      date: '05.10.2026',
+      image: 'https://www.evoca.am/images-cache/news/1/17908437653512/428x321.png',
+      alt: 'Evocabank FIM',
+      path: '/banking/usd-10-million-subordinated-deft-financing-from-finance-in-motion-to-evocabank',
+    },
+    {
+      id: 2,
+      title: 'Գործարքների արգելափակում 1 կոճակով',
+      date: '01.06.2026',
+      image: 'https://www.evoca.am/images-cache/news/1/17852444643548/428x321.png',
+      alt: 'Գործարքների արգելափակում',
+      path: '/news/block-transactions',
+    },
+    {
+      id: 3,
+      title: 'Ba3 վարկանիշ Moody’s-ից Evocabank-ին',
+      date: '18.08.2026',
+      image: 'https://www.evoca.am/images-cache/news/1/17870544210976/428x321.png',
+      alt: "Moody's rating",
+      path: '/news/moodys-rating',
+    },
   ];
 
   return (
-    <div className="min-h-screen bg-white flex flex-col justify-between font-sans">
-      
+    <div
+      data-page={currentPage}
+      className="w-full max-w-full overflow-x-clip min-h-screen bg-white flex flex-col justify-between font-sans text-gray-900"
+    >
       {/* Header */}
-      <Header />
+      <div className="w-full max-w-full overflow-x-clip">
+        <Header />
+      </div>
 
       {/* Հիմնական բովանդակություն */}
-      <main className="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 w-full">
-        
+      <main className="flex-grow max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-6 sm:space-y-8 w-full min-w-0">
         {/* 1. Breadcrumbs (Հացի փշրանքներ) */}
-        <nav className="flex items-center space-x-2 text-xs sm:text-sm text-gray-500 font-medium">
-          <Link to="/" className="hover:text-purple-700 transition-colors flex items-center">
+        <nav
+          aria-label="Breadcrumb"
+          className="flex items-center flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm text-gray-500 font-medium min-w-0"
+        >
+          <Link
+            to="/"
+            aria-label={t('Գլխավոր')}
+            className="hover:text-purple-700 transition-colors flex items-center shrink-0"
+          >
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+              />
             </svg>
           </Link>
-          <span className="text-gray-300">›</span>
-          <Link to="/news" className="hover:text-purple-700 transition-colors">
-            Նորություններ
+          <span className="text-gray-300 shrink-0">›</span>
+          <Link to="/news" className="hover:text-purple-700 transition-colors shrink-0">
+            {t('Նորություններ')}
           </Link>
-          <span className="text-gray-300">›</span>
-          <span className="text-gray-900 font-semibold"> 
-Բանկային
-</span>
-                    <span className="text-gray-300">›</span>
-
-         <span className="text-gray-900 font-semibold">Evocabank-ը և Al Fardan Exchange-ը ստորագրել են համագործակցության պայմանագիր
-
-</span>
-
+          <span className="text-gray-300 shrink-0">›</span>
+          <span className="text-gray-900 font-semibold shrink-0">{t('Բանկային')}</span>
+          <span className="text-gray-300 shrink-0">›</span>
+          <span className="text-gray-900 font-semibold break-words min-w-0">
+            {t('Evocabank-ը և Al Fardan Exchange-ը ստորագրել են համագործակցության պայմանագիր')}
+          </span>
         </nav>
 
         {/* 3. Զտման կոճակներ + Ամսաթվերի Ֆիլտր */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pt-2">
-          
-          
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-6 pt-1 sm:pt-2 min-w-0">
           {/* Ամսաթվերի ֆիլտրի բլոկ */}
-          <div className="flex items-center gap-2 bg-gray-50 p-2 rounded-2xl border border-gray-200/80 self-start lg:self-center">
-            <div className="p-1.5 text-gray-400">
+          <div className="flex flex-wrap items-center gap-2 bg-gray-50 p-2 rounded-2xl border border-gray-200/80 w-full sm:w-fit max-w-full min-w-0">
+            <div className="p-1.5 text-gray-400 shrink-0">
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 002-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="1.8"
+                  d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                />
               </svg>
             </div>
 
             <input
               type="text"
-              placeholder="Սկսած"
+              placeholder={t('Սկսած')}
               onFocus={(e) => (e.target.type = 'date')}
               onBlur={(e) => !e.target.value && (e.target.type = 'text')}
               value={startDate}
               onChange={(e) => setStartDate(e.target.value)}
-              className="w-24 sm:w-28 bg-white border border-gray-200 rounded-xl px-2.5 py-1.5 text-xs text-gray-700 outline-none focus:border-purple-500 text-center"
+              className="flex-1 sm:flex-none w-28 sm:w-32 bg-white border border-gray-200 rounded-xl px-2.5 py-1.5 text-xs text-gray-700 outline-none focus:border-purple-500 text-center min-w-0"
             />
 
-            <span className="text-gray-400 font-medium text-xs">-</span>
+            <span className="text-gray-400 font-medium text-xs shrink-0">-</span>
 
             <input
               type="text"
-              placeholder="Մինչև"
+              placeholder={t('Մինչև')}
               onFocus={(e) => (e.target.type = 'date')}
               onBlur={(e) => !e.target.value && (e.target.type = 'text')}
               value={endDate}
               onChange={(e) => setEndDate(e.target.value)}
-              className="w-24 sm:w-28 bg-white border border-gray-200 rounded-xl px-2.5 py-1.5 text-xs text-gray-700 outline-none focus:border-purple-500 text-center"
+              className="flex-1 sm:flex-none w-28 sm:w-32 bg-white border border-gray-200 rounded-xl px-2.5 py-1.5 text-xs text-gray-700 outline-none focus:border-purple-500 text-center min-w-0"
+            />
+          </div>
+        </div>
+
+        {/* ՆՈՐՈՒԹՅԱՆ ԲԼՈԿ */}
+        <div className="bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-8 lg:p-10 shadow-sm border border-gray-100 flex flex-col lg:flex-row items-center gap-6 sm:gap-10 max-w-7xl mx-auto my-4 sm:my-6 font-sans min-w-0">
+          {/* Ձախ կողմ՝ Տեքստային հատված */}
+          <div className="flex-1 space-y-3 sm:space-y-4 w-full min-w-0">
+            <Link
+              to="/news/banking"
+              className="inline-flex items-center space-x-2 group w-fit no-underline"
+            >
+              <span className="w-3 h-3 bg-purple-700 rounded-sm inline-block shrink-0"></span>
+              <span className="text-purple-700 font-bold text-xs sm:text-base group-hover:underline break-words">
+                {t('Բանկային')}
+              </span>
+            </Link>
+
+            <h2 className="text-2xl sm:text-4xl font-extrabold text-purple-900 leading-tight break-words">
+              {t('Evocabank-ը և Al Fardan Exchange-ը ստորագրել են համագործակցության պայմանագիր')}
+            </h2>
+
+            <p className="text-gray-600 text-sm sm:text-base lg:text-lg leading-relaxed break-words">
+              {t(
+                'Նոր համագործակցության շրջանակում Evoca-ն և Al Fardan Exchange-ը կներդնեն փոխանցումների համակարգ, որի միջոցով ավելի կամրապնդվեն ՀՀ-ի և ԱՄԷ-ի ֆինանսական կապերը։'
+              )}
+            </p>
+
+            <div className="text-gray-500 text-xs sm:text-sm font-medium pt-1 sm:pt-2">
+              12.12.2024
+            </div>
+          </div>
+
+          {/* Աջ կողմ՝ Նկար */}
+          <div className="w-full lg:w-[520px] aspect-[4/3] rounded-2xl overflow-hidden shrink-0 shadow-md bg-gray-100 min-w-0">
+            <img
+              src="https://www.evoca.am/images-cache/news/1/17340172368299/780x585.png"
+              alt={t('Evocabank-ը և Al Fardan Exchange-ը ստորագրել են համագործակցության պայմանագիր')}
+              className="w-full h-full object-cover block"
+            />
+          </div>
+        </div>
+
+        {/* 4. Նորությունների Grid */}
+        {newsList.length > 0 && (
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6 pt-4 sm:pt-6 min-w-0">
+            {newsList.map((item) => (
+              <Link
+                key={item.id}
+                to={item.path}
+                className="flex flex-col bg-white rounded-2xl overflow-hidden group cursor-pointer border border-transparent hover:border-purple-100 hover:shadow-lg transition-all duration-300 min-w-0"
+              >
+                <div className="w-full aspect-[4/3] bg-gray-100 overflow-hidden rounded-2xl">
+                  <img
+                    src={item.image}
+                    alt={t(item.title)}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 block"
+                  />
+                </div>
+
+                <div className="py-3 sm:py-4 flex flex-col flex-grow justify-between space-y-2 sm:space-y-3 min-w-0">
+                  <h3 className="font-bold text-gray-950 text-sm sm:text-base leading-snug group-hover:text-purple-700 transition-colors line-clamp-3 break-words">
+                    {t(item.title)}
+                  </h3>
+                  <div className="text-xs text-gray-400 font-medium">{item.date}</div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        )}
+
+        {/* Հիմնական հոդված */}
+        <article className="bg-white p-4 sm:p-8 lg:p-12 rounded-2xl sm:rounded-3xl shadow-sm border border-purple-100 space-y-4 sm:space-y-6 text-gray-700 text-sm sm:text-base lg:text-lg leading-relaxed min-w-0 break-words">
+          <p>
+            <strong className="text-purple-700 font-bold">Evocabank</strong>
+            {t('-ն ուրախ է հայտարարել')}{' '}
+            <strong className="font-bold text-gray-900">Al Fardan Exchange Company</strong>
+            {t('-ի հետ համագործակցության մասին: Այսօր երկու ընկերությունները ստորագրել են նորարարական փոխանցումների համակարգի ներդրման մասին պայմանագիր, որն ուղղված է ՀՀ-ի և ԱՄԷ-ի միջև ֆինանսական կապերի ամրապնդմանը:')}
+          </p>
+
+          <p>
+            {t(
+              'Այս համագործակցությունը խոստանում է ավելի արագ, անվտանգ և արդյունավետ միջազգային ֆինանսական լուծումներ երկու երկրների միջև: Փոխանցումների նոր համակարգն ուղղված է նպաստելու ՀՀ-ի և ԱՄԷ-ի միջև առևտրային և ֆինանսական գործառնությունների ծավալների աճին՝ հաճախորդներին առաջարկելով հուսալի, թափանցիկ և արդյունավետ վճարային տարբերակներ:'
+            )}
+          </p>
+
+          {/* Առաջին մեծ նկարը */}
+          <div className="my-4 sm:my-6 max-w-xl w-full mx-auto rounded-2xl overflow-hidden shadow-sm border border-gray-100 bg-gray-100">
+            <img
+              src="https://www.evoca.am/file_manager/AF/IMG_2646.JPEG"
+              alt={t('Evocabank և Al Fardan Exchange պայմանագրի ստորագրում')}
+              className="w-full h-auto object-cover block"
             />
           </div>
 
-        </div>
-{/* ՆՈՐՈՒԹՅԱՆ ԲԼՈԿ */}
-<div className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-gray-100 flex flex-col lg:flex-row items-center gap-10 max-w-7xl mx-auto my-6 font-sans">
-  
-  {/* Ձախ կողմ՝ Տեքստային հատված */}
-  <div className="flex-1 space-y-4">
-    <Link to="/news/banking" className="flex items-center space-x-2 group w-fit no-underline">
-      <span className="w-3 h-3 bg-purple-700 rounded-sm inline-block"></span>
-      <span className="text-purple-700 font-bold text-sm sm:text-base group-hover:underline">Բանկային</span>
-    </Link>
-    
-    <h2 className="text-3xl sm:text-4xl font-extrabold text-purple-900 leading-tight">
-      Evocabank-ը և Al Fardan Exchange-ը ստորագրել են համագործակցության պայմանագիր
+          <p className="italic">
+            <strong className="font-bold text-gray-900 not-italic">
+              {t('Evocabank-ի Վարչության նախագահ Կարեն Եղիազարյանը նշեց.')}
+            </strong>{' '}
+            {t(
+              '«Evocabank-ում մեր նպատակն է հաճախորդներին առաջարկել նորարարական ֆինանսական լուծումներ: Al Fardan Exchange-ի հետ այս համագործակցությունը մեզ հնարավորություն է տալիս ընդլայնելու բանկային ծառայությունները և ներդնելու այնպիսի փոխանցման համակարգեր, որոնց միջոցով մեր հաճախորդները կկարողանան արագ և անվտանգ ուղարկել և ստանալ դրամական միջոցներ ՀՀ-ի և ԱՄԷ-ի միջև: Այս համագործակցությունը առանցքային քայլ է, որն ավելի կամրապնդի երկու երկրների միջև ֆինանսական և տնտեսական կապը»:'
+            )}
+          </p>
 
-    </h2>
+          {/* Երկրորդ մեծ նկարը */}
+          <div className="my-4 sm:my-6 max-w-xl w-full mx-auto rounded-2xl overflow-hidden shadow-sm border border-gray-100 bg-gray-100">
+            <img
+              src="https://www.evoca.am/file_manager/AF/IMG_2641.JPG"
+              alt={t('Evocabank-ի և Al Fardan Exchange-ի ղեկավարները')}
+              className="w-full h-auto object-cover block"
+            />
+          </div>
 
-    <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
-            Նոր համագործակցության շրջանակում Evoca-ն և Al Fardan Exchange-ը կներդնեն փոխանցումների համակարգ, որի միջոցով ավելի կամրապնդվեն ՀՀ-ի և ԱՄԷ-ի ֆինանսական կապերը։
+          <p className="italic">
+            <strong className="font-bold text-gray-900 not-italic">
+              {t(
+                'Համագործակցության մասին իր մեկնաբանությունում Al Fardan Exchange ընկերության Գործադիր տնօրեն Հասան Ֆարդան Ալ Ֆարդանը նշեց.'
+              )}
+            </strong>{' '}
+            {t(
+              '«Evocabank-ի հետ մեր համագործակցությունն արտացոլում է անվտանգ և սահուն ֆինանսական լուծումներ առաջարկելու մեր հանձնառությունը՝ ամրապնդելով երկրների միջև կապերը: ԱՄԷ-ի և ՀՀ-ի միջև ավելի արագ, մատչելի և թափանցիկ ծառայությունների զարգացման միջոցով մենք նպաստում ենք ֆինանսների հասանելիությանը և երկու երկրների միջև առավել սերտ կապերի ամրապնդմանը: Արդյունավետորեն օգտագործելով ՀՀ-ում Evocabank-ի հաստատուն ներկայությունը և միջազգային գործառնություններում մեր փորձառությունը՝ այս նոր համագործակցությունը անհատներին և բիզնեսներին առաջարկում է փոխանցումների հուսալի, նորարարական և արդյունավետ լուծումներ: Միասին մենք ձգտում ենք պարզեցնելու և բարելավելու մեր հաճախորդների ֆինանսական գործարքները»:'
+            )}
+          </p>
 
-
-    </p>
-
-    <div className="text-gray-500 text-sm font-medium pt-2">
-     12.12.2024
-    </div>
-  </div>
-
-  {/* Աջ կողմ՝ Նկար */}
-  <div className="w-full lg:w-[520px] h-72 sm:h-96 rounded-2xl overflow-hidden shrink-0 shadow-md bg-gray-100">
-    <img 
-      src="https://www.evoca.am/images-cache/news/1/17340172368299/780x585.png" 
-      alt="Evocabank և Norakaruyc.am համագործակցություն" 
-      className="w-full h-full object-cover"
-    />
-  </div>
-
-</div>
-        {/* 4. Նորությունների Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 pt-6">
-          {newsList.map((item) => (
-            <Link
-              key={item.id}
-              to={item.path}
-              className="flex flex-col bg-white rounded-2xl overflow-hidden group cursor-pointer border border-transparent hover:border-purple-100 hover:shadow-lg transition-all duration-300"
-            >
-              <div className="w-full aspect-[4/3] bg-gray-100 overflow-hidden rounded-2xl">
+          {/* Փոքր նկարների պատկերասրահ (Grid) */}
+          <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 pt-4 sm:pt-6 min-w-0">
+            {galleryImages.map((img) => (
+              <div
+                key={img.src}
+                className="rounded-xl overflow-hidden shadow-sm border border-gray-100 aspect-[4/3] bg-gray-100 min-w-0"
+              >
                 <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  src={img.src}
+                  alt={t(img.alt)}
+                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-300 block"
                 />
               </div>
+            ))}
+          </div>
+        </article>
 
-              <div className="py-4 flex flex-col flex-grow justify-between space-y-3">
-                <h3 className="font-bold text-gray-950 text-sm sm:text-base leading-snug group-hover:text-purple-700 transition-colors line-clamp-3">
-                  {item.title}
-                </h3>
-                <div className="text-xs text-gray-400 font-medium">
+        {/* Այլ նորություններ բաժին */}
+        <div className="mt-10 sm:mt-16 pt-8 sm:pt-10 border-t border-gray-200 min-w-0">
+          <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-4 sm:mb-6 break-words">
+            {t('Այլ նորություններ')}
+          </h3>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 min-w-0">
+            {otherNews.map((item) => (
+              <Link
+                key={item.id}
+                to={item.path}
+                className="bg-white rounded-2xl overflow-hidden shadow-sm border border-purple-100 flex flex-col justify-between group cursor-pointer hover:shadow-md transition-shadow no-underline min-w-0"
+              >
+                <div>
+                  <div className="aspect-[4/3] w-full bg-gray-100 overflow-hidden">
+                    <img
+                      src={item.image}
+                      alt={t(item.alt)}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 block"
+                    />
+                  </div>
+                  <div className="p-4 sm:p-5 min-w-0">
+                    <h4 className="font-bold text-gray-900 text-sm sm:text-base mb-2 group-hover:text-purple-700 transition-colors line-clamp-2 break-words">
+                      {t(item.title)}
+                    </h4>
+                  </div>
+                </div>
+                <div className="px-4 sm:px-5 pb-4 sm:pb-5 text-xs sm:text-sm text-gray-400 font-medium">
                   {item.date}
                 </div>
-              </div>
-            </Link>
-          ))}
+              </Link>
+            ))}
+          </div>
         </div>
-
-
-              <article className="bg-white p-6 sm:p-12 rounded-3xl shadow-sm border border-purple-100 space-y-6 text-gray-700 text-base sm:text-lg leading-relaxed">
-  <p>
-    <strong className="text-purple-700 font-bold">Evocabank</strong>-ն ուրախ է հայտարարել <strong className="font-bold text-gray-900">Al Fardan Exchange Company</strong>-ի հետ համագործակցության մասին: Այսօր երկու ընկերությունները ստորագրել են նորարարական փոխանցումների համակարգի ներդրման մասին պայմանագիր, որն ուղղված է ՀՀ-ի և ԱՄԷ-ի միջև ֆինանսական կապերի ամրապնդմանը:
-  </p>
-
-  <p>
-    Այս համագործակցությունը խոստանում է ավելի արագ, անվտանգ և արդյունավետ միջազգային ֆինանսական լուծումներ երկու երկրների միջև: Փոխանցումների նոր համակարգն ուղղված է նպաստելու ՀՀ-ի և ԱՄԷ-ի միջև առևտրային և ֆինանսական գործառնությունների ծավալների աճին՝ հաճախորդներին առաջարկելով հուսալի, թափանցիկ և արդյունավետ վճարային տարբերակներ:
-  </p>
-
-  {/* Առաջին մեծ նկարը՝ փոքրացված max-w-xl mx-auto չափսով */}
-  <div className="my-6 max-w-xl mx-auto rounded-2xl overflow-hidden shadow-sm border border-gray-100">
-    <img 
-      src="https://www.evoca.am/file_manager/AF/IMG_2646.JPEG" 
-      alt="Evocabank և Al Fardan Exchange պայմանագրի ստորագրում" 
-      className="w-full h-auto object-cover"
-    />
-  </div>
-
-  <p className="italic">
-    <strong className="font-bold text-gray-900 not-italic">Evocabank-ի Վարչության նախագահ Կարեն Եղիազարյանը նշեց.</strong> «Evocabank-ում մեր նպատակն է հաճախորդներին առաջարկել նորարարական ֆինանսական լուծումներ: Al Fardan Exchange-ի հետ այս համագործակցությունը մեզ հնարավորություն է տալիս ընդլայնելու բանկային ծառայությունները և ներդնելու այնպիսի փոխանցման համակարգեր, որոնց միջոցով մեր հաճախորդները կկարողանան արագ և անվտանգ ուղարկել և ստանալ դրամական միջոցներ ՀՀ-ի և ԱՄԷ-ի միջև: Այս համագործակցությունը առանցքային քայլ է, որն ավելի կամրապնդի երկու երկրների միջև ֆինանսական և տնտեսական կապը»:
-  </p>
-
-  {/* Երկրորդ մեծ նկարը՝ փոքրացված max-w-xl mx-auto չափսով */}
-  <div className="my-6 max-w-xl mx-auto rounded-2xl overflow-hidden shadow-sm border border-gray-100">
-    <img 
-      src="https://www.evoca.am/file_manager/AF/IMG_2641.JPG" 
-      alt="Evocabank-ի և Al Fardan Exchange-ի ղեկավարները" 
-      className="w-full h-auto object-cover"
-    />
-  </div>
-
-  <p className="italic">
-    <strong className="font-bold text-gray-900 not-italic">Համագործակցության մասին իր մեկնաբանությունում Al Fardan Exchange ընկերության Գործադիր տնօրեն Հասան Ֆարդան Ալ Ֆարդանը նշեց.</strong> «Evocabank-ի հետ մեր համագործակցությունն արտացոլում է անվտանգ և սահուն ֆինանսական լուծումներ առաջարկելու մեր հանձնառությունը՝ ամրապնդելով երկրների միջև կապերը: ԱՄԷ-ի և ՀՀ-ի միջև ավելի արագ, մատչելի և թափանցիկ ծառայությունների զարգացման միջոցով մենք նպաստում ենք ֆինանսների հասանելիությանը և երկու երկրների միջև առավել սերտ կապերի ամրապնդմանը: Արդյունավետորեն օգտագործելով ՀՀ-ում Evocabank-ի հաստատուն ներկայությունը և միջազգային գործառնություններում մեր փորձառությունը՝ այս նոր համագործակցությունը անհատներին և բիզնեսներին առաջարկում է փոխանցումների հուսալի, նորարարական և արդյունավետ լուծումներ: Միասին մենք ձգտում ենք պարզեցնելու և բարելավելու մեր հաճախորդների ֆինանսական գործարքները»:
-  </p>
-
-  {/* Փոքր նկարների պատկերասրահ (Grid) */}
-  <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 pt-6">
-    <div className="rounded-xl overflow-hidden shadow-sm border border-gray-100 aspect-4/3">
-      <img 
-        src="https://www.evoca.am/images-cache/news/1/17340175946354/428x321.jpg" 
-        alt="Հանդիպման մասնակիցները" 
-        className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-      />
-    </div>
-    <div className="rounded-xl overflow-hidden shadow-sm border border-gray-100 aspect-4/3">
-      <img 
-        src="https://www.evoca.am/images-cache/news/1/17340175946214/428x321.jpg" 
-        alt="Ձեռքսեղմում պայմանագրի ստորագրումից հետո" 
-        className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-      />
-    </div>
-    <div className="rounded-xl overflow-hidden shadow-sm border border-gray-100 aspect-4/3">
-      <img 
-        src="https://www.evoca.am/images-cache/news/1/1734017594624/428x321.jpg" 
-        alt="Պայմանագրերի ներկայացում" 
-        className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-      />
-    </div>
-    <div className="rounded-xl overflow-hidden shadow-sm border border-gray-100 aspect-4/3">
-      <img 
-        src="https://www.evoca.am/images-cache/news/1/17340175946335/428x321.jpg" 
-        alt="Evocabank և Al Fardan Exchange բրենդինգ" 
-        className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-      />
-    </div>
-  </div>
-</article>
-
-               
-
-{/* Այլ նորություններ բաժին */}
-<div className="mt-16 pt-10 border-t border-gray-200">
-  <h3 className="text-xl font-bold text-gray-900 mb-6">Այլ նորություններ</h3>
-  
-  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-    {/* Նորություն 1 */}
-    <Link 
-      to="/banking/usd-10-million-subordinated-deft-financing-from-finance-in-motion-to-evocabank" 
-      className="bg-white rounded-2xl overflow-hidden shadow-sm border border-purple-100 flex flex-col justify-between group cursor-pointer hover:shadow-md transition-shadow no-underline"
-    >
-      <div>
-        <div className="h-48 overflow-hidden">
-          <img 
-            src="	https://www.evoca.am/images-cache/news/1/17908437653512/428x321.png" 
-            alt="Evocabank FIM" 
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" 
-          />
-        </div>
-        <div className="p-5">
-          <h4 className="font-bold text-gray-900 text-base mb-2 group-hover:text-purple-700 transition-colors line-clamp-2">
-            Evocabank-ը ներգրավել է $10 մլն ստորադաս փոխառություն FIM-ից
-          </h4>
-        </div>
-      </div>
-      <div className="px-5 pb-5 text-sm text-gray-400 font-medium">
-        05.10.2026
-      </div>
-    </Link>
-
-    {/* Նորություն 2 */}
-    <Link 
-      to="/news/block-transactions" 
-      className="bg-white rounded-2xl overflow-hidden shadow-sm border border-purple-100 flex flex-col justify-between group cursor-pointer hover:shadow-md transition-shadow no-underline"
-    >
-      <div>
-        <div className="h-48 overflow-hidden bg-purple-900 flex items-center justify-center">
-          <img 
-            src="https://www.evoca.am/images-cache/news/1/17852444643548/428x321.png" 
-            alt="Գործարքների արգելափակում" 
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-          />
-        </div>
-        <div className="p-5">
-          <h4 className="font-bold text-gray-900 text-base mb-2 group-hover:text-purple-700 transition-colors line-clamp-2">
-            Գործարքների արգելափակում 1 կոճակով
-          </h4>
-        </div>
-      </div>
-      <div className="px-5 pb-5 text-sm text-gray-400 font-medium">
-        01.06.2026
-      </div>
-    </Link>
-
-    {/* Նորություն 3 */}
-    <Link 
-      to="/news/moodys-rating" 
-      className="bg-white rounded-2xl overflow-hidden shadow-sm border border-purple-100 flex flex-col justify-between group cursor-pointer hover:shadow-md transition-shadow no-underline"
-    >
-      <div>
-        <div className="h-48 overflow-hidden">
-          <img 
-            src="	https://www.evoca.am/images-cache/news/1/17870544210976/428x321.png" 
-            alt="Moody's rating" 
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-          />
-        </div>
-        <div className="p-5">
-          <h4 className="font-bold text-gray-900 text-base mb-2 group-hover:text-purple-700 transition-colors line-clamp-2">
-            Ba3 վարկանիշ Moody’s-ից Evocabank-ին
-          </h4>
-        </div>
-      </div>
-      <div className="px-5 pb-5 text-sm text-gray-400 font-medium">
-        18.08.2026
-      </div>
-    </Link>
-  </div>
-</div>
       </main>
 
       {/* Footer */}
-      <Footer />
-
+      <div className="w-full max-w-full overflow-x-clip">
+        <Footer />
+      </div>
     </div>
   );
 }
