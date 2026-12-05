@@ -81,7 +81,9 @@ export default function AllNewsPage() {
             {t('Նորություններ')}
           </Link>
           <span className="text-gray-300 shrink-0">›</span>
-          <span className="text-gray-900 font-semibold shrink-0">{t('Բանկային')}</span>
+          <Link to="/news/banking" className="hover:text-purple-700 transition-colors shrink-0">
+            {t('Բանկային')}
+          </Link>
           <span className="text-gray-300 shrink-0">›</span>
           <span className="text-gray-900 font-semibold break-words min-w-0">
             {t('Evoca-ն ավարտել է պարտատոմսերի տեղաբաշխումը')}
@@ -146,7 +148,9 @@ export default function AllNewsPage() {
             </h2>
 
             <p className="text-gray-600 text-sm sm:text-base lg:text-lg leading-relaxed break-words">
-              {t('Պարտատոմսերի թողարկման ընդհանուր ծավալը կազմել է 3 մլրդ ՀՀ դրամ և 15 մլն ԱՄՆ դոլար:')}
+              {t(
+                'Պարտատոմսերի թողարկման ընդհանուր ծավալը կազմել է 3 մլրդ ՀՀ դրամ և 15 մլն ԱՄՆ դոլար:'
+              )}
             </p>
 
             <div className="text-gray-500 text-xs sm:text-sm font-medium pt-1 sm:pt-2">
@@ -198,11 +202,14 @@ export default function AllNewsPage() {
             {t('Բանկը տեղաբաշխել է')}{' '}
             <strong className="font-bold text-gray-900">{t('300,000 հատ դրամային')}</strong>{' '}
             {t('և')}{' '}
-            <strong className="font-bold text-gray-900">{t('150,000 հատ դոլարային պարտատոմս')}</strong>
+            <strong className="font-bold text-gray-900">
+              {t('150,000 հատ դոլարային պարտատոմս')}
+            </strong>
             {t(': Արժեկտրոնները վճարվելու են եռամսյա պարբերականությամբ՝')}{' '}
             <strong className="font-bold text-gray-900">{t('10% և 5%')}</strong>{' '}
             {t('եկամտաբերությամբ, շրջանառության ժամկետը՝')}{' '}
-            <strong className="font-bold text-gray-900">{t('36 ամիս')}</strong>.
+            <strong className="font-bold text-gray-900">{t('36 ամիս')}</strong>
+            {t('.')}
           </p>
 
           <p>
@@ -225,7 +232,7 @@ export default function AllNewsPage() {
             >
               {t('այստեղ')}
             </a>
-            .
+            {t('.')}
           </p>
         </article>
 
