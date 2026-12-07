@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Header from './header';
@@ -10,11 +10,17 @@ export default function AllNewsPage() {
   const [searchParams] = useSearchParams();
 
   // Ստուգում ենք URL-ը (ej-3, page-3, allpage3 կամ ?page=3), իսկ եթե չկա՝ լռելյայն 3-րդ էջն է
-  const pathMatch = location.pathname.match(/(?:ej-|page-|allpage)(\d+)/i);
-  const queryPage = parseInt(searchParams.get('page') || '', 10);
-  const [currentPage, setCurrentPage] = useState(
-    pathMatch ? parseInt(pathMatch[1], 10) : queryPage || 3
-  );
+  const getPageFromUrl = () => {
+    const pathMatch = location.pathname.match(/(?:ej-|page-|allpage)(\d+)/i);
+    const queryPage = parseInt(searchParams.get('page') || '', 10);
+    return pathMatch ? parseInt(pathMatch[1], 10) : queryPage || 3;
+  };
+
+  const [currentPage, setCurrentPage] = useState(getPageFromUrl);
+
+  useEffect(() => {
+    setCurrentPage(getPageFromUrl());
+  }, [location.pathname, searchParams]);
 
   // Ամսաթվերի state-եր զտման համար
   const [startDate, setStartDate] = useState('');
@@ -37,7 +43,7 @@ export default function AllNewsPage() {
     { name: 'Այլ', path: '/news/other' },
   ];
 
-  // Նորությունների տվյալները
+  // Նկարում պատկերված նորությունների տվյալները
   const newsList = [
     {
       id: 1,
@@ -180,6 +186,9 @@ export default function AllNewsPage() {
       path: '/news/allpage5/product-evocahome',
     },
   ];
+
+  const prevPage = Math.max(currentPage - 1, 1);
+  const nextPage = Math.min(currentPage + 1, pages.length);
 
   return (
     <div className="w-full max-w-full overflow-x-clip min-h-screen bg-white flex flex-col justify-between font-sans text-gray-900">
@@ -352,13 +361,13 @@ export default function AllNewsPage() {
           ))}
         </div>
 
-        {/* 5. Էջադրում (Pagination)՝ 3-րդ էջը ակտիվ */}
+        {/* 5. Էջադրում (Pagination)՝ իրական Link հղումներով և կենտրոնացված */}
         <div className="w-full pt-8 sm:pt-10 pb-4 border-t border-gray-100 mt-8 sm:mt-12 mx-auto min-w-0">
           <div className="flex items-center justify-center flex-wrap gap-1.5 sm:gap-3 text-sm font-semibold max-w-4xl mx-auto">
             {/* Նախորդ էջի սլաք */}
             <Link
-              to={`/hy/press/ej-${Math.max(currentPage - 1, 1)}`}
-              onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
+              to={`/hy/press/ej-${prevPage}`}
+              onClick={() => setCurrentPage(prevPage)}
               aria-label={t('Նախորդ էջ')}
               className={`p-2 rounded-full transition-colors flex items-center justify-center shrink-0 ${
                 currentPage === 1
@@ -395,10 +404,10 @@ export default function AllNewsPage() {
               );
             })}
 
-            {/* Հաջորդ էջի սլաք */}
+            {/* Հաջորդ էջի սլաք (գնում է 4-րդ էջ) */}
             <Link
-              to={`/hy/press/ej-${Math.min(currentPage + 3, pages.length)}`}
-              onClick={() => setCurrentPage((prev) => Math.min(prev + 1, pages.length))}
+              to={`/hy/press/ej-${nextPage}`}
+              onClick={() => setCurrentPage(nextPage)}
               aria-label={t('Հաջորդ էջ')}
               className="p-2 rounded-full text-purple-700 hover:text-purple-900 hover:bg-purple-50/50 transition-colors cursor-pointer flex items-center justify-center shrink-0"
             >
