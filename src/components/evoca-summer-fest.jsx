@@ -95,7 +95,7 @@ export default function EvocaDigitalCardsPage() {
               </div>
             </div>
 
-            <div className="w-full aspect-[4/3] sm:h-96 rounded-2xl overflow-hidden shadow-md bg-neutral-900 min-w-0">
+            <div className="w-full h-56 sm:h-96 rounded-2xl overflow-hidden shadow-md bg-neutral-900 min-w-0">
               <img
                 src="https://www.evoca.am/images-cache/news/1/16863190525975/780x585.png"
                 alt={t('Evoca Digital քարտեր')}
@@ -111,11 +111,11 @@ export default function EvocaDigitalCardsPage() {
               )}
             </p>
 
-            <div className="w-full rounded-2xl overflow-hidden shadow-sm border border-gray-100 bg-gray-100 my-4 sm:my-6 min-w-0">
+            <div className="flex justify-center my-4 sm:my-6">
               <img
                 src="https://www.evoca.am/file_manager/newmag-qarakusi.png"
                 alt={t('Newmag Summer Fest - Evocabank')}
-                className="w-full h-auto max-h-[280px] sm:max-h-[380px] object-cover block"
+                className="rounded-2xl shadow-sm border border-gray-100 max-h-56 sm:max-h-[380px] w-auto max-w-full object-contain"
               />
             </div>
 
