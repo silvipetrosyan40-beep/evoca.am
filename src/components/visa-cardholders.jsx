@@ -95,7 +95,7 @@ export default function AdidasNews() {
 
         <article className="bg-white p-4 sm:p-8 lg:p-12 rounded-2xl sm:rounded-3xl shadow-sm border border-purple-100 space-y-4 sm:space-y-6 text-gray-700 text-sm sm:text-lg leading-relaxed min-w-0">
           <p className="break-words">
-            {t('JLo-ն Հայաստանում․ մնացին հաշված օրեր, բայց մեր բենեֆիթները շարունակվում են։ Եթե ունես ')}
+            {t('JLo-ն Հայաստանում․ մնացին հաշված օրեր, բայց մեր բենեֆիթները շարունակվում են։ Եթե ունես ')}{' '}
             <strong className="text-purple-700 font-bold">{t('Evoca Visa քարտ')}</strong>
             {t('՝ կարող ես օգտվել մեր հատուկ առաջարկներից՝')}
           </p>
@@ -115,7 +115,7 @@ export default function AdidasNews() {
 
           <p className="pt-2 break-words">
             <strong className="font-bold text-gray-900">{t('10% cashback')}</strong>
-            {t('՝ բարից ըմպելիք գնելու համար. ընդամենը պետք է վճարել ')}
+            {t('՝ բարից ըմպելիք գնելու համար. ընդամենը պետք է վճարել ')}{' '}
             <a href="#" className="text-purple-700 font-bold underline hover:text-purple-900 transition-colors">
               {t('Evoca Visa քարտով')}
             </a>
@@ -124,7 +124,7 @@ export default function AdidasNews() {
 
           <p className="break-words">
             <strong className="font-bold text-gray-900">{t('Skip The Line')}</strong>
-            {t('՝ մուտքի հերթերը շրջանցելու համար. ընդամենը պետք է ցույց տալ ')}
+            {t('՝ մուտքի հերթերը շրջանցելու համար. ընդամենը պետք է ցույց տալ ')}{' '}
             <a href="#" className="text-purple-700 font-bold underline hover:text-purple-900 transition-colors">
               {t('Evoca Visa քարտը')}
             </a>
@@ -132,9 +132,9 @@ export default function AdidasNews() {
           </p>
 
           <p className="pt-2 break-words">
-            {t('Այնպես որ, եթե դեռ չունես ')}
+            {t('Այնպես որ, եթե դեռ չունես ')}{' '}
             <strong className="text-purple-700 font-bold">{t('Evoca Visa քարտ')}</strong>
-            {t('՝ կարող ես ձեռք բերել հենց հիմա՝ ընդամենը մի քանի քայլով։ Քարտերին կարող ես ծանոթանալ ')}
+            {t('՝ կարող ես ձեռք բերել հենց հիմա՝ ընդամենը մի քանի քայլով։ Քարտերին կարող ես ծանոթանալ ')}{' '}
             <a href="#" className="text-purple-700 font-bold underline hover:text-purple-900 transition-colors">
               {t('այստեղ')}
             </a>
