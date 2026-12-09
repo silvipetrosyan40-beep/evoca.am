@@ -15,7 +15,7 @@ export default function AllNewsPage() {
   const [endDate, setEndDate] = useState('');
 
   // Էջերի ցանկը
-  const pages = [1, 2, 3,];
+  const pages = [1, 2,];
 
   // Կատեգորիաների ցանկ
   const categories = [
