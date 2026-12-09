@@ -124,7 +124,11 @@ export default function AdidasNews() {
           </p>
 
           <ul className="list-disc pl-5 sm:pl-6 space-y-2 text-gray-700 break-words">
-            <li>{t('Առաջարկից օգտվելու համար Phubber հավելվածում պետք է մուտքագրել VISAAM պրոմոկոդը և վճարել Evoca Visa քարտով։')}</li>
+            <li>
+              {t(
+                'Առաջարկից օգտվելու համար Phubber հավելվածում պետք է մուտքագրել VISAAM պրոմոկոդը և վճարել Evoca Visa քարտով։'
+              )}
+            </li>
             <li>{t('Զեղչի առավելագույն չափը 35,000 դրամ է։')}</li>
             <li>
               {t('Առաջարկը գործում է մինչև ')}
@@ -136,7 +140,7 @@ export default function AdidasNews() {
           <div className="py-2 sm:py-4 text-center">
             <img
               src="https://www.evoca.am/file_manager/visa/gin.png"
-              alt={t('Ամրագրեք սեղան Visa Concierge-ի միջոցով - Զասաման')}
+              alt={t('Ամրագրեք սեղան Visa Concierge-ի միջոցոցով - Զասաման')}
               className="mx-auto max-w-xs sm:max-w-sm w-full rounded-2xl shadow-sm border border-gray-100 object-cover block"
             />
           </div>
@@ -146,12 +150,14 @@ export default function AdidasNews() {
           </h3>
 
           <p className="break-words">
-            {t('Ամրագրիր սեղան Զասաման ռեստորանում՝ Երևանում, Ծաղկաձորում և Սևանում Visa Concierge չատ-բոտի միջոցով և ստացիր 10% զեղչ:')}
+            {t(
+              'Ամրագրիր սեղան Զասաման ռեստորանում՝ Երևանում, Ծաղկաձորում և Սևանում Visa Concierge չատ-բոտի միջոցով և ստացիր 10% զեղչ:'
+            )}
           </p>
 
           <ul className="list-disc pl-5 sm:pl-6 space-y-2 text-gray-700 break-words">
             <li>
-              {t('Առաջարկից օգտվելու համար անհրաժեշտ է ակտիվացնել չատ-բոտը ')}
+              {t('Առաջարկից օգտվելու համար անհրաժեշտ է ակտիվացնել չատ-բոտը ')}{' '}
               <a href="#" className="text-purple-700 font-bold underline hover:text-purple-950 transition-colors">
                 {t('հետևյալ հղումով')}
               </a>
@@ -182,7 +188,7 @@ export default function AdidasNews() {
 
           <ul className="list-disc pl-5 sm:pl-6 space-y-2 text-gray-700 break-words">
             <li>
-              {t('Առաջարկից օգտվելու համար անհրաժեշտ է ակտիվացնել չատ-բոտը ')}
+              {t('Առաջարկից օգտվելու համար անհրաժեշտ է ակտիվացնել չատ-բոտը ')}{' '}
               <a href="#" className="text-purple-700 font-bold underline hover:text-purple-950 transition-colors">
                 {t('հետևյալ հղումով')}
               </a>
@@ -208,7 +214,9 @@ export default function AdidasNews() {
           </h3>
 
           <p className="break-words">
-            {t('Վճարիր gg հավելվածում Evoca Visa Platinum և Evoca Visa Infinite քարտերով և ստացիր մինչև 300 դրամ զեղչ:')}
+            {t(
+              'Վճարիր gg հավելվածում Evoca Visa Platinum և Evoca Visa Infinite քարտերով և ստացիր մինչև 300 դրամ զեղչ:'
+            )}
           </p>
 
           <p className="break-words">
@@ -291,7 +299,7 @@ export default function AdidasNews() {
           </p>
 
           <p className="pt-2 break-words">
-            {t('Առաջարկների վերաբերյալ բոլոր մանրամասներն ')}
+            {t('Առաջարկների վերաբերյալ բոլոր մանրամասներն ')}{' '}
             <a href="#" className="text-purple-700 font-bold underline hover:text-purple-950 transition-colors">
               {t('այստեղ')}
             </a>
