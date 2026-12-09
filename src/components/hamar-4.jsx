@@ -21,7 +21,7 @@ export default function AllNewsPage() {
   const [endDate, setEndDate] = useState('');
 
   // Էջերի ցանկը (2-րդ սլայդի տիրույթը՝ 2-ից 7)
-  const paginationPages = [2, 3, 4, 5, 6, 7];
+  const paginationPages = [1,2, 3, 4, 5, 6, 7];
 
   // Կատեգորիաների ցանկ
   const categories = [
