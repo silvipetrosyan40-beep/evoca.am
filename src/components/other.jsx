@@ -390,7 +390,7 @@ export default function AllNewsPage() {
 
             {/* Հաջորդ էջի սլաք */}
             <Link
-              to={`/hy/other/tivv${currentPage + 2}`}
+              to={`/hy/other/tivv-${currentPage + 1}`}
               aria-label={t('Հաջորդ էջ')}
               className="p-2 rounded-full text-purple-700 hover:text-purple-900 hover:bg-purple-50/50 transition-colors cursor-pointer flex items-center justify-center shrink-0"
             >
