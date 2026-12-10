@@ -829,11 +829,7 @@ export default function VisaClassic() {
             <span>{t('Վերադառնալ')}</span>
           </button>
 
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-semibold max-w-full">
-            <Compass className="w-3.5 h-3.5 shrink-0" />
-            <span className="truncate">{t('Visa Classic')}</span>
-            <span className="text-purple-600 truncate">{location.pathname}</span>
-          </div>
+         
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-gray-500 break-words min-w-0">
