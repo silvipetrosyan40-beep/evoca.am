@@ -1,448 +1,814 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import Footer from './footer';
 import 'swiper/css';
 import 'swiper/css/navigation';
-import { Home, ChevronDown } from 'lucide-react';
+import {
+  ChevronDown,
+  MapPin,
+  HelpCircle,
+  Globe,
+  Search,
+  Menu,
+  X,
+} from 'lucide-react';
 
 export default function GeneralInformationPage() {
+  const { t, i18n } = useTranslation();
   const navigate = useNavigate();
-  const [activeYear, setActiveYear] = useState(2026);
+  const location = useLocation();
+  const pathname = location.pathname;
+
+  const isIndividualPage = pathname === '/' || pathname.startsWith('/hy/loans');
+  const isNewsPage = pathname.startsWith('/all-news') || pathname.startsWith('/news');
+  const isCareerPage =
+    pathname.startsWith('/hy/career') || pathname.startsWith('/hy/work-at-evoca');
+
   const [isOnlineAppsOpen, setIsOnlineAppsOpen] = useState(false);
   const [isContactOpen, setIsContactOpen] = useState(false);
+  const [isLangOpen, setIsLangOpen] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-  // FAQ բացվող-փակվող վիճակ
-  const [openFaqIndex, setOpenFaqIndex] = useState(null);
+  const currentLang = (i18n.resolvedLanguage || i18n.language || 'hy').toLowerCase();
 
-  const toggleFaq = (index) => {
-    setOpenFaqIndex(openFaqIndex === index ? null : index);
+  const handleLanguageChange = (lng) => {
+    i18n.changeLanguage(lng);
+    setIsLangOpen(false);
   };
-
-  const [captchaCode, setCaptchaCode] = useState('4L2LUD');
-  const [submitted, setSubmitted] = useState(false);
-  const [error, setError] = useState('');
 
   const handleNavigation = (path) => {
     navigate(path);
+    setIsOnlineAppsOpen(false);
+    setIsContactOpen(false);
+    setIsLangOpen(false);
+    setIsMobileMenuOpen(false);
   };
 
-  const handleFormChange = (e) => {
-    const { name, value, files } = e.target;
-    if (files) {
-      setFormData({ ...formData, [name]: files[0] });
-    } else {
-      setFormData({ ...formData, [name]: value });
-    }
-  };
-
-  const refreshCaptcha = () => {
-    const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-    let result = '';
-    for (let i = 0; i < 6; i++) {
-      result += chars.charAt(Math.floor(Math.random() * chars.length));
-    }
-    setCaptchaCode(result);
-  };
+  // Թիմակցի հատկանիշները
+  const teammateTraits = [
+    {
+      img: 'https://www.evoca.am/images-cache/applicant_features/1/16194199747856/120x120.png',
+      label: t('Մոտիվացված'),
+      spanTwoCols: false,
+    },
+    {
+      img: 'https://www.evoca.am/images-cache/applicant_features/1/16194205883017/120x120.png',
+      label: t('Նպատակասլաց'),
+      spanTwoCols: false,
+    },
+    {
+      img: 'https://www.evoca.am/images-cache/applicant_features/1/16194206332591/120x120.png',
+      label: t('Արագ և ճկուն'),
+      spanTwoCols: false,
+    },
+    {
+      img: 'https://www.evoca.am/images-cache/applicant_features/1/16194207496218/120x120.png',
+      label: t('Իր աշխատանքը շա~տ սիրող'),
+      spanTwoCols: false,
+    },
+    {
+      img: 'https://www.evoca.am/images-cache/applicant_features/1/16194208269015/120x120.png',
+      label: t('Նորարարական և կրեատիվ լուծումներ գտնող'),
+      spanTwoCols: true,
+    },
+  ];
 
   // Աշխատատեղերի ցանկը
   const jobs = [
     {
       id: 1,
-      title: "Մանրածախ վարկային պրոդուկտների մշակման մասնագետ",
-      deadline: "20.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Մանրածախ վարկային պրոդուկտների մշակման մասնագետ'),
+      deadline: '20.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 2,
-      title: "ՓՄՁ վարկավորման ավագ վարկային մասնագետ",
-      deadline: "20.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('ՓՄՁ վարկավորման ավագ վարկային մասնագետ'),
+      deadline: '20.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 3,
-      title: "Վարկերի հաստատման մասնագետ (Իրավաբանական անձանց)",
-      deadline: "02.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Վարկերի հաստատման մասնագետ (Իրավաբանական անձանց)'),
+      deadline: '02.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 4,
-      title: "Համապատասխանության ապահովման մասնագետ",
-      deadline: "28.10.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Համապատասխանության ապահովման մասնագետ'),
+      deadline: '28.10.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 5,
-      title: "Ավագ Հաշվապահ",
-      deadline: "02.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Ավագ Հաշվապահ'),
+      deadline: '02.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 6,
-      title: "Կորպորատիվ վարկային պրոդուկտների զարգացման մասնագետ",
-      deadline: "27.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Կորպորատիվ վարկային պրոդուկտների զարգացման մասնագետ'),
+      deadline: '27.11.2026',
+      location: t('Երևան, Գլխամասային գրասենակ'),
     },
     {
       id: 7,
-      title: "Թվային զարգացման մասնագետ (արժեթղթային և ներդրումային պրոդուկտներ)",
-      deadline: "02.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ, Սեբաստիա 108/3"
+      title: t('Թվային զարգացման մասնագետ (արժեթղթային և ներդրումային պրոդուկտներ)'),
+      deadline: '02.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ, Սեբաստիա 108/3'),
     },
     {
       id: 8,
-      title: "Համակարգերի ադմինիստրատոր",
-      deadline: "20.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ, Սեբաստիա 108/3"
+      title: t('Համակարգերի ադմինիստրատոր'),
+      deadline: '20.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ, Սեբաստիա 108/3'),
     },
     {
       id: 9,
-      title: "Պայմանագրային ապահովման ավագ մասնագետ",
-      deadline: "28.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Պայմանագրային ապահովման ավագ մասնագետ'),
+      deadline: '28.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 10,
-      title: "Կառավարչի տեղակալ – ավագ վարկային մասնագետ «Դիլիջան» մասնաճյուղում",
-      deadline: "28.10.2026",
-      location: "ք. Դիլիջան"
+      title: t('Կառավարչի տեղակալ – ավագ վարկային մասնագետ «Դիլիջան» մասնաճյուղում'),
+      deadline: '28.10.2026',
+      location: t('ք. Դիլիջան'),
     },
     {
       id: 11,
-      title: "Բիզնեսի միջազգային ընդլայնման բաժնի պետ",
-      deadline: "10.12.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Բիզնեսի միջազգային ընդլայնման բաժնի պետ'),
+      deadline: '10.12.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 12,
-      title: "Խոշոր կորպորատիվ բիզնեսի զարգացման ավագ մասնագետ",
-      deadline: "23.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Խոշոր կորպորատիվ բիզնեսի զարգացման ավագ մասնագետ'),
+      deadline: '23.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 13,
-      title: "Խոշոր կորպորատիվ բիզնեսի զարգացման գլխավոր մասնագետ",
-      deadline: "23.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Խոշոր կորպորատիվ բիզնեսի զարգացման գլխավոր մասնագետ'),
+      deadline: '23.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 14,
-      title: "Պրոդուկտ մարքեթինգ մենեջեր",
-      deadline: "23.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Պրոդուկտ մարքեթինգ մենեջեր'),
+      deadline: '23.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 15,
-      title: "Ֆինանսական շուկաների կառավարման մասնագետ",
-      deadline: "20.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Ֆինանսական շուկաների կառավարման մասնագետ'),
+      deadline: '20.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 16,
-      title: "Կրտսեր գրաֆիկ դիզայներ",
-      deadline: "23.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Կրտսեր գրաֆիկ դիզայներ'),
+      deadline: '23.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 17,
-      title: "Սոցիալական մեդիայի մասնագետ",
-      deadline: "23.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Սոցիալական մեդիայի մասնագետ'),
+      deadline: '23.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 18,
-      title: "Mulberry մասնագետ",
-      deadline: "02.12.2026",
-      location: "Մալաթիա Սեբաստիա 108/3"
+      title: t('Mulberry մասնագետ'),
+      deadline: '02.12.2026',
+      location: t('Մալաթիա Սեբաստիա 108/3'),
     },
     {
       id: 19,
-      title: "Վարկային փաստաթղթավորման գլխավոր մասնագետ",
-      deadline: "09.12.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Վարկային փաստաթղթավորման գլխավոր մասնագետ'),
+      deadline: '09.12.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 20,
-      title: "Հաճախորդների բողոքների մասնագետ",
-      deadline: "09.12.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Հաճախորդների բողոքների մասնագետ'),
+      deadline: '09.12.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
     {
       id: 21,
-      title: "Գրասենյակի ադմինիստրատոր",
-      deadline: "10.12.2026",
-      location: "Երևան, Արամի 74"
+      title: t('Գրասենյակի ադմինիստրատոր'),
+      deadline: '10.12.2026',
+      location: t('Երևան, Արամի 74'),
     },
     {
       id: 22,
-      title: "Ակտիվների, պարտավորությունների և կապիտալի կառավարման բաժնի ղեկավար",
-      deadline: "27.11.2026",
-      location: "Երևան, Գլխամասային գրասենյակ"
+      title: t('Ակտիվների, պարտավորությունների և կապիտալի կառավարման բաժնի ղեկավար'),
+      deadline: '27.11.2026',
+      location: t('Երևան, Գլխամասային գրասենյակ'),
     },
-    
   ];
-  
+
   return (
-    <div className="w-full bg-gray-50 min-h-screen font-sans flex flex-col justify-between">
-      <div>
-        {/* Ձախ կողմի հղումներ */}
-        <nav className="flex space-x-6 items-center px-4 py-2 bg-white border-b border-gray-200">
-          <button 
-            onClick={() => handleNavigation('/hy/loans')}
-            className="font-semibold text-purple-700 hover:text-purple-900 pb-1 border-b-2 border-purple-700 cursor-pointer bg-transparent border-t-0 border-x-0"
-          >
-            Անհատ
-          </button>
-          <button onClick={() => handleNavigation('/hy/business')} className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer">Բիզնես</button>
-          <button onClick={() => handleNavigation('/hy/akntartayinvcharumner')} className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer">Ակնթարթային վճարումներ</button>
-          <button onClick={() => handleNavigation('/hy/about')} className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer">Մեր մասին</button>
-          <button onClick={() => handleNavigation('/all-news')} className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer">Նորություններ</button>
-          <button onClick={() => handleNavigation('/hy/blog')} className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer">Բլոգ</button>
-          <button onClick={() => handleNavigation('/hy/career')} className="text-gray-600 hover:text-gray-900 transition-colors bg-transparent border-none cursor-pointer">Կարիերա</button>
+    <div className="w-full max-w-full overflow-x-clip bg-gray-50 min-h-screen font-sans flex flex-col justify-between text-gray-900">
+      <div className="w-full max-w-full min-w-0">
+        {/* Վերին բար (Top Bar) */}
+        <div className="w-full bg-white">
+          <div className="hidden lg:block max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex justify-between items-center h-10 text-xs sm:text-sm border-b border-gray-100">
+              {/* Ձախ կողմի հղումներ */}
+              <nav className="flex space-x-5 xl:space-x-6 items-center">
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/loans')}
+                  className={`pb-1 transition-colors cursor-pointer bg-transparent border-t-0 border-x-0 ${
+                    isIndividualPage
+                      ? 'font-semibold text-purple-700 hover:text-purple-900 border-b-2 border-purple-700'
+                      : 'text-gray-600 hover:text-gray-900 border-b-2 border-transparent'
+                  }`}
+                >
+                  {t('header.individual')}
+                </button>
 
-          {/* Առցանց հայտեր Dropdown */}
-          <div className="relative">
-            <button 
-              onClick={() => { setIsOnlineAppsOpen(!isOnlineAppsOpen); setIsContactOpen(false); }}
-              className="flex items-center space-x-1 font-semibold text-purple-700 hover:text-purple-900 transition-colors cursor-pointer bg-transparent border-none"
-            >
-              <span>Առցանց հայտեր</span>
-              <ChevronDown className={`w-4 h-4 transition-transform ${isOnlineAppsOpen ? 'rotate-180' : ''}`} />
-            </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/business')}
+                  className={`pb-1 transition-colors bg-transparent border-t-0 border-x-0 cursor-pointer ${
+                    pathname.startsWith('/hy/business')
+                      ? 'font-semibold text-purple-700 border-b-2 border-purple-700'
+                      : 'text-gray-600 hover:text-gray-900 border-b-2 border-transparent'
+                  }`}
+                >
+                  {t('header.business')}
+                </button>
 
-            {isOnlineAppsOpen && (
-              <div className="absolute left-0 mt-2 w-56 bg-white rounded-2xl shadow-xl border border-gray-100 py-3 z-50">
-                <button onClick={() => { handleNavigation('/online-apps/sme-lending'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
-                  ՓՄՁ վարկավորում
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/akntartayinvcharumner')}
+                  className={`pb-1 transition-colors bg-transparent border-t-0 border-x-0 cursor-pointer ${
+                    pathname.startsWith('/hy/akntartayinvcharumner')
+                      ? 'font-semibold text-purple-700 border-b-2 border-purple-700'
+                      : 'text-gray-600 hover:text-gray-900 border-b-2 border-transparent'
+                  }`}
+                >
+                  {t('header.instantPayments')}
                 </button>
-                <button onClick={() => { handleNavigation('/online-apps/visa-infinite'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
-                  Visa Infinite
+
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/about')}
+                  className={`pb-1 transition-colors bg-transparent border-t-0 border-x-0 cursor-pointer ${
+                    pathname.startsWith('/hy/about')
+                      ? 'font-semibold text-purple-700 border-b-2 border-purple-700'
+                      : 'text-gray-600 hover:text-gray-900 border-b-2 border-transparent'
+                  }`}
+                >
+                  {t('header.about')}
                 </button>
-                <button onClick={() => { handleNavigation('/online-apps/mastercard-gold'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
-                  MasterCard Gold
+
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/all-news')}
+                  className={`pb-1 transition-colors bg-transparent border-t-0 border-x-0 cursor-pointer ${
+                    isNewsPage
+                      ? 'font-semibold text-purple-700 hover:text-purple-900 border-b-2 border-purple-700'
+                      : 'text-gray-600 hover:text-gray-900 border-b-2 border-transparent'
+                  }`}
+                >
+                  {t('header.news')}
                 </button>
-                <button onClick={() => { handleNavigation('/online-apps/visa-gold'); setIsOnlineAppsOpen(false); }} className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer">
-                  Visa Gold
+
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/blog')}
+                  className={`pb-1 transition-colors bg-transparent border-t-0 border-x-0 cursor-pointer ${
+                    pathname.startsWith('/hy/blog')
+                      ? 'font-semibold text-purple-700 border-b-2 border-purple-700'
+                      : 'text-gray-600 hover:text-gray-900 border-b-2 border-transparent'
+                  }`}
+                >
+                  {t('header.blog')}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/career')}
+                  className={`pb-1 transition-colors bg-transparent border-t-0 border-x-0 cursor-pointer ${
+                    isCareerPage
+                      ? 'font-semibold text-purple-700 border-b-2 border-purple-700'
+                      : 'text-gray-600 hover:text-gray-900 border-b-2 border-transparent'
+                  }`}
+                >
+                  {t('header.career')}
+                </button>
+
+                {/* Առցանց հայտեր Dropdown */}
+                <div className="relative">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsOnlineAppsOpen(!isOnlineAppsOpen);
+                      setIsContactOpen(false);
+                      setIsLangOpen(false);
+                    }}
+                    className="flex items-center space-x-1 font-semibold text-purple-700 hover:text-purple-900 transition-colors cursor-pointer bg-transparent border-none"
+                  >
+                    <span>{t('header.onlineApps')}</span>
+                    <ChevronDown
+                      className={`w-4 h-4 transition-transform ${
+                        isOnlineAppsOpen ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+
+                  {isOnlineAppsOpen && (
+                    <div className="absolute left-0 mt-2 w-56 bg-white rounded-2xl shadow-xl border border-gray-100 py-3 z-50">
+                      <button
+                        type="button"
+                        onClick={() => handleNavigation('/online-apps/sme-lending')}
+                        className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('header.smeLending')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleNavigation('/cards/visa-infinite')}
+                        className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('header.visaInfinite')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleNavigation('/cards/mastercard-gold')}
+                        className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('header.mastercardGold')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleNavigation('/cards/visa-gold')}
+                        className="w-full text-left px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-purple-50 hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('header.visaGold')}
+                      </button>
+                    </div>
+                  )}
+                </div>
+
+                {/* Հետադարձ կապ Dropdown */}
+                <div className="relative">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsContactOpen(!isContactOpen);
+                      setIsOnlineAppsOpen(false);
+                      setIsLangOpen(false);
+                    }}
+                    className="flex items-center space-x-1 font-semibold text-purple-700 hover:text-purple-900 transition-colors cursor-pointer bg-transparent border-none"
+                  >
+                    <span>{t('header.contactUs')}</span>
+                    <ChevronDown
+                      className={`w-4 h-4 transition-transform ${
+                        isContactOpen ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+
+                  {isContactOpen && (
+                    <div className="absolute left-0 mt-2 w-64 bg-white rounded-2xl shadow-xl border border-gray-100 py-4 px-2 z-50 space-y-2 text-sm">
+                      <a
+                        href="tel:+37410605555"
+                        className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors"
+                      >
+                        +374 10 605555
+                      </a>
+                      <a
+                        href="tel:+37498205555"
+                        className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors"
+                      >
+                        +374 98 205555
+                      </a>
+                      <a
+                        href="tel:+37499605555"
+                        className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors"
+                      >
+                        +374 99 605555
+                      </a>
+                      <a
+                        href="tel:8444"
+                        className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors"
+                      >
+                        8444
+                      </a>
+                      <button
+                        type="button"
+                        onClick={() => handleNavigation('/callback-order')}
+                        className="w-full text-left px-4 py-2.5 font-bold text-purple-700 hover:bg-purple-50 rounded-xl transition-colors bg-transparent border-none cursor-pointer"
+                      >
+                        {t('header.orderCallback')}
+                      </button>
+                    </div>
+                  )}
+                </div>
+              </nav>
+
+              {/* Աջ կողմի գործիքներ և իկոնկեք */}
+              <div className="flex items-center space-x-5 text-gray-700">
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/branches')}
+                  aria-label={t('header.branches')}
+                  className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                >
+                  <MapPin className="w-4 h-4" />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/help')}
+                  aria-label={t('header.help')}
+                  className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                >
+                  <HelpCircle className="w-4 h-4" />
+                </button>
+
+                {/* Լեզվի բացվող մենյու (Գլոբուս - Desktop) */}
+                <div className="relative flex items-center">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsLangOpen(!isLangOpen);
+                      setIsOnlineAppsOpen(false);
+                      setIsContactOpen(false);
+                    }}
+                    aria-label={t('header.language')}
+                    className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer flex items-center justify-center"
+                  >
+                    <Globe className="w-4 h-4" />
+                  </button>
+
+                  {isLangOpen && (
+                    <div className="absolute right-0 top-full mt-3 w-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] border border-gray-100 py-1.5 z-50 flex flex-col items-center">
+                      {[
+                        { code: 'hy', label: 'ՀԱՅ', border: true },
+                        { code: 'en', label: 'ENG', border: true },
+                        { code: 'ru', label: 'РУС', border: false },
+                      ].map((lang) => (
+                        <button
+                          key={lang.code}
+                          type="button"
+                          onClick={() => handleLanguageChange(lang.code)}
+                          className={`w-12 py-2.5 text-center text-xs tracking-wide transition-colors cursor-pointer bg-transparent border-t-0 border-x-0 ${
+                            lang.border ? 'border-b border-[#6400DC]' : 'border-b-0'
+                          } ${
+                            currentLang.startsWith(lang.code)
+                              ? 'font-extrabold text-gray-950'
+                              : 'font-medium text-gray-700 hover:text-[#6400DC]'
+                          }`}
+                        >
+                          {lang.label}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/search')}
+                  aria-label={t('header.search')}
+                  className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                >
+                  <Search className="w-4 h-4" />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/menu')}
+                  aria-label={t('header.mainMenu')}
+                  className="hover:text-purple-700 transition-colors bg-transparent border-none cursor-pointer"
+                >
+                  <Menu className="w-5 h-5" />
                 </button>
               </div>
-            )}
+            </div>
           </div>
 
-          {/* Հետադարձ կապ Dropdown */}
-          <div className="relative">
-            <button 
-              onClick={() => { setIsContactOpen(!isContactOpen); setIsOnlineAppsOpen(false); }}
-              className="flex items-center space-x-1 font-semibold text-purple-700 hover:text-purple-900 transition-colors cursor-pointer bg-transparent border-none"
-            >
-              <span>Հետադարձ կապ</span>
-              <ChevronDown className={`w-4 h-4 transition-transform ${isContactOpen ? 'rotate-180' : ''}`} />
-            </button>
+          {/* Հեռախոսի/պլանշետի վերին բար (< lg) */}
+          <div className="flex lg:hidden items-center justify-between px-3.5 py-2.5 border-b border-gray-100 gap-2">
+            <span className="font-semibold text-xs text-purple-700 border-b-2 border-purple-700 pb-0.5 truncate">
+              {t('Աշխատանք Evoca-ում')}
+            </span>
 
-            {isContactOpen && (
-              <div className="absolute left-0 mt-2 w-64 bg-white rounded-2xl shadow-xl border border-gray-100 py-4 px-2 z-50 space-y-2 text-sm">
-                <a href="tel:+37410605555" className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors">+374 10 605555</a>
-                <a href="tel:+37498205555" className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors">+374 98 205555</a>
-                <a href="tel:+37499605555" className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors">+374 99 605555</a>
-                <a href="tel:8444" className="block px-4 py-2 font-semibold text-gray-800 hover:bg-purple-50 hover:text-purple-700 rounded-xl transition-colors">8444</a>
-                <button onClick={() => { handleNavigation('/callback-order'); setIsContactOpen(false); }} className="w-full text-left px-4 py-2.5 font-bold text-purple-700 hover:bg-purple-50 rounded-xl transition-colors bg-transparent border-none cursor-pointer">
-                  Պատվիրել զանգ
-                </button>
-              </div>
-            )}
-          </div>
-        </nav>
-
-        {/* ԱԲՈՒԹԻ ՀԵԴԵՐ (Լոգո, Մենյու, Երկրորդային մանուշակագույն բար) */}
-        <header className="w-full bg-white shadow-sm font-sans">
-          {/* Վերին սպիտակ հեդերի հատված */}
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            {/* ձախ կողմ՝ լոգո և հիմնական մենյու */}
-            <div className="flex items-center space-x-12">
-              {/* Evoca լոգո */}
-              <button 
-                onClick={() => handleNavigation('/')} 
-                className="bg-transparent border-none cursor-pointer flex items-center"
+            <div className="flex items-center gap-3 text-gray-700 shrink-0">
+              <button
+                type="button"
+                onClick={() => handleNavigation('/branches')}
+                aria-label={t('header.branches')}
+                className="p-1 hover:text-purple-700 bg-transparent border-none cursor-pointer"
               >
-                <span className="text-3xl font-black tracking-tight text-neutral-600">evoca</span>
+                <MapPin className="w-4 h-4" />
               </button>
 
-              {/* Հիմնական նավարկություն */}
-              <nav className="hidden md:flex items-center space-x-8 text-sm font-semibold">
-                <button 
-                  onClick={() => handleNavigation('/hy/career')} 
-                  className="text-purple-700 bg-transparent border-none cursor-pointer hover:text-purple-900 transition-colors"
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={() => setIsLangOpen(!isLangOpen)}
+                  aria-label={t('header.language')}
+                  className="flex items-center gap-1 p-1 text-xs font-bold hover:text-purple-700 bg-transparent border-none cursor-pointer"
                 >
-                  Evoca Լայֆ
+                  <Globe className="w-4 h-4" />
+                  <span>{currentLang.slice(0, 2).toUpperCase()}</span>
                 </button>
-                <button 
-                  onClick={() => handleNavigation('/hy/work-at-evoca')} 
-                  className="text-gray-700 bg-transparent border-none cursor-pointer hover:text-purple-700 transition-colors"
+
+                {isLangOpen && (
+                  <div className="absolute right-0 top-full mt-2 w-20 bg-white shadow-lg border border-gray-100 py-1.5 z-50 flex flex-col items-center rounded-xl">
+                    {[
+                      { code: 'hy', label: 'ՀԱՅ', border: true },
+                      { code: 'en', label: 'ENG', border: true },
+                      { code: 'ru', label: 'РУС', border: false },
+                    ].map((lang) => (
+                      <button
+                        key={lang.code}
+                        type="button"
+                        onClick={() => handleLanguageChange(lang.code)}
+                        className={`w-12 py-2 text-center text-xs tracking-wide transition-colors cursor-pointer bg-transparent border-t-0 border-x-0 ${
+                          lang.border ? 'border-b border-[#6400DC]' : 'border-b-0'
+                        } ${
+                          currentLang.startsWith(lang.code)
+                            ? 'font-extrabold text-gray-950'
+                            : 'font-medium text-gray-700 hover:text-[#6400DC]'
+                        }`}
+                      >
+                        {lang.label}
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => handleNavigation('/search')}
+                aria-label={t('header.search')}
+                className="p-1 hover:text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                <Search className="w-4 h-4" />
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                aria-label={t('header.mainMenu')}
+                className="p-1 hover:text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+              </button>
+            </div>
+          </div>
+
+          {/* Բացվող մենյու (Համբուրգեր կոճակից - Mobile) */}
+          {isMobileMenuOpen && (
+            <div className="lg:hidden bg-white border-b border-gray-100 px-4 py-4 space-y-2 text-sm shadow-md">
+              <button
+                type="button"
+                onClick={() => handleNavigation('/hy/loans')}
+                className="block w-full text-left py-2 text-gray-700 hover:text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                {t('header.individual')}
+              </button>
+              <button
+                type="button"
+                onClick={() => handleNavigation('/hy/business')}
+                className="block w-full text-left py-2 text-gray-700 hover:text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                {t('header.business')}
+              </button>
+              <button
+                type="button"
+                onClick={() => handleNavigation('/hy/akntartayinvcharumner')}
+                className="block w-full text-left py-2 text-gray-700 hover:text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                {t('header.instantPayments')}
+              </button>
+              <button
+                type="button"
+                onClick={() => handleNavigation('/hy/about')}
+                className="block w-full text-left py-2 text-gray-700 hover:text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                {t('header.about')}
+              </button>
+              <button
+                type="button"
+                onClick={() => handleNavigation('/all-news')}
+                className="block w-full text-left py-2 text-gray-700 hover:text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                {t('header.news')}
+              </button>
+              <button
+                type="button"
+                onClick={() => handleNavigation('/hy/blog')}
+                className="block w-full text-left py-2 text-gray-700 hover:text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                {t('header.blog')}
+              </button>
+              <button
+                type="button"
+                onClick={() => handleNavigation('/hy/career')}
+                className="block w-full text-left py-2 font-semibold text-purple-700 bg-transparent border-none cursor-pointer"
+              >
+                {t('header.career')}
+              </button>
+            </div>
+          )}
+        </div>
+
+        {/* ԱԲՈՒԹԻ ՀԵԴԵՐ (Լոգո, Մենյու, Երկրորդային մանուշակագույն բար) */}
+        <header className="w-full max-w-full bg-white shadow-sm font-sans min-w-0">
+          {/* Վերին սպիտակ հեդերի հատված */}
+          <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-3 min-w-0">
+            <div className="flex items-center gap-3 sm:gap-12 min-w-0">
+              <button
+                type="button"
+                onClick={() => handleNavigation('/')}
+                className="bg-transparent border-none cursor-pointer flex items-center shrink-0"
+              >
+                <span className="text-2xl sm:text-3xl font-black tracking-tight text-neutral-600">
+                  evoca
+                </span>
+              </button>
+
+             <nav className="flex items-center gap-3 sm:gap-8 text-xs sm:text-sm font-semibold min-w-0">
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/career')}
+                  className="text-gray-700 bg-transparent border-none cursor-pointer hover:text-purple-700 transition-colors whitespace-nowrap"
                 >
-                Աշխատանք Evoca-ում
+                  {t('Evoca Լայֆ')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/work-at-evoca')}
+                  className="text-purple-700 bg-transparent border-none cursor-pointer hover:text-purple-900 transition-colors truncate max-w-[150px] sm:max-w-none"
+                >
+                  {t('Աշխատանք Evoca-ում')}
                 </button>
               </nav>
             </div>
 
-            {/* Աջ կողմ՝ EvocaONLINE կոճակ */}
-            <div>
-              <button 
-                onClick={() => handleNavigation('/hy/evocaonline')} 
-                className="px-6 py-2.5 bg-purple-700 hover:bg-purple-800 text-white text-sm font-bold rounded-full transition-colors shadow-sm cursor-pointer border-none"
+            <div className="shrink-0">
+              <button
+                type="button"
+                onClick={() => handleNavigation('/hy/evocaonline')}
+                className="px-3.5 sm:px-6 py-2 sm:py-2.5 bg-purple-700 hover:bg-purple-800 text-white text-xs sm:text-sm font-bold rounded-full transition-colors shadow-sm cursor-pointer border-none whitespace-nowrap"
               >
-                EvocaONLINE
+                {t('EvocaONLINE')}
               </button>
             </div>
           </div>
 
           {/* Ներքին մանուշակագույն երկրորդային ենթաբաժինների բար */}
-          <div className="bg-purple-800 text-white shadow-sm overflow-x-auto">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <nav className="flex space-x-8 h-12 items-center text-sm font-medium whitespace-nowrap">
-                <button 
-                  onClick={() => handleNavigation('/hy/work-at-evoca')} 
-                  className="text-white border-b-2 border-white pb-3 pt-3 bg-transparent cursor-pointer border-t-0 border-x-0 shrink-0"
+          <div className="bg-purple-800 text-white shadow-sm overflow-x-auto max-w-full">
+            <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+              <nav className="flex gap-5 sm:gap-8 h-12 items-center text-xs sm:text-sm font-medium whitespace-nowrap">
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/work-at-evoca')}
+                  className="text-white font-semibold border-b-2 border-white pb-3 pt-3 bg-transparent cursor-pointer border-t-0 border-x-0 shrink-0"
                 >
-                  Աշխատանք Evoca-ում
+                  {t('Աշխատանք Evoca-ում')}
                 </button>
-                <button 
-                  onClick={() => handleNavigation('/hy/career/internship')} 
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/career/internship')}
                   className="text-purple-200 hover:text-white transition-colors bg-transparent border-none cursor-pointer shrink-0"
                 >
-                  Ուսումնական պրակտիկա
+                  {t('Ուսումնական պրակտիկա')}
                 </button>
-                <button 
-                  onClick={() => handleNavigation('/hy/career/evocabridge')} 
+                <button
+                  type="button"
+                  onClick={() => handleNavigation('/hy/career/evocabridge')}
                   className="text-purple-200 hover:text-white transition-colors bg-transparent border-none cursor-pointer shrink-0"
                 >
-                  EvocaBRIDGE
+                  {t('EvocaBRIDGE')}
                 </button>
               </nav>
             </div>
           </div>
         </header>
-      </div>
 
-      {/* Հաճախ տրվող հարցեր Բաներ բաժին */}
-      <div className="relative w-full rounded-3xl overflow-hidden shadow-lg bg-gray-100 my-8">
-        <img 
-          src="https://www.evoca.am/images-cache/menu/1/16194611253542/1920x634.jpg" 
-          alt="Աշխատանք Evoca-ում" 
-          className="w-full h-[260px] sm:h-[390px] object-cover"
-        />
+        {/* Բաներ բաժին */}
+        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 my-6 sm:my-8 min-w-0">
+          <div className="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg bg-gray-100 min-w-0">
+            <img
+              src="https://www.evoca.am/images-cache/menu/1/16194611253542/1920x634.jpg"
+              alt={t('Աշխատանք Evoca-ում')}
+              className="w-full h-52 sm:h-80 lg:h-[390px] object-cover block"
+            />
 
-        <div className="absolute bottom-5 left-5 sm:bottom-8 sm:left-8 max-w-sm sm:max-w-md bg-white/95 backdrop-blur-sm p-5 sm:p-7 rounded-3xl shadow-xl space-y-2 border border-purple-100">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 leading-tight">
-            Աշխատանք Evoca-ում
-          </h2>
-        </div>
-      </div>
-
-      {/* Ինչպիսի՞ թիմակից ենք մենք փնտրում */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 font-sans">
-        <div className="space-y-12">
-          <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 tracking-tight">
-              Ինչպիսի՞ թիմակից ենք մենք փնտրում։
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div className="bg-white p-8 rounded-3xl border border-purple-100 shadow-sm flex flex-col items-center text-center space-y-6 hover:shadow-md transition-shadow">
-              <div className="w-20 h-20 rounded-2xl bg-purple-50 flex items-center justify-center overflow-hidden">
-                <img src="https://www.evoca.am/images-cache/applicant_features/1/16194199747856/120x120.png" alt="Մոտիվացված" className="w-12 h-12 object-contain" />
-              </div>
-              <p className="font-bold text-gray-900 text-base sm:text-lg leading-snug">
-                Մոտիվացված
-              </p>
-            </div>
-
-            <div className="bg-white p-8 rounded-3xl border border-purple-100 shadow-sm flex flex-col items-center text-center space-y-6 hover:shadow-md transition-shadow">
-              <div className="w-20 h-20 rounded-2xl bg-purple-50 flex items-center justify-center overflow-hidden">
-                <img src="https://www.evoca.am/images-cache/applicant_features/1/16194205883017/120x120.png" alt="Նպատակասլաց" className="w-12 h-12 object-contain" />
-              </div>
-              <p className="font-bold text-gray-900 text-base sm:text-lg leading-snug">
-                Նպատակասլաց
-              </p>
-            </div>
-
-            <div className="bg-white p-8 rounded-3xl border border-purple-100 shadow-sm flex flex-col items-center text-center space-y-6 hover:shadow-md transition-shadow">
-              <div className="w-20 h-20 rounded-2xl bg-purple-50 flex items-center justify-center overflow-hidden">
-                <img src="https://www.evoca.am/images-cache/applicant_features/1/16194206332591/120x120.png" alt="Արագ և ճկուն" className="w-12 h-12 object-contain" />
-              </div>
-              <p className="font-bold text-gray-900 text-base sm:text-lg leading-snug">
-                Արագ և ճկուն
-              </p>
-            </div>
-
-            <div className="bg-white p-8 rounded-3xl border border-purple-100 shadow-sm flex flex-col items-center text-center space-y-6 hover:shadow-md transition-shadow">
-              <div className="w-20 h-20 rounded-2xl bg-purple-50 flex items-center justify-center overflow-hidden">
-                <img src="https://www.evoca.am/images-cache/applicant_features/1/16194207496218/120x120.png" alt="Իր աշխատանքը շա~տ սիրող" className="w-12 h-12 object-contain" />
-              </div>
-              <p className="font-bold text-gray-900 text-base sm:text-lg leading-snug">
-                Իր աշխատանքը շա~տ սիրող
-              </p>
-            </div>
-
-            <div className="bg-white p-8 rounded-3xl border border-purple-100 shadow-sm flex flex-col items-center text-center space-y-6 hover:shadow-md transition-shadow lg:col-span-2 justify-self-center w-full max-w-md">
-              <div className="w-20 h-20 rounded-2xl bg-purple-50 flex items-center justify-center overflow-hidden">
-                <img src="https://www.evoca.am/images-cache/applicant_features/1/16194208269015/120x120.png" alt="Նորարարական և կրեատիվ լուծումներ գտնող" className="w-12 h-12 object-contain" />
-              </div>
-              <p className="font-bold text-gray-900 text-base sm:text-lg leading-snug">
-                Նորարարական և կրեատիվ լուծումներ գտնող
-              </p>
+            <div className="mt-4 sm:mt-0 sm:absolute sm:bottom-8 sm:left-8 max-w-full sm:max-w-md bg-white/95 backdrop-blur-sm p-5 sm:p-7 rounded-2xl sm:rounded-3xl shadow-xl space-y-2 border border-purple-100 min-w-0">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 leading-tight break-words">
+                {t('Աշխատանք Evoca-ում')}
+              </h2>
             </div>
           </div>
         </div>
-      </section>
 
-      {/* Բաց մի թող քո նոր հնարավորությունը (Աշխատատեղեր) */}
-      <section className="max-w-5xl mx-auto px-4 py-16 font-sans space-y-8">
-        <div className="space-y-2">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 tracking-tight">
-            Բաց մի թող քո նոր հնարավորությունը
-          </h2>
-          <p className="text-gray-500 text-sm font-medium">
-            {jobs.length} աշխատատեղ
-          </p>
-        </div>
+        {/* Ինչպիսի՞ թիմակից ենք մենք փնտրում */}
+        <section className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-10 sm:py-16 font-sans min-w-0">
+          <div className="space-y-8 sm:space-y-12 min-w-0">
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 tracking-tight break-words">
+                {t('Ինչպիսի՞ թիմակից ենք մենք փնտրում')}
+              </h2>
+            </div>
 
-        <div className="space-y-6">
-          {jobs.map((job) => (
-            <div 
-              key={job.id} 
-              className="bg-white rounded-3xl border border-purple-100 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow"
-            >
-              <div className="p-6 sm:p-8 space-y-6">
-                <h3 className="text-lg sm:text-xl font-bold text-gray-900 leading-snug">
-                  {job.title}
-                </h3>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-                  <div className="space-y-1">
-                    <span className="text-gray-400 block text-xs">Փաստաթղթերի ներկայացման վերջնաժամկետ</span>
-                    <span className="font-bold text-gray-900">{job.deadline}</span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8">
+              {teammateTraits.map((trait, index) => (
+                <div
+                  key={index}
+                  className={`bg-white p-6 sm:p-8 rounded-2xl sm:rounded-3xl border border-purple-100 shadow-sm flex flex-col items-center text-center space-y-4 sm:space-y-6 hover:shadow-md transition-shadow min-w-0 ${
+                    trait.spanTwoCols ? 'lg:col-span-2 justify-self-center w-full max-w-md' : ''
+                  }`}
+                >
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-purple-50 flex items-center justify-center overflow-hidden shrink-0">
+                    <img
+                      src={trait.img}
+                      alt={trait.label}
+                      className="w-10 h-10 sm:w-12 sm:h-12 object-contain"
+                    />
                   </div>
-                  <div className="space-y-1">
-                    <span className="text-gray-400 block text-xs">Աշխատանքի վայր</span>
-                    <span className="font-bold text-gray-900">{job.location}</span>
+                  <p className="font-bold text-gray-900 text-base sm:text-lg leading-snug break-words">
+                    {trait.label}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Բաց մի թող քո նոր հնարավորությունը (Աշխատատեղեր) */}
+        <section className="max-w-5xl mx-auto px-3.5 sm:px-6 py-10 sm:py-16 font-sans space-y-6 sm:space-y-8 min-w-0">
+          <div className="space-y-2 min-w-0">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 tracking-tight break-words">
+              {t('Բաց մի թող քո նոր հնարավորությունը')}
+            </h2>
+            <p className="text-gray-500 text-xs sm:text-sm font-medium break-words">
+              {jobs.length} {t('աշխատատեղ')}
+            </p>
+          </div>
+
+          <div className="space-y-4 sm:space-y-6 min-w-0">
+            {jobs.map((job) => (
+              <div
+                key={job.id}
+                className="bg-white rounded-2xl sm:rounded-3xl border border-purple-100 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow min-w-0"
+              >
+                <div className="p-5 sm:p-8 space-y-4 sm:space-y-6 min-w-0">
+                  <h3 className="text-base sm:text-xl font-bold text-gray-900 leading-snug break-words">
+                    {job.title}
+                  </h3>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 text-xs sm:text-sm">
+                    <div className="space-y-1 min-w-0">
+                      <span className="text-gray-400 block text-xs">
+                        {t('Փաստաթղթերի ներկայացման վերջնաժամկետ')}
+                      </span>
+                      <span className="font-bold text-gray-900 break-words">
+                        {job.deadline}
+                      </span>
+                    </div>
+                    <div className="space-y-1 min-w-0">
+                      <span className="text-gray-400 block text-xs">
+                        {t('Աշխատանքի վայր')}
+                      </span>
+                      <span className="font-bold text-gray-900 break-words">
+                        {job.location}
+                      </span>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div className=" px-6 py-4 flex justify-end">
-                <button
-                  onClick={() => navigate(`/hy/career/job${job.id}`)}
-                  className="px-6 py-2.5 bg-purple-700 hover:bg-purple-800 text-white text-xs sm:text-sm font-bold rounded-full transition-colors cursor-pointer border-none shadow-sm"
-                >
-                  Տեսնել մանրամասն և դիմել
-                </button>
+                <div className="px-5 sm:px-6 py-3.5 sm:py-4 flex justify-end border-t border-purple-50/70">
+                  <button
+                    type="button"
+                    onClick={() => navigate(`/hy/career/job${job.id}`)}
+                    className="w-full sm:w-auto px-5 sm:px-6 py-2.5 bg-purple-700 hover:bg-purple-800 text-white text-xs sm:text-sm font-bold rounded-full transition-colors cursor-pointer border-none shadow-sm text-center"
+                  >
+                    {t('Տեսնել մանրամասն և դիմել')}
+                  </button>
+                </div>
               </div>
-            </div>
-          ))}
-        </div>
-      </section>
+            ))}
+          </div>
+        </section>
+      </div>
 
       {/* Ֆութերի միացումը */}
-      <Footer />
+      <div className="w-full max-w-full overflow-x-clip">
+        <Footer />
+      </div>
     </div>
   );
 }
