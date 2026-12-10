@@ -18,7 +18,7 @@ export default function FAQPage() {
 
   // Ձախ կողմի մենյուի կոճակներ և նրանց ուղիները կամ տաբերը
   const menuItems = [
-    { id: 'bonds', label: t('Պարտատոմսեր') },
+    { id: 'bonds', label: t('Պարտատոմսեր'), path: '/help' },
     { id: 'career', label: t('Կարիերա'), path: '/help/faq-careers' },
     { id: 'mortgage', label: t('Հիփոթեքային վարկեր'), path: '/hy/mortgagee' },
     { id: 'consumer', label: t('Սպառողական վարկեր'), path: '/hy/consumer-loans' },

@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import Header from './header';
 import Footer from './footer';
-import { ChevronDown, ChevronUp } from 'lucide-react';
+import { ChevronDown, ChevronUp, Compass } from 'lucide-react';
 
 export default function FAQPage() {
+  const { t } = useTranslation();
   const navigate = useNavigate();
+  const location = useLocation();
   const [activeTab, setActiveTab] = useState('bonds');
   const [openAccordion, setOpenAccordion] = useState(null);
 
@@ -15,55 +18,63 @@ export default function FAQPage() {
 
   // Ձախ կողմի մենյուի կոճակներ և նրանց ուղիները կամ տաբերը
   const menuItems = [
-    { id: 'bonds', label: 'Պարտատոմսեր' },
-    { id: 'career', label: 'Կարիերա', path: '/help/faq-careers' },
-    { id: 'mortgage', label: 'Հիփոթեքային վարկեր', path: '/hy/mortgagee' },
-    { id: 'consumer', label: 'Սպառողական վարկեր', path: '/hy/consumer-loans' },
-    { id: 'evocatouch', label: 'EvocaTouch', path: '/hy/evocatouch' },
-    { id: 'transfers', label: 'Փոխանցումներ', path: '/hy/transfersss' },
-    { id: 'cards', label: 'Քարտեր', path: '/hy/cards' },
-    { id: 'deposits', label: 'Ավանդներ', path: '/hy/deposits' },
-    { id: 'other', label: 'Այլ', path: '/hy/other' }
+    { id: 'bonds', label: t('Պարտատոմսեր'), path: '/help' },
+    { id: 'career', label: t('Կարիերա'), path: '/help/faq-careers' },
+    { id: 'mortgage', label: t('Հիփոթեքային վարկեր'), path: '/hy/mortgagee' },
+    { id: 'consumer', label: t('Սպառողական վարկեր'), path: '/hy/consumer-loans' },
+    { id: 'evocatouch', label: t('EvocaTouch'), path: '/hy/evocatouch' },
+    { id: 'transfers', label: t('Փոխանցումներ'), path: '/hy/transfersss' },
+    { id: 'cards', label: t('Քարտեր'), path: '/hy/cards' },
+    { id: 'deposits', label: t('Ավանդներ'), path: '/hy/deposits' },
+    { id: 'other', label: t('Այլ'), path: '/hy/other' }
   ];
 
   // Յուրաքանչյուր կատեգորիայի հարցերն ու պատասխանները
   const faqData = {
     bonds: [
-     {
-        q: "Ի՞նչ տարբերակներով կարող եմ կատարել փոխանցումներ:",
-        a: "Եթե ունեք EvocaTOUCH հավելվածը, ապա կարող եք առանց բանկ մոտենալու կատարել փոխանցումներ ինչպես ՀՀ տարածքում, այնպես էլ ՀՀ տարածքից դուրս: Մասնաճյուղերի ցանկը կարող եք գտնել այստեղ:"
+      {
+        q: t('Ի՞նչ տարբերակներով կարող եմ կատարել փոխանցումներ:'),
+        a: t('Եթե ունեք EvocaTOUCH հավելվածը, ապա կարող եք առանց բանկ մոտենալու կատարել փոխանցումներ ինչպես ՀՀ տարածքում, այնպես էլ ՀՀ տարածքից դուրս: Մասնաճյուղերի ցանկը կարող եք գտնել այստեղ:')
       },
       {
-        q: "SWIFT փոխանցումներ կատարելիս իմ գումարն ամբողջությա՞մբ է տեղ հասնում:",
-        a: "SWIFT փոխանցումներ կատարելիս պետք է ընտրել՝ ցանկանում եք միջնորդավճարն ամբողջությամբ վճարել, որպեսզի գումարը առանց այլ միջնորդավճարների հասնի հասցեատիրջը (OUR), թե ցանկանում եք մինիմալ միջնորդավճար վճարել, ինչի պարագայում յուրաքանչյուր միջնորդ բանկ պահում է կատարում փոխանցվող գումարից (BEN):"
+        q: t('SWIFT փոխանցումներ կատարելիս իմ գումարն ամբողջությա՞մբ է տեղ հասնում:'),
+        a: t('SWIFT փոխանցումներ կատարելիս պետք է ընտրել՝ ցանկանում եք միջնորդավճարն ամբողջությամբ վճարել, որպեսզի գումարը առանց այլ միջնորդավճարների հասնի հասցեատիրջը (OUR), թե ցանկանում եք մինիմալ միջնորդավճար վճարել, ինչի պարագայում յուրաքանչյուր միջնորդ բանկ պահում է կատարում փոխանցվող գումարից (BEN):')
       },
       {
-        q: "Կարո՞ղ եմ գումար փոխանցել ոչ աշխատանքային ժամերին:",
-        a: "Եթե ունեք EvocaTOUCH հավելված, կարող եք կատարել փոխանցումներ ցանկացած ժամի, ցանկացած վայրից:Evocabank-ի հաշիվների միջև փոխանցումը կատարվում է մի քանի րոպեում, իսկ այլ բանկ փոխանցումները կկատարվեն հաջորդ աշխատանքային օրվա ընթացքում:Փոխանցումների կատարման գործընթացի մանրամասներին կարող եք ծանոթանալ այստեղ:"
+        q: t('Կարո՞ղ եմ գումար փոխանցել ոչ աշխատանքային ժամերին:'),
+        a: t('Եթե ունեք EvocaTOUCH հավելված, կարող եք կատարել փոխանցումներ ցանկացած ժամի, ցանկացած վայրից:Evocabank-ի հաշիվների միջև փոխանցումը կատարվում է մի քանի րոպեում, իսկ այլ բանկ փոխանցումները կկատարվեն հաջորդ աշխատանքային օրվա ընթացքում:Փոխանցումների կատարման գործընթացի մանրամասներին կարող եք ծանոթանալ այստեղ:')
       }
-    ],
+    ]
   };
 
   const currentFaqs = faqData[activeTab] || [];
-  const currentTitle = menuItems.find(m => m.id === activeTab)?.label || '';
 
   return (
-    <div className="w-full bg-gray-50 min-h-screen font-sans flex flex-col justify-between">
-      <div>
+    <div className="w-full max-w-full overflow-x-clip bg-gray-50 min-h-screen font-sans flex flex-col justify-between">
+      <div className="w-full max-w-full overflow-x-clip min-w-0">
         <Header />
 
-        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 mb-16">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-8">
-            Հաճախ տրվող հարցեր
+        <main className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-6 sm:py-10 mb-8 sm:mb-16 min-w-0">
+          {/* Ընթացիկ էջի ցուցիչ */}
+          <div className="mb-3 sm:mb-4 min-w-0">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-semibold max-w-full">
+              <Compass className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">{t('Փոխանցումներ')}</span>
+              <span className="text-purple-600 truncate">{location.pathname}</span>
+            </div>
+          </div>
+
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mb-5 sm:mb-8 break-words leading-snug">
+            {t('Հաճախ տրվող հարցեր')}
           </h1>
 
-          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
-            
-            {/* Ձախ կողմի մենյու */}
-            <div className="lg:col-span-1">
-              <div className="bg-white border border-gray-100 rounded-2xl shadow-sm p-4 space-y-1">
+          <div className="grid grid-cols-1 lg:grid-cols-4 gap-5 sm:gap-8 min-w-0">
+            {/* Ձախ կողմի մենյու՝ հեռախոսով հորիզոնական սահող շերտ */}
+            <div className="lg:col-span-1 min-w-0">
+              <div className="bg-white border border-gray-100 rounded-2xl shadow-sm p-2.5 sm:p-4 flex lg:flex-col gap-1.5 lg:gap-1 overflow-x-auto lg:overflow-visible no-scrollbar">
                 {menuItems.map((item) => (
                   <button
+                    type="button"
                     key={item.id}
                     onClick={() => {
                       if (item.path) {
@@ -73,7 +84,7 @@ export default function FAQPage() {
                         setOpenAccordion(null);
                       }
                     }}
-                    className={`w-full text-left px-4 py-3 rounded-xl font-semibold text-sm transition-colors cursor-pointer ${
+                    className={`w-auto lg:w-full shrink-0 text-left px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl font-semibold text-xs sm:text-sm whitespace-nowrap lg:whitespace-normal transition-colors cursor-pointer bg-transparent border-none ${
                       activeTab === item.id && !item.path
                         ? 'text-purple-700 bg-purple-50'
                         : 'text-gray-700 hover:bg-gray-100'
@@ -86,32 +97,34 @@ export default function FAQPage() {
             </div>
 
             {/* Աջ կողմի բովանդակություն (Հարցեր և Պատասխաններ) */}
-            <div className="lg:col-span-3 space-y-6">
-              {/* Այստեղ գտնվում է վերնագիրը, որը դինամիկ կերպով փոխվում է ըստ ընտրված մենյուի */}
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 min-h-[2rem]">
-              Փոխանցումներ
+            <div className="lg:col-span-3 space-y-4 sm:space-y-6 min-w-0">
+              <h2 className="text-lg sm:text-2xl font-bold text-gray-900 mb-2 sm:mb-4 min-h-[2rem] break-words">
+                {t('Փոխանցումներ')}
               </h2>
 
-              <div className="space-y-4">
+              <div className="space-y-3 sm:space-y-4 min-w-0">
                 {currentFaqs.map((faq, index) => (
-                  <div 
-                    key={index} 
-                    className="border border-purple-200 rounded-2xl overflow-hidden bg-white shadow-sm transition-all"
+                  <div
+                    key={index}
+                    className="border border-purple-200 rounded-2xl overflow-hidden bg-white shadow-sm transition-all min-w-0"
                   >
                     <button
+                      type="button"
                       onClick={() => toggleAccordion(index)}
-                      className="w-full flex items-center justify-between p-5 text-left bg-transparent border-none cursor-pointer hover:bg-purple-50/50 transition-colors"
+                      className="w-full flex items-center justify-between gap-3 p-3.5 sm:p-5 text-left bg-transparent border-none cursor-pointer hover:bg-purple-50/50 transition-colors min-w-0"
                     >
-                      <span className="font-semibold text-gray-900 text-base">{faq.q}</span>
+                      <span className="font-semibold text-gray-900 text-sm sm:text-base break-words leading-snug">
+                        {faq.q}
+                      </span>
                       {openAccordion === index ? (
-                        <ChevronUp className="w-5 h-5 text-purple-700 shrink-0 ml-4" />
+                        <ChevronUp className="w-5 h-5 text-purple-700 shrink-0" />
                       ) : (
-                        <ChevronDown className="w-5 h-5 text-purple-700 shrink-0 ml-4" />
+                        <ChevronDown className="w-5 h-5 text-purple-700 shrink-0" />
                       )}
                     </button>
 
                     {openAccordion === index && (
-                      <div className="px-5 pb-5 pt-2 border-t border-purple-100 bg-purple-50/20 text-gray-700 text-sm sm:text-base leading-relaxed">
+                      <div className="px-3.5 pb-4 pt-2.5 sm:px-5 sm:pb-5 sm:pt-3 border-t border-purple-100 bg-purple-50/20 text-gray-700 text-xs sm:text-sm md:text-base leading-relaxed break-words">
                         {faq.a}
                       </div>
                     )}
@@ -119,12 +132,13 @@ export default function FAQPage() {
                 ))}
               </div>
             </div>
-
           </div>
         </main>
       </div>
 
-      <Footer />
+      <div className="w-full max-w-full overflow-x-clip">
+        <Footer />
+      </div>
     </div>
   );
 }

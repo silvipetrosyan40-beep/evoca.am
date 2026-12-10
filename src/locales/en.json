@@ -27618,6 +27618,12 @@
   "Փոխանցել ավտոկայանատեղի վճարներ,": "Pay parking fees,",
   "Համալրել էլեկտրոնային դրամապանակներ, առցանց խաղերի, բուքմեյքերների հաշիվներ,": "Top up e-wallets, online game, and bookmaker accounts,",
   "Կնքել ԱՊՊԱ պայմանագրեր և կատարել ԱՊՊԱ վճարներ,": "Sign MTPL contracts and make MTPL payments,",
-  "Կցել այլ բանկի քարտ և կատարել ավելի քան 200 տեսակի վճարումներ.": "Link another bank's card and make more than 200 types of payments."
+  "Կցել այլ բանկի քարտ և կատարել ավելի քան 200 տեսակի վճարումներ.": "Link another bank's card and make more than 200 types of payments.",
+  "Ի՞նչ տարբերակներով կարող եմ կատարել փոխանցումներ:": "In what ways can I make transfers?",
+  "Եթե ունեք EvocaTOUCH հավելվածը, ապա կարող եք առանց բանկ մոտենալու կատարել փոխանցումներ ինչպես ՀՀ տարածքում, այնպես էլ ՀՀ տարածքից դուրս: Մասնաճյուղերի ցանկը կարող եք գտնել այստեղ:": "If you have the EvocaTOUCH app, you can make transfers both within Armenia and outside Armenia without visiting a branch. You can find the list of branches here.",
+  "SWIFT փոխանցումներ կատարելիս իմ գումարն ամբողջությա՞մբ է տեղ հասնում:": "Does my money arrive in full when making SWIFT transfers?",
+  "SWIFT փոխանցումներ կատարելիս պետք է ընտրել՝ ցանկանում եք միջնորդավճարն ամբողջությամբ վճարել, որպեսզի գումարը առանց այլ միջնորդավճարների հասնի հասցեատիրջը (OUR), թե ցանկանում եք մինիմալ միջնորդավճար վճարել, ինչի պարագայում յուրաքանչյուր միջնորդ բանկ պահում է կատարում փոխանցվող գումարից (BEN):": "When making SWIFT transfers, you need to choose whether you want to pay the fee in full so that the amount reaches the recipient without other fees (OUR), or whether you want to pay a minimal fee, in which case each intermediary bank deducts its fee from the transferred amount (BEN).",
+  "Կարո՞ղ եմ գումար փոխանցել ոչ աշխատանքային ժամերին:": "Can I transfer money outside working hours?",
+  "Եթե ունեք EvocaTOUCH հավելված, կարող եք կատարել փոխանցումներ ցանկացած ժամի, ցանկացած վայրից:Evocabank-ի հաշիվների միջև փոխանցումը կատարվում է մի քանի րոպեում, իսկ այլ բանկ փոխանցումները կկատարվեն հաջորդ աշխատանքային օրվա ընթացքում:Փոխանցումների կատարման գործընթացի մանրամասներին կարող եք ծանոթանալ այստեղ:": "If you have the EvocaTOUCH app, you can make transfers at any time, from anywhere. Transfers between Evocabank accounts are completed within a few minutes, while transfers to other banks will be executed during the next business day. You can review the details of the transfer process here."
 }
 
