@@ -570,14 +570,14 @@ export default function GeneralInformationPage() {
               <nav className="flex items-center gap-3 sm:gap-8 text-xs sm:text-sm font-semibold min-w-0">
                 <button
                   type="button"
-                  onClick={() => handleNavigation('/hy/culture')}
+                  onClick={() => handleNavigation('/hy/career')}
                   className="text-purple-700 bg-transparent border-none cursor-pointer hover:text-purple-900 transition-colors whitespace-nowrap"
                 >
                   {t('Evoca Լայֆ')}
                 </button>
                 <button
                   type="button"
-                  onClick={() => handleNavigation('/hy/how-we-hire')}
+                  onClick={() => handleNavigation('/hy/work-at-evoca')}
                   className="text-gray-700 bg-transparent border-none cursor-pointer hover:text-purple-700 transition-colors truncate max-w-[140px] sm:max-w-none"
                 >
                   {t('Աշխատանք և պրակտիկա')}
