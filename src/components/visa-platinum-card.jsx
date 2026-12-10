@@ -104,13 +104,7 @@ export default function MastercardWorldDigital() {
 
       {/* Ընթացիկ էջի ցուցիչ, Հետադարձ կապ և հղումներ */}
       <div className="max-w-7xl w-full mx-auto px-3.5 sm:px-6 lg:px-8 pt-4 sm:pt-6 min-w-0">
-        <div className="mb-3 min-w-0">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-semibold max-w-full">
-            <Compass className="w-3.5 h-3.5 shrink-0" />
-            <span className="truncate">{t('Mastercard World Digital')}</span>
-            <span className="text-purple-600 truncate">{location.pathname}</span>
-          </div>
-        </div>
+       
 
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 min-w-0">
           <button
