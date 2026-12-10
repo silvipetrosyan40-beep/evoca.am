@@ -29863,6 +29863,23 @@
   "Cashback տրամադրվում է, եթե կուտակված cashback-ի գումարը գերազանցում է 5000 ՀՀ դրամը կամ համարժեք արտարժույթը: Cashback առավելագույն սահմանաչափը կազմում է 200 000 ՀՀ դրամ կամ համարժեք արտարժույթ:": "Cashback is provided if the accumulated cashback amount exceeds 5,000 AMD or equivalent foreign currency. The maximum cashback limit is 200,000 AMD or equivalent foreign currency.",
   "Գանձվում է միայն այն դեպքում, երբ բողոքարկման գործընթացի արդյունքում պարզվել է, որ գործարքը կատարվել է հաճախորդի կողմից կամ հաճախորդի կողմից քարտի օգտագործման կանոնների խախտման հետևանքով:": "Charged only if the dispute process reveals that the transaction was made by the customer or resulted from a violation of card usage rules by the customer.",
   "ՊԱՐՏԱՎՈՐՈՒԹՅԱՆ ՄԱՐՄԱՆ ԳՐԱՖԻԿՈՎ ՍԱՀՄԱՆՎԱԾ ԺԱՄԿԵՏՆԵՐՈՒՄ ՁԵՐ ԿՈՂՄԻՑ ՊԱՐՏԱՎՈՐՈՒԹՅՈՒՆԸ ՉԿԱՏԱՐԵԼՈՒ ԴԵՊՔՈՒՄ ԿԱՄ ԹԵՐԻ ԿԱՏԱՐԵԼՈՒ ԴԵՊՔՈՒՄ ԲԱՆԿԸ 3 ԱՇԽԱՏԱՆՔԱՅԻՆ ՕՐ ՀԵՏՈ ՁԵՐ ՏՎՅԱԼՆԵՐԸ (ՊԱՐՏԱՎՈՐՈՒԹՅԱՆ ՉԿԱՏԱՐՄԱՆ, ԹԵՐԻ ԿԱՏԱՐՄԱՆ ՄԱՍԻՆ ՏԵՂԵԿՈՒԹՅՈՒՆՆԵՐԸ) ՈՒՂԱՐԿՈՒՄ Է ՎԱՐԿԱՅԻՆ ԲՅՈՒՐՈ:": "IF YOU FAIL TO PERFORM OR IMPROPERLY PERFORM YOUR OBLIGATION WITHIN THE DEADLINES SET BY THE REPAYMENT SCHEDULE, AFTER 3 BUSINESS DAYS THE BANK SENDS YOUR DATA (INFORMATION ON NON-PERFORMANCE OR IMPROPER PERFORMANCE) TO THE CREDIT BUREAU.",
-  "Վարկային պարտավորությունները չկատարելը կամ ոչ պատշաճ կատարելը կազդի Ձեր վարկային պատմության վրա: Վարկային պատմությունը Ձեր ֆինանսական պարտավորությունների կատարման վերաբերյալ տեղեկությունների այն ամբողջությունն է, որը հավաքվում, կուտակվում և պարբերաբար նորացվում է Ձեզ վարկ տրամադրած կազմակերպությունների և/կամ Վարկային բյուրոյի կողմից:": "Failure or improper performance of credit obligations will affect your credit history. Credit history is the totality of information about the fulfillment of your financial obligations collected, accumulated, and regularly updated by the organizations that granted you loans and/or the Credit Bureau."
+  "Վարկային պարտավորությունները չկատարելը կամ ոչ պատշաճ կատարելը կազդի Ձեր վարկային պատմության վրա: Վարկային պատմությունը Ձեր ֆինանսական պարտավորությունների կատարման վերաբերյալ տեղեկությունների այն ամբողջությունն է, որը հավաքվում, կուտակվում և պարբերաբար նորացվում է Ձեզ վարկ տրամադրած կազմակերպությունների և/կամ Վարկային բյուրոյի կողմից:": "Failure or improper performance of credit obligations will affect your credit history. Credit history is the totality of information about the fulfillment of your financial obligations collected, accumulated, and regularly updated by the organizations that granted you loans and/or the Credit Bureau.",
+  "Անհատ": "Individual",
+  "Բոլորը": "All",
+  "Պրեմիում": "Premium",
+  "Նվեր քարտեր": "Gift cards",
+  "Թվային քարտեր": "Digital cards",
+  "UnionPay": "UnionPay",
+  "Evoca Gift Card": "Evoca Gift Card",
+  "Գնի՛ր Evoca Gift Card, և լավագույն նվերը կլինի քոնը:": "Buy an Evoca Gift Card and the best gift will be yours.",
+  "Մանրամասն": "Details",
+  "MyLer Gift Card": "MyLer Gift Card",
+  "Մեկ քարտ, անսահմանափակ արկածներ։": "One card, unlimited adventures.",
+  "4U.am Gift card": "4U.am Gift card",
+  "Երբ ժամանակակիցն ու կրեատիվը հանդիպում են, ստեղծվում է իդեալական նվեր:": "When modern and creative meet, the ideal gift is created.",
+  "Dalma Gift Card": "Dalma Gift Card",
+  "Նվեր ընտրելն այլևս դժվար չէ:": "Choosing a gift is no longer difficult.",
+  "Rio Gift Card": "Rio Gift Card",
+  "Ամեն ինչ մեկ նվեր քարտում": "Everything in one gift card"
 }
 
