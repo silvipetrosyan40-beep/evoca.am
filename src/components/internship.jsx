@@ -588,7 +588,7 @@ export default function GeneralInformationPage() {
               <nav className="flex items-center gap-3 sm:gap-8 text-xs sm:text-sm font-semibold min-w-0">
                 <button
                   type="button"
-                  onClick={() => handleNavigation('/hy/culture')}
+                  onClick={() => handleNavigation('/hy/career')}
                   className="text-gray-700 bg-transparent border-none cursor-pointer hover:text-purple-700 transition-colors whitespace-nowrap"
                 >
                   {t('Evoca Լայֆ')}
