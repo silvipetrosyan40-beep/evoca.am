@@ -484,38 +484,6 @@ export default function LoansPage() {
                 </button>
               </div>
             </div>
-
-            {/* NO9 MYLER GIFT CARD */}
-            <div className="bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:p-8 shadow-sm border border-gray-100 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 sm:gap-6 hover:shadow-md transition-shadow min-w-0">
-              <div className="w-full lg:w-72 h-40 sm:h-44 rounded-2xl overflow-hidden shrink-0 bg-blue-900 flex items-center justify-center">
-                <img
-                  src="https://www.evoca.am/images-cache/cards/1/17655348192361/415x261.png"
-                  alt={t('MyLer Gift Card')}
-                  className="w-full h-full object-cover"
-                />
-              </div>
-
-              <div className="flex-1 min-w-0">
-                <h3 className="text-lg sm:text-2xl font-bold text-gray-900 mb-1.5 sm:mb-2 break-words">
-                  {t('MyLer Gift Card')}
-                </h3>
-                <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4 sm:mb-6 break-words">
-                  {t('Մեկ քարտ, անսահմանափակ արկածներ։')}
-                </p>
-              </div>
-
-              <div className="w-full lg:w-auto flex justify-end shrink-0">
-                <button
-                  type="button"
-                  onClick={() => handleNavigation('/cards/myler-gift-card')}
-                  className="w-full sm:w-auto bg-purple-100 hover:bg-purple-200 text-purple-800 font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl flex items-center justify-center gap-2 transition-all cursor-pointer border-none text-xs sm:text-sm"
-                >
-                  <span>{t('Մանրամասն')}</span>
-                  <span className="text-base sm:text-lg">›</span>
-                </button>
-              </div>
-            </div>
-
             {/* NO10 UNIONPAY GOLD */}
             <div className="bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:p-8 shadow-sm border border-gray-100 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 sm:gap-6 hover:shadow-md transition-shadow min-w-0">
               <div className="w-full lg:w-72 h-40 sm:h-44 rounded-2xl overflow-hidden shrink-0 bg-amber-500 flex items-center justify-center">
