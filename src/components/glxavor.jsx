@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from "react-router-dom";
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { useTranslation } from 'react-i18next';
+import { db } from '../../firebase';
 import { Autoplay, Pagination, Navigation, Mousewheel } from 'swiper/modules';
 
 import 'swiper/css';
