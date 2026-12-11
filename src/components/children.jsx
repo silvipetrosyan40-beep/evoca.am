@@ -100,7 +100,7 @@ export default function GeneralInformationPage() {
   const paymentCardsData = [];
 
   return (
-    <div className="w-full max-w-full overflow-x-hidden bg-gray-50 min-h-screen font-sans flex flex-col justify-between">
+    <div className="w-full max-w-[100vw] overflow-x-hidden bg-gray-50 min-h-screen font-sans flex flex-col justify-between">
       <div className="w-full min-w-0">
         {/* Հեդեր */}
         <header className="w-full bg-white shadow-sm font-sans relative z-50">
@@ -499,6 +499,20 @@ export default function GeneralInformationPage() {
 
         {/* ԲՈՎԱՆԴԱԿՈՒԹՅՈՒՆ */}
         <main className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 mb-10 sm:mb-16 min-w-0">
+          {/* Ընթացիկ էջի ցուցիչ բար (հեռախոսով էլ պարզ երևա՝ որ էջում ես) */}
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-2 bg-purple-50 border border-purple-200/80 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm">
+            <div className="flex items-center gap-2 min-w-0">
+              <span className="w-2.5 h-2.5 rounded-full bg-purple-700 shrink-0" />
+              <span className="text-gray-600 shrink-0">{t('Ընթացիկ էջ՝')}</span>
+              <span className="font-bold text-purple-900 truncate">
+                {t('Մանկական ավանդ')}
+              </span>
+            </div>
+            <span className="text-[11px] sm:text-xs font-semibold text-purple-700 bg-white px-2.5 py-0.5 rounded-full border border-purple-100 shrink-0">
+              {t('Ավանդների սակագներ')}
+            </span>
+          </div>
+
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-gray-500 mb-4 sm:mb-6">
             <button
               type="button"
