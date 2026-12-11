@@ -19,7 +19,7 @@ export default function ShortNumberNews() {
       to: '/news/moodys-rating',
       image: 'https://www.evoca.am/images-cache/news/1/17870544210976/428x321.png',
       alt: "Moody's rating",
-      title: t("Ba3 վարկանիշ Moody’s-ից Evocabank-ին"),
+      title: t('Ba3 վարկանիշ Moody’s-ից Evocabank-ին'),
       date: '18.08.2026',
     },
     {
@@ -38,9 +38,7 @@ export default function ShortNumberNews() {
 
       {/* Հիմնական բովանդակություն */}
       <main className="flex-grow max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-8 sm:space-y-12 w-full min-w-0">
-        
-
-        {/* Վերադառնալ կոճակ և Հացի փշրանքներ (Breadcrumbs) */}
+        {/* Վերադառնալ կոճակ և հացի փշրանքներ (Breadcrumbs) */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 min-w-0">
           <Link
             to="/all-news"
@@ -93,22 +91,22 @@ export default function ShortNumberNews() {
               {t('Բանկային')}
             </span>
             <span>/</span>
-            <span className="text-purple-800 font-semibold bg-purple-100 px-2 py-0.5 rounded-md truncate max-w-[200px] sm:max-w-xs">
+            <span className="text-purple-800 font-semibold bg-purple-100 px-2 py-0.5 rounded-md truncate max-w-[180px] sm:max-w-xs">
               {t('Կարճ հեռախոսահամար՝ 8444')}
             </span>
           </nav>
         </div>
 
-        {/* Վերնագրի և բաների հատված */}
+        {/* Վերնագրի և բանների հատված */}
         <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-center bg-gray-50 rounded-2xl sm:rounded-3xl p-4 sm:p-10 border border-gray-100 min-w-0">
           <div className="space-y-4 sm:space-y-6 min-w-0">
             <span className="inline-block bg-purple-100 text-purple-700 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">
               {t('Բանկային')}
             </span>
-            <h1 className="text-2xl sm:text-4xl font-extrabold text-gray-900 leading-tight break-normal">
+            <h1 className="text-2xl sm:text-4xl font-extrabold text-gray-900 leading-tight break-words">
               {t('Կարճ հեռախոսահամար՝ 8444')}
             </h1>
-            <p className="text-gray-600 text-xs sm:text-lg leading-relaxed break-normal">
+            <p className="text-gray-600 text-xs sm:text-lg leading-relaxed break-words">
               {t(
                 'Evocabank-ի հետ արդեն կարող եք կապ հաստատել նոր, կարճ հեռախոսահամարով՝ ընդամենը հավաքելով 8444:'
               )}
@@ -123,7 +121,7 @@ export default function ShortNumberNews() {
             <div className="w-full h-48 sm:h-80 bg-purple-100 rounded-xl sm:rounded-2xl overflow-hidden shadow-xs">
               <img
                 src="https://www.evoca.am/images-cache/news/1/17611221350351/780x585.jpg"
-                alt="Evocabank 8444 short number"
+                alt={t('Կարճ հեռախոսահամար՝ 8444')}
                 className="w-full h-full object-cover"
               />
             </div>
@@ -131,7 +129,7 @@ export default function ShortNumberNews() {
         </div>
 
         {/* Հիմնական տեքստային բովանդակություն */}
-        <div className="w-full max-w-4xl space-y-6 sm:space-y-8 text-gray-700 leading-relaxed text-xs sm:text-lg break-normal min-w-0">
+        <div className="w-full max-w-4xl space-y-6 sm:space-y-8 text-gray-700 leading-relaxed text-xs sm:text-lg break-words min-w-0">
           {/* Առանձնացված մեջբերման կամ կարգախոսի բլոկ */}
           <div className="bg-purple-50 border border-purple-100 rounded-2xl p-5 sm:p-8 text-center space-y-2.5 sm:space-y-3">
             <div className="text-xl sm:text-3xl font-black text-purple-700 tracking-wider">
@@ -164,7 +162,9 @@ export default function ShortNumberNews() {
               {t('-ի հետ կարող եք նաև կապ հաստատել')}{' '}
             </span>
             <strong className="text-gray-900">+37410605555</strong>{' '}
-            <span>{t('հեռախոսահամարով: Իսկ արտասահմանից զանգահարելիս՝ գործում է միայն')} </span>
+            <span>
+              {t('հեռախոսահամարով: Իսկ արտասահմանից զանգահարելիս՝ գործում է միայն')}
+            </span>{' '}
             <strong className="text-gray-900">+37410605555</strong>{' '}
             <span>{t('հեռախոսահամարը:')}</span>
           </p>
@@ -191,7 +191,7 @@ export default function ShortNumberNews() {
                     />
                   </div>
                   <div className="p-4 sm:p-6 space-y-2 sm:space-y-3">
-                    <h3 className="font-bold text-gray-900 text-sm sm:text-lg leading-snug group-hover:text-purple-700 transition-colors break-normal">
+                    <h3 className="font-bold text-gray-900 text-sm sm:text-lg leading-snug group-hover:text-purple-700 transition-colors break-words">
                       {item.title}
                     </h3>
                   </div>
