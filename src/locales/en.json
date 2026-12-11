@@ -30905,6 +30905,26 @@
   "Վերադարձված դրամական միջոցները հաշվեգրում ենք փոխանցում իրականացրած անձի բանկային հաշվին, իսկ առանց բանկային հաշվի բացման կատարված փոխանցման դեպքում՝ փոխանցման հանձնարարագրում նշված անձնագրային հիմքերով վերադարձնում ենք փոխանցում իրականացրած անձին:": "Returned funds are credited to the bank account of the person who made the transfer, or, for transfers made without opening a bank account, returned to that person based on passport details specified in the transfer order.",
   "Վճարային համակարգերով իրականացված փոխանցումների (ֆիզանձանց միջև ոչ առևտրային բնույթի արագ դրամական փոխանցումներ) վավերապայմանների փոփոխման/սխալների ուղղման, կատարված փոխանցման չեղյալացման, ինչպես նաև փոխանցում ստացողի կողմից գումարի չհայտնաբերման պարագայում դրամական միջոցների հետ վերադարձի համար գործում են տվյալ համակարգերի ներքին ընթացակարգերով սահմանված պայմանները և ժամկետները:": "For transfers via payment systems (fast non-commercial money transfers between individuals), terms and deadlines defined by the internal procedures of those systems apply for modifying details/correcting errors, cancelling a transfer, and returning funds if unclaimed by the recipient.",
   "Միջազգային վճարման հանձնարարականներով փոխանցումների իրականացման կանոններ": "Rules for Executing Transfers via International Payment Orders",
-  "SWIFT Transfers (20.03.2026)": "SWIFT Transfers (20.03.2026)"
+  "SWIFT Transfers (20.03.2026)": "SWIFT Transfers (20.03.2026)",
+  "Վճարային համակարգեր": "Payment Systems",
+  "Փոխանցումներ": "Transfers",
+  "MoneyTun-ը գործում է 2007 թվականից: Կազմակերպության նպատակը Ամերիկայի և Հայաստանի միջև ապահով ու պաշտպանված գործարքների ապահովումն է՝ հիմնված տասնամյակների փորձի վրա: Դրամական փոխանցումները կազմում են MoneyTun-ի կողմից մատուցվող ծառայությունների զգալի մասը:": "MoneyTun has been operating since 2007. The organization's goal is to ensure safe and secure transactions between America and Armenia based on decades of experience. Money transfers make up a significant part of the services provided by MoneyTun.",
+  "Երկուշաբթի-ուրբաթ 10:00-17:30": "Monday–Friday 10:00–17:30",
+  "Շաբաթ 10:00-14:00": "Saturday 10:00–14:00",
+  "Կիրակի 10:00-13:00": "Sunday 10:00–13:00",
+  "Գործում է 182 երկրի ավելի քան 509,000 սպասարկման կետերում: Փոխանցումները կատարվում են դոլարով և եվրոյով: Միջնորդավճարը գանձվում է՝ ըստ RIA համակարգի սահմանած սակագների:": "Operates in more than 509,000 service locations across 182 countries. Transfers are carried out in USD and EUR. Commission is charged according to the tariffs set by the RIA system.",
+  "Ria Հաճախորդների սպասարկման հեռախոսահամար Հայաստանի համար՝": "Ria Customer Service phone number for Armenia:",
+  "Երկուշաբթի-ուրբաթ, 09:00-18:00": "Monday–Friday, 09:00–18:00",
+  "(Երևանի ժամանակով)": "(Yerevan time)",
+  "ռուսերեն, անգլերեն": "Russian, English",
+  "UBPay – ը արագ դրամական փոխանցումների համակարգ է նախատեսված ֆիզիկական անձանց միջև ոչ առևտրային դրամական փոխանցումների իրականացման համար: Համակարգի միջոցով կարող եք իրականացնել փոխանցումներ Հայաստանից դեպի ՌԴ և հակառակ ուղղությամբ:": "UBPay is a fast money transfer system designed for non-commercial money transfers between individuals. Through the system, you can make transfers from Armenia to Russia and vice versa.",
+  "Գործում է 90 երկրի ավելի քան 57,000 կետերում (Ռուսաստան, ԱՊՀ այլ երկրներ, Մեծ Բրիտանիա, Չինաստան, Եվրոպական երկրներ և այլն): Փոխանցումները կատարվում են ռուբլով, դոլարով և եվրոյով: Միջնորդավճարը գանձվում է՝ ըստ IntelExpress-ի սահմանած սակագների:": "Operates in more than 57,000 locations across 90 countries (Russia, other CIS countries, United Kingdom, China, European countries, etc.). Transfers are carried out in RUB, USD, and EUR. Commission is charged according to IntelExpress tariffs.",
+  "INTELEXPRESS Հաճախորդների սպասարկման հեռախոսահամար՝": "INTELEXPRESS Customer Service phone number:",
+  "«ՍՏԱԿ» դրամական փոխանցումների հայաստանյան միասնական համակարգի գործունեության նպատակը ռեզիդենտ և ոչ ռեզիդենտ հաճախորդների համար պատշաճ որակի դրամական փոխանցումների իրականացման կազմակերպումն է: Համակարգը հնարավորություն է տալիս կատարել և ստանալ փոխանցումներ դոլարով և, ինչպես նաև եվրոյով:": "The purpose of the unified Armenian money transfer system STAK is to organize quality money transfers for resident and non-resident customers. The system allows sending and receiving transfers in USD as well as EUR.",
+  "Գործում է 170 երկրի ավելի քան 125,000 կետերում: Արտերկրից Հայաստան փոխանցվում է դոլար և եվրո, իսկ Հայաստանից արտերկիր՝ միայն դոլար: Միջնորդավճարը գանձվում է ըստ MoneyGram-ի սահմանած սանդղակի:": "Operates in more than 125,000 locations across 170 countries. Transfers from abroad to Armenia are in USD and EUR, and from Armenia abroad — only in USD. Commission is charged according to MoneyGram's fee schedule.",
+  "MoneyGram Հաճախորդների սպասարկման հեռախոսահամար՝": "MoneyGram Customer Service phone number:",
+  "Հաճախորդների սպասարկման հեռախոսահամար՝": "Customer Service phone number:",
+  "Աշխատանքային գրաֆիկ՝": "Working hours:",
+  "Հաճախորդների աջակցության լեզուներ՝": "Customer support languages:"
 }
 
