@@ -18,7 +18,7 @@ export default function NewsDetailFincomm() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-gray-100 pb-5 sm:pb-6 min-w-0">
           {/* «Վերադառնալ» կոճակ */}
           <Link
-            to="/news/all"
+            to="/hy/blog"
             className="inline-flex items-center space-x-2 bg-gray-100 hover:bg-gray-200 text-gray-900 font-semibold px-4 sm:px-5 py-2 sm:py-2.5 rounded-full transition-all w-fit cursor-pointer text-xs sm:text-sm shadow-xs shrink-0"
           >
             <span className="text-base leading-none">←</span>
