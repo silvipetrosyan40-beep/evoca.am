@@ -31042,6 +31042,15 @@
   "Այո, կարող եք։": "Yes, you can.",
   "Ինչպես և ավանդի դեպքում, պարտատոմսերի դեպքում ևս կարելի է պարտատոմսերի գրավով վերցնել կարճաժամկետ վարկ։": "As with a deposit, for bonds you can also take a short-term loan secured by the bonds.",
   "Վարկը տրամադրվում է առավելագույնը պարտատոմսի մարման ժամկետով՝ պարտատոմսի արժեկտրոնային տոկոսադրույք +2%։": "The loan is granted for up to the bond maturity term at the bond coupon rate +2%.",
-  "Պարտատոմսերի գները 11.11.2026-15.01.2027 ժամանակահատվածի համար": "Bond Prices for the Period 11.11.2026–15.01.2027"
+  "Պարտատոմսերի գները 11.11.2026-15.01.2027 ժամանակահատվածի համար": "Bond Prices for the Period 11.11.2026–15.01.2027",
+  "ՀԿԴ ծառայություններ": "CDA Services",
+  "Հայաստանի կենտրոնական դեպոզիտարիայի (ՀԿԴ)": "Central Depository of Armenia (CDA)",
+  "Հայաստանի կենտրոնական դեպոզիտարիա": "Central Depository of Armenia",
+  "Evocabank-ը հանդիսանում է ՀՀ Կենտրոնական Դեպոզիտարիայի Հաշվի Օպերատոր՝ միջնորդավորելով ՀՀ Կենտրոնական Դեպոզիտարիայի կողմից մատուցվող ռեեստրավարման և արժեթղթերի պահառության հետ կապված բոլոր ծառայությունները:": "Evocabank acts as an Account Operator of the Central Depository of Armenia, intermediating all registry maintenance and securities custody services provided by the Central Depository of Armenia.",
+  "ՀՀ Կենտրոնական Դեպոզիտարիան հաճախորդների սպասարկումը իրականացնում է բացառապես Հաշվի Օպերատորների միջնորդությամբ:": "The Central Depository of Armenia provides client servicing exclusively through Account Operators.",
+  "Հաշվի Օպերատորը ՀՀ Կենտրոնական Դեպոզիտարիայի հետ կնքած պայմանագրի հիման վրա միջնորդավորում է ՀՀ Կենտրոնական Դեպոզիտարիայի կողմից մատուցվող ծառայությունները:": "Based on the agreement concluded with the Central Depository of Armenia, the Account Operator intermediates the services provided by the Central Depository of Armenia.",
+  "Evocabank-ը, որպես ՀՀ Կենտրոնական Դեպոզիտարիայի Հաշվի Օպերատոր և կարգավորվող շուկայի հաշվարկային համակարգի անդամ (ԿՀՀԿԱ), մատուցում է ռեեստրավարման և պահառության ծառայություններ՝ ապահովելով դրանց մատուցումը ինչպես Բանկի Գլխամասային գրասենյակում, այնպես էլ մասնաճյուղերում:": "Evocabank, as an Account Operator of the Central Depository of Armenia and a member of the settlement system of the regulated market, provides registry maintenance and custody services, ensuring their delivery both at the Bank's Head Office and at branches.",
+  "Հայաստանի կենտրոնական դեպոզիտարիայի կողմից մատուցվող ծառայությունների միջնորդավորման գործունեության սակագները": "Tariffs for Intermediation Activity of Services Provided by the Central Depository of Armenia",
+  "Հայաստանի կենտրոնական դեպոզիտարիայի կողմից մատուցվող ծառայությունների միջնորդավորման գործունեության կանոններ": "Rules for Intermediation Activity of Services Provided by the Central Depository of Armenia"
 }
 
